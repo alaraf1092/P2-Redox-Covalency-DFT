@@ -1,0 +1,58 @@
+# IV-H.2 High-Accuracy Relaxations (Na₁₁ x=0.611)
+## Campaign: Single-Na-vacancy, Phase IV-H.2
+
+Date: 2026-12-18
+System: Na₁₁Fe₉Mn₉O₃₆ (11 Na, 9 Fe, 9 Mn, 36 O)
+Method: VASP 6.3.2, PBE+U (U_Fe=4, U_Mn=5), D3, ISPIN=2, ISYM=0
+Protocol: ENCUT=900 eV, Γ 5×5×4 (51 k-points), NBANDS=336, ISIF=3, NSW=200, EDIFFG=-0.01
+
+## Relaxation Results
+
+### Vac02 (Vacancy at Na site 2)
+- FIM_reference:  E = -418.89429907 eV/cell, ΔE_relax = -0.75 meV, wall-time = 8:31:00
+- Fe13_Fe16_flip: E = -418.94593116 eV/cell, ΔE_relax = -0.78 meV, wall-time = 7:53:26
+- **Lowest energy**: Vac02 Fe13_Fe16_flip
+
+### Vac11 (Vacancy at Na site 11)
+- FIM_reference:  E = -418.88921852 eV/cell, ΔE_relax = -0.75 meV, wall-time = 8:53:54
+- Fe13_Fe16_flip: E = -418.93814918 eV/cell, ΔE_relax = -0.77 meV, wall-time = 8:39:16
+
+## Energy Differences
+- ΔE(flip - FIM, Vac02): -51.63 meV
+- ΔE(flip - FIM, Vac11): -48.93 meV
+- ΔE(Vac02 - Vac11, FIM): -5.08 meV
+- ΔE(Vac02 - Vac11, flip): -7.78 meV
+
+## Convergence Metrics
+- Max force (all): < 0.0087 eV/Å (target: < 0.01 eV/Å) ✓
+- Volume change: ~0.14% (acceptable; Pulay stress negligible) ✓
+- Final stress tensor: all < 0.35 kB ✓
+- OUTCAR: "reached required accuracy" ✓
+
+## Redox and Magnetic Analysis
+- Redox: Na removal → Mn³⁺ → Mn⁴⁺ (2 Mn³⁺ + 7 Mn⁴⁺)
+  - Mn³⁺: Mn28, Mn29 (moment ~-3.90 μB)
+  - Mn⁴⁺: Mn21-27 (moment ~-3.26 μB)
+- Oxygen: Covalent spin polarization, no localized hole
+  - Moment per O: 0.06–0.27 μB (uniform distribution)
+- Magnetic Preference: Fe13 + Fe16 antiparallel (flip) ~50 meV/cell lower
+  - Spin arrangement survives full ionic relaxation
+  - Electronic in origin (not lattice-driven)
+
+## Total Magnetic Moments
+- FIM runs: +16.00 μB (gapped state, integer value)
+- Flip runs: -4.00 μB (gapped state, integer value)
+
+## Status
+✓ Phase IV-H.2 CLOSED: All four relaxations converged
+✓ Ready for publication: redox mechanism and magnetic preference established
+✓ Next: Publication scope decision (single composition vs. multiple)
+
+## Files in this folder
+- Vac02_FIM_reference/: INCAR, KPOINTS, CONTCAR (relaxed)
+- Vac02_Fe13_Fe16_flip/: INCAR, KPOINTS, CONTCAR (relaxed, LOWEST)
+- Vac11_FIM_reference/: INCAR, KPOINTS, CONTCAR (relaxed)
+- Vac11_Fe13_Fe16_flip/: INCAR, KPOINTS, CONTCAR (relaxed)
+
+NOTE: Raw OUTCAR/vasprun.xml (~5–6 MB) excluded; for Zenodo at publication.
+      POTCAR, ICSD CIF excluded (licensed material).
