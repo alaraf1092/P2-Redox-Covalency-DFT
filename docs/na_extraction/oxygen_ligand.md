@@ -121,11 +121,40 @@ flip-relaxed structure.
 
 This 2x2 cross design shows that the oxygen spin-polarization change is
 attributable to the Fe spin reconfiguration itself, not to the small
-accompanying change in relaxed geometry. The same conclusion holds for the
-total energy difference: the spin-only energy changes (Run1-Run3:
--46.510 meV; Run4-Run2: -57.119 meV) account for most of the fully-relaxed
-energy difference (Run1-Run2: -51.632 meV), with geometry relaxation
-contributing a smaller residual.
+accompanying change in relaxed geometry.
+
+### Factorial decomposition
+
+Writing M = sum_i |m(O_i)| and taking the two spin contrasts and the two
+geometry contrasts separately:
+
+| Contrast | dM (uB) | dE (meV) | Effect |
+|---|---|---|---|
+| Run3 - Run1 | -2.420 | -46.510 | spin, at FIM geometry |
+| Run2 - Run4 | -2.412 | -57.119 | spin, at flip geometry |
+| Run4 - Run1 | -0.002 | +5.487 | geometry, at FIM spin |
+| Run2 - Run3 | +0.006 | -5.122 | geometry, at flip spin |
+| Run2 - Run1 | -2.414 | -51.632 | fully relaxed (both) |
+
+Averaged effects and the difference-in-differences interaction term:
+
+- Spin:        dM = -2.416 uB,  dE = -51.815 meV
+- Geometry:    dM = +0.002 uB,  dE = +0.182 meV
+- Interaction: dM = +0.008 uB,  dE = -10.609 meV
+
+The oxygen moment response is overwhelmingly spin-dominated: the averaged
+geometry effect and the spin-geometry interaction are both at the level of
+numerical precision for this quantity and should not be quoted as resolved
+physical effects.
+
+The energy decomposition behaves differently. The spin term dominates
+(-51.8 meV), the averaged geometry term is negligible (+0.18 meV), but the
+spin-geometry interaction (-10.6 meV, about 20% of the total relaxed
+difference) is not negligible: geometry relaxation stabilizes the flip
+branch more than the FIM branch. The correct statement is therefore that
+spin reconfiguration provides the dominant energetic stabilization, while
+structural relaxation contributes mainly through its coupling to the spin
+state rather than as an independent additive term.
 
 ### Caveat
 
@@ -136,3 +165,84 @@ endpoints. As before, these are projected local-moment magnitudes rather
 than Bader charges, so they report spin polarization, not net charge
 transfer; Bader analysis on the existing IV-H.2 CHGCAR/AECCAR files is
 pending.
+
+## A3 Bader analysis: charge is unchanged while spin polarization drops (Vac02, IV-H.2)
+
+### Method
+
+Bader charges were computed from the existing IV-H.2 relaxation outputs for
+Vac02 FIM_reference and Fe13_Fe16_flip (no new VASP runs, zero SU), using
+chgsum.pl AECCAR0 AECCAR2 to build the all-electron reference and
+bader CHGCAR -ref CHGCAR_sum. Both runs gave 65 Bader maxima for 65 atoms,
+zero vacuum charge, and 536.0000 electrons, matching the POTCAR valence
+total exactly.
+
+### Group sums
+
+| Group | q FIM (e) | q flip (e) | dq (e) | sum \|m\| FIM | sum \|m\| flip | d sum \|m\| |
+|---|---|---|---|---|---|---|
+| Na (11) | 67.44532 | 67.44648 | +0.00117 | - | - | - |
+| Fe (9)  | 110.06950 | 110.05736 | -0.01215 | 37.804 | 37.752 | -0.052 |
+| Mn (9)  | 100.58160 | 100.58229 | +0.00069 | 30.631 | 30.679 | +0.048 |
+| O (36)  | 257.90358 | 257.91387 | +0.01029 | 7.557 | 5.143 | -2.414 |
+
+The largest single-atom charge change anywhere in the cell is -0.00699 e on
+Fe13, one of the two flipped sites. Its local moment reverses completely
+(+4.19 to -4.20 uB) while its Bader charge moves by seven thousandths of an
+electron.
+
+### Responsive versus non-responsive oxygen
+
+The twelve oxygen sites identified in the A1 analysis as responsive
+(O32, 33, 34, 35, 37, 38, 48, 50, 51, 52, 53, 56; each neighbouring Fe13 or
+Fe16) behave as follows:
+
+| Subset | n | sum dq (e) | sum d\|m\| (uB) |
+|---|---|---|---|
+| responsive | 12 | +0.01590 | -2.3670 |
+| non-responsive | 24 | -0.00562 | -0.0470 |
+
+The moment response separates the two subsets by a factor of about fifty;
+the charge response does not separate them at all. Within the responsive
+set the sign of dq is mixed (for example O32 -0.00021, O33 +0.00224,
+O38 -0.00108, O53 +0.00392), which is the behaviour expected of numerical
+scatter rather than of a systematic charge transfer.
+
+### Spin-channel decomposition
+
+Writing N = N_up + N_down and m = N_up - N_down for a Bader basin,
+
+  dN_up   = (dN + dm)/2
+  dN_down = (dN - dm)/2
+
+For a typical responsive site (O32: dN = -0.00021 e, dm = -0.202 uB) this
+gives dN_up = -0.101 and dN_down = +0.101. About one tenth of an electron
+moves between spin channels while the total occupancy of the basin is
+unchanged. This is spin-channel redistribution, not oxidation or reduction.
+
+### Interpretation
+
+Fe spin reconfiguration changes the projected oxygen spin polarization by
+32% while leaving the oxygen electron population unchanged to within a few
+thousandths of an electron per site. Oxygen magnetic response and oxygen
+redox are therefore distinct observables in this system, and a change in
+projected local moment cannot by itself be read as evidence of ligand
+redox activity.
+
+Because no site anywhere in the cell shows a charge change above 0.007 e,
+decomposing the charge response into spin and geometry contributions (the
+A2 cross-static design applied to charge) is not warranted: there is no
+charge response to decompose. The two A2 static runs were therefore left
+with LCHARG = False and no further charge-density runs were made.
+
+### Limitations
+
+Bader charge is a partition of the total density, not a formal oxidation
+state, and the absence of a Bader charge change does not establish that
+TM-O covalency is unchanged: hybridization can be redistributed with the
+total basin population held fixed. Spin-resolved PDOS, and if the
+projections validate, COHP/ICOHP, are needed for the covalency question.
+This analysis covers Vac02 only, at a single Na composition (x = 0.611),
+and compares one pair of magnetic configurations; it does not address how
+oxygen charge evolves along the Na extraction series, which is the central
+question of the redox-inventory study.
