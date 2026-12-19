@@ -68,3 +68,71 @@ Mn28 and Mn29 are Mn3+, Mn21-27 are Mn4+, identically in all four runs:
 
 - FIM and flip energies/moments come from different relaxed geometries; the magnetic vs structural contributions are separated by the planned 2x2 cross-calculation (A2).
 - Site projections depend on the VASP projection sphere and are not Bader charges.
+
+## A2 cross-static decomposition: isolating spin from geometry (Vac02, IV-H.2)
+
+### Motivation
+
+The oxygen spin-response result above (Run1 vs Run2, fully relaxed FIM and
+flip configurations) changes both the Fe spin configuration and the relaxed
+geometry simultaneously. A reviewer could argue the 31.9% drop in summed
+|m(O)| reflects the geometry change rather than the spin reconfiguration
+itself, since FIM_relaxed and flip_relaxed are two different optimized
+structures.
+
+To isolate the two effects, two single-point static calculations (IBRION=-1,
+NSW=0, same ENCUT/KPOINTS/ISMEAR as the IV-H.2 relaxations) were run:
+
+- Run3 (FIMgeom_flipspin): POSCAR = Run1 CONTCAR (FIM-relaxed geometry,
+  unchanged), MAGMOM = Run2 INCAR values (flip spin state: Fe13, Fe16 set to
+  -4.2, all other Fe +4.2).
+- Run4 (flipgeom_FIMspin): POSCAR = Run2 CONTCAR (flip-relaxed geometry,
+  unchanged), MAGMOM = Run1 INCAR values (FIM spin state: all Fe +4.2).
+
+Both jobs converged in 28 electronic steps with no ionic relaxation, so the
+atomic positions are identical to their source CONTCAR in every case.
+
+### Results
+
+| Run | Geometry | Spin | Total energy (eV) | Total moment (uB) | sum \|m(O)\| (uB) |
+|---|---|---|---|---|---|
+| Run1 (relaxed) | FIM | FIM | -418.89429907 | 16 | 7.557 |
+| Run3 (static)  | FIM | flip | -418.94080932 | -4.0000001 | 5.137 |
+| Run2 (relaxed) | flip | flip | -418.94593116 | -4 | 5.143 |
+| Run4 (static)  | flip | FIM | -418.88881224 | 15.9999967 | 7.555 |
+
+Fe13 and Fe16 moments confirm the intended spin state in both static runs
+(Run3: Fe13 = -4.201, Fe16 = -4.205, all other Fe +4.18 to +4.21; Run4: all
+Fe12-20 +4.19 to +4.21, no flipped sites).
+
+### Interpretation
+
+Holding geometry fixed at the FIM-relaxed structure and only flipping the
+spin label reproduces essentially the same oxygen-moment drop as the full
+relaxation comparison:
+
+- Geometry fixed, spin flipped (Run1 -> Run3): 7.557 -> 5.137 (-32.0%)
+- Full relaxation (Run1 -> Run2): 7.557 -> 5.143 (-31.9%)
+
+The two numbers agree to within 0.1 percentage points. Reversing the test
+(flip-relaxed geometry, FIM spin imposed, Run4) restores sum |m(O)| to 7.555,
+matching Run1 almost exactly, again with the geometry held fixed at the
+flip-relaxed structure.
+
+This 2x2 cross design shows that the oxygen spin-polarization change is
+attributable to the Fe spin reconfiguration itself, not to the small
+accompanying change in relaxed geometry. The same conclusion holds for the
+total energy difference: the spin-only energy changes (Run1-Run3:
+-46.510 meV; Run4-Run2: -57.119 meV) account for most of the fully-relaxed
+energy difference (Run1-Run2: -51.632 meV), with geometry relaxation
+contributing a smaller residual.
+
+### Caveat
+
+This decomposition was performed for Vac02 only (not yet repeated for
+Vac11); the two static calculations use the same k-mesh and ENCUT as the
+IV-H.2 relaxations, so energies are directly comparable to the relaxed
+endpoints. As before, these are projected local-moment magnitudes rather
+than Bader charges, so they report spin polarization, not net charge
+transfer; Bader analysis on the existing IV-H.2 CHGCAR/AECCAR files is
+pending.

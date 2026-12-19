@@ -1,0 +1,5 @@
+run,geometry_source,spin_source,job_id,total_energy_eV,total_moment_uB,sum_abs_mO_uB,Fe13_moment,Fe16_moment,electronic_steps
+Run1_FIM_relaxed,FIM_relaxed,FIM,22803537,-418.89429907,16,7.557,4.19,4.19,NA
+Run2_flip_relaxed,flip_relaxed,flip,22803540,-418.94593116,-4,5.143,-4.2,-4.2,NA
+Run3_FIMgeom_flipspin,FIM_relaxed,flip,22845601,-418.94080932,-4.0000001,5.137,-4.201,-4.205,28
+Run4_flipgeom_FIMspin,flip_relaxed,FIM,22845602,-418.88881224,15.9999967,7.555,4.202,4.205,28
