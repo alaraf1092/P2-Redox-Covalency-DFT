@@ -166,83 +166,128 @@ than Bader charges, so they report spin polarization, not net charge
 transfer; Bader analysis on the existing IV-H.2 CHGCAR/AECCAR files is
 pending.
 
-## A3 Bader analysis: charge is unchanged while spin polarization drops (Vac02, IV-H.2)
+## A3 Bader analysis: oxygen spin polarization versus basin electron population (Vac02, IV-H.2)
+
+Revision note: this section replaces the first version (commit b29f977). That
+version combined Bader electron populations with VASP projected moments
+(RWIGS-sphere values from the OUTCAR magnetization table) in a spin-channel
+decomposition. The two quantities come from different spatial partitions, so
+that decomposition was not valid. All spin quantities below are integrated
+over the same Bader basins as the charge. The first version also described
+the small charge changes as numerical scatter; the analysis below shows a
+small but resolved net charge response.
 
 ### Method
 
-Bader charges were computed from the existing IV-H.2 relaxation outputs for
-Vac02 FIM_reference and Fe13_Fe16_flip (no new VASP runs, zero SU), using
-chgsum.pl AECCAR0 AECCAR2 to build the all-electron reference and
-bader CHGCAR -ref CHGCAR_sum. Both runs gave 65 Bader maxima for 65 atoms,
-zero vacuum charge, and 536.0000 electrons, matching the POTCAR valence
-total exactly.
+- Charge: bader CHGCAR -ref CHGCAR_sum, where CHGCAR_sum = AECCAR0 + AECCAR2.
+  Run with both the default on-grid method (with automatic refinement) and
+  the weight method (-b weight), on the same 180 x 180 x 224 grid.
+- Spin: the magnetization block of the ISPIN = 2 CHGCAR was extracted to
+  CHGCAR_mag and integrated over the charge-defined basins
+  (bader -vac off CHGCAR_mag -ref CHGCAR_sum).
+- No new VASP calculations (zero SU). Inputs are the IV-H.2 Vac02
+  FIM_reference and Fe13_Fe16_flip relaxation outputs.
 
-### Group sums
+### Checks
 
-| Group | q FIM (e) | q flip (e) | dq (e) | sum \|m\| FIM | sum \|m\| flip | d sum \|m\| |
-|---|---|---|---|---|---|---|
-| Na (11) | 67.44532 | 67.44648 | +0.00117 | - | - | - |
-| Fe (9)  | 110.06950 | 110.05736 | -0.01215 | 37.804 | 37.752 | -0.052 |
-| Mn (9)  | 100.58160 | 100.58229 | +0.00069 | 30.631 | 30.679 | +0.048 |
-| O (36)  | 257.90358 | 257.91387 | +0.01029 | 7.557 | 5.143 | -2.414 |
+- 65 Bader maxima for 65 atoms, zero vacuum charge, 536.0000 electrons in
+  both runs and both methods.
+- Basin-integrated magnetization sums to +16.0000 uB (FIM) and -4.0000 uB
+  (flip), equal to the OUTCAR total moments.
+- Fe13 and Fe16 Bader moments: +4.202 / +4.206 uB (FIM), -4.192 / -4.197 uB
+  (flip).
 
-The largest single-atom charge change anywhere in the cell is -0.00699 e on
-Fe13, one of the two flipped sites. Its local moment reverses completely
-(+4.19 to -4.20 uB) while its Bader charge moves by seven thousandths of an
-electron.
+### Internal scale: Bader signature of one formal redox step
 
-### Responsive versus non-responsive oxygen
+In the FIM cell, the Jahn-Teller-distorted Mn3+ sites (Mn28, Mn29) and the
+Mn4+ sites (Mn21-27) give:
 
-The twelve oxygen sites identified in the A1 analysis as responsive
-(O32, 33, 34, 35, 37, 38, 48, 50, 51, 52, 53, 56; each neighbouring Fe13 or
-Fe16) behave as follows:
+| Method | mean N(Mn4+) | spread Mn4+ | mean N(Mn3+) | N(Mn3+) - N(Mn4+) |
+|---|---|---|---|---|
+| default | 11.14534 | 0.00675 | 11.28210 | +0.13676 |
+| weight  | 11.15016 | 0.00825 | 11.28768 | +0.13752 |
 
-| Subset | n | sum dq (e) | sum d\|m\| (uB) |
+One formal Mn redox step therefore corresponds to about 0.14 e in this
+calculation. This scale is calibrated on Mn; the Bader signature of a
+ligand-hole state on oxygen is not established and may differ.
+
+### Method sensitivity
+
+Across all 65 atoms, the difference in dN (flip - FIM) between the default
+and weight methods is at most 0.00117 e (rms 0.00033 e); for oxygen, at
+most 0.00092 e (rms 0.00031 e). This bounds algorithmic sensitivity on a
+fixed grid only. Grid refinement has not been performed.
+
+### Results
+
+Summed oxygen moments:
+
+| Partition | FIM (uB) | flip (uB) | change |
 |---|---|---|---|
-| responsive | 12 | +0.01590 | -2.3670 |
-| non-responsive | 24 | -0.00562 | -0.0470 |
+| Bader basin, sum abs m(O) | 8.4443 | 5.3705 | -36.4% |
+| Projected (RWIGS), sum abs m(O) | 7.557 | 5.143 | -31.9% |
 
-The moment response separates the two subsets by a factor of about fifty;
-the charge response does not separate them at all. Within the responsive
-set the sign of dq is mixed (for example O32 -0.00021, O33 +0.00224,
-O38 -0.00108, O53 +0.00392), which is the behaviour expected of numerical
-scatter rather than of a systematic charge transfer.
+The Bader basins capture more oxygen moment than the projection spheres;
+the relative drop is larger, not smaller, under the Bader partition.
 
-### Spin-channel decomposition
+Oxygen subsets (default method, dN = N_flip - N_FIM):
 
-Writing N = N_up + N_down and m = N_up - N_down for a Bader basin,
+| Subset | n | sum dN (e) | mean dN (e) | MAE (e) | RMS (e) | max abs dN (e) | sum dm_Bader (uB) |
+|---|---|---|---|---|---|---|---|
+| responsive | 12 | +0.01590 | +0.00133 | 0.00176 | 0.00216 | 0.00392 | -3.0034 |
+| non-responsive | 24 | -0.00562 | -0.00023 | 0.00051 | 0.00079 | 0.00209 | -0.0704 |
 
-  dN_up   = (dN + dm)/2
-  dN_down = (dN - dm)/2
+Pearson correlation between dN and dm_Bader over the 36 oxygen sites:
+r = -0.48.
 
-For a typical responsive site (O32: dN = -0.00021 e, dm = -0.202 uB) this
-gives dN_up = -0.101 and dN_down = +0.101. About one tenth of an electron
-moves between spin channels while the total occupancy of the basin is
-unchanged. This is spin-channel redistribution, not oxidation or reduction.
+Same-basin spin-channel decomposition (dN_up = (dN + dm)/2,
+dN_down = (dN - dm)/2, both from Bader basins): at the twelve responsive
+sites dN_up ranges from -0.110 to -0.139 e and dN_down from +0.114 to
++0.138 e. Per-site values are in
+05_results/na_extraction/A3_bader_charge_vs_moment_Vac02.csv.
+
+Group sums (default method): Fe -0.01215 e, O +0.01029 e, Na +0.00117 e,
+Mn +0.00069 e. The largest single-atom change is -0.00699 e on Fe13.
+
+A secondary group of six oxygen sites (O30, O31, O36, O49, O54, O55) shows a
+small coherent response (dm_Bader -0.009 to -0.010 uB, dN -0.0007 to
+-0.0021 e), while the remaining eighteen non-responsive sites change by
+less than 0.0012 uB. Its structural origin has not been assigned.
 
 ### Interpretation
 
-Fe spin reconfiguration changes the projected oxygen spin polarization by
-32% while leaving the oxygen electron population unchanged to within a few
-thousandths of an electron per site. Oxygen magnetic response and oxygen
-redox are therefore distinct observables in this system, and a change in
-projected local moment cannot by itself be read as evidence of ligand
-redox activity.
+Within the same Bader basins, Fe spin reversal transfers about 0.12-0.14 e
+between spin channels at each responsive oxygen while changing the net
+basin population by at most 0.004 e, under 3% of the Bader difference
+between Mn3+ and Mn4+ in the same cell.
 
-Because no site anywhere in the cell shows a charge change above 0.007 e,
-decomposing the charge response into spin and geometry contributions (the
-A2 cross-static design applied to charge) is not warranted: there is no
-charge response to decompose. The two A2 static runs were therefore left
-with LCHARG = False and no further charge-density runs were made.
+The net charge response is not zero. Responsive oxygens gain on average
++0.0013 e per site, the sign agrees between the two Bader methods at ten of
+the twelve sites, and the magnitude exceeds the method sensitivity. dN and
+dm_Bader are moderately anticorrelated (r = -0.48). At cell level this
+amounts to a redistribution of about 0.01 e from Fe to O, roughly one tenth
+of the single-step Mn redox scale, spread over many sites.
+
+Oxygen spin polarization and oxygen basin population are therefore strongly
+but not completely decoupled. A change in oxygen moment, projected or
+Bader-integrated, cannot by itself be read as oxygen redox activity.
 
 ### Limitations
 
-Bader charge is a partition of the total density, not a formal oxidation
-state, and the absence of a Bader charge change does not establish that
-TM-O covalency is unchanged: hybridization can be redistributed with the
-total basin population held fixed. Spin-resolved PDOS, and if the
-projections validate, COHP/ICOHP, are needed for the covalency question.
-This analysis covers Vac02 only, at a single Na composition (x = 0.611),
-and compares one pair of magnetic configurations; it does not address how
-oxygen charge evolves along the Na extraction series, which is the central
-question of the redox-inventory study.
+- Grid convergence of the differential Bader populations has not been
+  tested; only method sensitivity on a fixed grid is reported.
+- The two configurations are independently relaxed, so the charge
+  differences contain both magnetic and structural contributions. The A2
+  static runs were made without charge-density output, so cancellation
+  between spin-induced and geometry-induced charge changes cannot be
+  excluded. A separate decomposition was not prioritized given the small
+  net differences.
+- Bader populations are not formal oxidation states. Small population
+  changes do not establish that TM-O hybridization or ligand-hole character
+  is unchanged; spin-resolved PDOS and validated bonding descriptors are
+  needed for that question.
+- The redox scale is calibrated on Mn, not oxygen.
+- Vac02 only, at a single Na composition (x = 0.611). This is a
+  fixed-composition control for the redox-inventory study and does not by
+  itself determine how charge compensation is distributed during
+  desodiation.
