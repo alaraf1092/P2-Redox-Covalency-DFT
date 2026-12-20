@@ -207,9 +207,14 @@ Mn4+ sites (Mn21-27) give:
 | default | 11.14534 | 0.00675 | 11.28210 | +0.13676 |
 | weight  | 11.15016 | 0.00825 | 11.28768 | +0.13752 |
 
-One formal Mn redox step therefore corresponds to about 0.14 e in this
-calculation. This scale is calibrated on Mn; the Bader signature of a
-ligand-hole state on oxygen is not established and may differ.
+The Mn3+ assignment of Mn28 and Mn29 rests on two independent probes: larger
+local moments (about 3.90 versus 3.27 uB) and Jahn-Teller-elongated MnO6
+octahedra (mean Mn-O 2.04-2.05 A with two long bonds), against near-regular
+Mn4+ octahedra (mean Mn-O 1.95 A). The contrast of about 0.14 e is used as an
+internal reference scale for redox-associated Bader population differences
+in this calculation. It is calibrated on Mn and is not a detection threshold
+for oxygen-centred redox; the Bader signature of a ligand-hole state may
+differ.
 
 ### Method sensitivity
 
@@ -237,8 +242,21 @@ Oxygen subsets (default method, dN = N_flip - N_FIM):
 | responsive | 12 | +0.01590 | +0.00133 | 0.00176 | 0.00216 | 0.00392 | -3.0034 |
 | non-responsive | 24 | -0.00562 | -0.00023 | 0.00051 | 0.00079 | 0.00209 | -0.0704 |
 
-Pearson correlation between dN and dm_Bader over the 36 oxygen sites:
-r = -0.48.
+The correlation between dN and signed dm_Bader depends on how the sites are
+grouped:
+
+| Set | n | Pearson r |
+|---|---|---|
+| all oxygen | 36 | -0.48 |
+| responsive | 12 | +0.81 |
+| non-responsive | 24 | +0.92 |
+
+Within each subset, sites with a larger moment loss gain less population or
+lose population. The negative value over all 36 sites arises because the
+responsive subset combines a large moment loss with a small positive mean
+population change; it reflects the contrast between subsets, not a common
+site-level trend. Neighbouring oxygens respond to the same Fe perturbation
+and are not independent observations, so no significance test is attached.
 
 Same-basin spin-channel decomposition (dN_up = (dN + dm)/2,
 dN_down = (dN - dm)/2, both from Bader basins): at the twelve responsive
@@ -256,37 +274,58 @@ less than 0.0012 uB. Its structural origin has not been assigned.
 
 ### Interpretation
 
-Within the same Bader basins, Fe spin reversal transfers about 0.12-0.14 e
-between spin channels at each responsive oxygen while changing the net
-basin population by at most 0.004 e, under 3% of the Bader difference
-between Mn3+ and Mn4+ in the same cell.
+Between the two relaxed magnetic configurations, integration of the
+magnetization density over the charge-defined Bader basins shows a
+redistribution of 0.11-0.14 e between spin channels at each of the twelve
+responsive oxygen sites, while the net basin population at those sites
+changes by at most 0.004 e, about 32 times smaller. The A2 cross-static
+calculations attribute the oxygen moment change predominantly to the
+magnetic configuration rather than to the accompanying relaxation; the
+Bader quantities here are taken from the relaxed endpoints and are not
+themselves decomposed into spin and geometry contributions.
 
-The net charge response is not zero. Responsive oxygens gain on average
-+0.0013 e per site, the sign agrees between the two Bader methods at ten of
-the twelve sites, and the magnitude exceeds the method sensitivity. dN and
-dm_Bader are moderately anticorrelated (r = -0.48). At cell level this
-amounts to a redistribution of about 0.01 e from Fe to O, roughly one tenth
-of the single-step Mn redox scale, spread over many sites.
+For scale, 0.004 e is under 3% of the Mn3+/Mn4+ Bader population contrast in
+the same cell (0.137 e).
 
-Oxygen spin polarization and oxygen basin population are therefore strongly
-but not completely decoupled. A change in oxygen moment, projected or
-Bader-integrated, cannot by itself be read as oxygen redox activity.
+A small but nonzero net population response is obtained on the present
+grid. Responsive oxygens gain on average +0.0013 e per site. Their mean
+absolute change (0.0018 e) is about six times the fixed-grid method
+sensitivity for oxygen (rms 0.0003 e), and the sign agrees between the two
+Bader methods at ten of the twelve sites. Differential grid convergence has
+not been tested.
+
+The site-level relation between population and moment changes is not a
+single trend: it is positive within each subset and negative only when the
+subsets are pooled (see Results). It is reported descriptively.
+
+At the cell level, the population changes are dominated by a decrease on Fe
+(-0.012 e) and an increase on O (+0.010 e), consistent with a small Fe-O
+charge redistribution spread over many sites and below one tenth of the
+Mn3+/Mn4+ contrast.
+
+Oxygen spin polarization and net oxygen basin population are therefore
+strongly decoupled in magnitude, although a residual association remains.
+Changes in oxygen moments, whether projected or Bader-integrated, are
+insufficient on their own to establish oxygen-centred redox activity.
 
 ### Limitations
 
 - Grid convergence of the differential Bader populations has not been
-  tested; only method sensitivity on a fixed grid is reported.
-- The two configurations are independently relaxed, so the charge
-  differences contain both magnetic and structural contributions. The A2
-  static runs were made without charge-density output, so cancellation
-  between spin-induced and geometry-induced charge changes cannot be
-  excluded. A separate decomposition was not prioritized given the small
-  net differences.
+  established; only fixed-grid method sensitivity has been assessed.
+- The two magnetic configurations were independently relaxed, so the
+  population differences may contain both magnetic and structural
+  contributions. The A2 cross-static calculations were run without
+  charge-density output, so cancellation between spin-induced and
+  geometry-induced population changes cannot be excluded. A separate
+  decomposition was not prioritized given the small combined differences.
 - Bader populations are not formal oxidation states. Small population
   changes do not establish that TM-O hybridization or ligand-hole character
   is unchanged; spin-resolved PDOS and validated bonding descriptors are
-  needed for that question.
-- The redox scale is calibrated on Mn, not oxygen.
+  required for that question.
+- The Mn3+/Mn4+ Bader contrast is an internal reference scale, not a
+  quantitative threshold for oxygen-centred redox.
+- Correlations are descriptive; oxygen sites are not independent
+  observations.
 - Vac02 only, at a single Na composition (x = 0.611). This is a
   fixed-composition control for the redox-inventory study and does not by
   itself determine how charge compensation is distributed during
