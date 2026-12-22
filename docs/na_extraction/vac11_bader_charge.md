@@ -74,3 +74,63 @@ establish oxygen-centred redox or ligand-hole character.
 
 For the Vac02 charge and spin analysis, see
 [oxygen_ligand.md](oxygen_ligand.md).
+
+## Spin, method and grid checks
+
+This section extends the charge comparison above and supersedes any statement there that spin, method or grid sensitivity is untested. All differences are Fe13_Fe16_flip minus FIM_reference. The 12 responsive oxygens (O32-35, O37, O38, O48, O50-53, O56) are the sites identified in the earlier projected-moment analysis.
+
+### Runs
+
+| Check | Job | Type |
+|---|---|---|
+| Spin in charge-defined basins | 22882001 | post-processing |
+| Default vs weight partitioning, 180x180x224 | 22884299 | post-processing |
+| Matched static densities, 180x180x224 and 216x216x270 | 22887902-22887905 | VASP static |
+| Charge and spin Bader on the four static densities | 22904323 | post-processing |
+
+Within each grid pair only NGXF, NGYF and NGZF differ. Every density gives 65 Bader maxima, 536.00000 electrons and total moments of +16.000 (FIM) or -4.000 (flip) muB.
+
+### Responsive oxygens (12 sites)
+
+| Density and method | Mean dN (e) | Max abs dN (e) |
+|---|---|---|
+| Relaxation density, default | +0.00095 | 0.0030 |
+| Relaxation density, weight | +0.00103 | 0.0027 |
+| Static 180x180x224, default | +0.00097 | 0.0030 |
+| Static 216x216x270, default | +0.00099 | 0.0035 |
+
+| Sensitivity of site-level dN, responsive oxygens | rms (e) | Max (e) |
+|---|---|---|
+| Method (weight - default) | 0.00048 | 0.00099 |
+| Grid (fine - baseline) | 0.00063 | 0.00110 |
+
+The Bader moment change is grid-stable: site-level differences are at most 0.00024 muB. The mean change is -0.250 muB per responsive site, and the summed absolute oxygen moment falls by 36.29% (baseline) and 36.31% (fine grid). The 12 largest moment changes are the same 12 sites on both grids.
+
+### Group sums of dN (e per cell)
+
+| Group | 180x180x224 | 216x216x270 |
+|---|---|---|
+| Fe | -0.01031 | -0.01097 |
+| O | +0.00894 | +0.00887 |
+| Na | +0.00113 | +0.00168 |
+| Mn | +0.00024 | +0.00042 |
+
+The Mn3+/Mn4+ population contrast (Mn28 and Mn29 minus the other seven Mn, FIM) is 0.135 e on the baseline grid and 0.136 e on the fine grid.
+
+### Energy
+
+The flip minus FIM energy is -48.916 meV per cell on the baseline grid and -48.915 meV on the fine grid. The two states have different relaxed geometries, so this is not a fixed-geometry spin-flip energy.
+
+### What is supported
+
+- The net population change at each responsive oxygen stays below 0.004 e, under 3% of the internal Mn3+/Mn4+ contrast, while about 0.12-0.14 e shifts between spin channels.
+- The mean change of about +0.001 e per responsive oxygen is reproduced by both partitioning methods and both grids.
+- Individual site dN values are uncertain by up to about 0.001 e. O37 changes sign between grids, and O32 falls from +0.00106 to +0.00007 e between methods. Signs and rankings of single sites, and site-level correlations between dN and dm, should not be interpreted.
+
+### Limits
+
+- Two grids bound the sensitivity; they do not establish an asymptotic limit.
+- The grid test covers Vac11 only.
+- The weight method was applied to charge only, on the baseline grid.
+- The two states were relaxed independently, so spin and geometry contributions to dN are not separated.
+- Bader populations are partition-dependent and are not formal oxidation states. These results do not by themselves establish or exclude oxygen redox or a change in metal-oxygen covalency.
