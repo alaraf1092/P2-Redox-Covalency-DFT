@@ -1,0 +1,39 @@
+GATES (EIGENVAL with k-weights; Fe moments from PDOS)
+  V11 FIM                  electrons 536.0000  moment +16.0000  gap 0.374 eV  Fe13 +4.203  Fe16 +4.203
+  V11 flip                 electrons 536.0000  moment -4.0000  gap 0.478 eV  Fe13 -4.202  Fe16 -4.202
+  Q1 FIM geom, FIM spin    electrons 536.0000  moment +16.0000  gap 0.300 eV  Fe13 +4.201  Fe16 +4.205
+  Q2 flip geom, flip spin  electrons 536.0000  moment -4.0000  gap 0.394 eV  Fe13 -4.200  Fe16 -4.203
+  Q3 FIM geom, flip spin   electrons 536.0000  moment -4.0000  gap 0.388 eV  Fe13 -4.201  Fe16 -4.205
+  Q4 flip geom, FIM spin   electrons 536.0000  moment +16.0000  gap 0.307 eV  Fe13 +4.202  Fe16 +4.205
+  same geometry, Q1 and Q3: max lattice diff 0.00e+00 A, max atom shift 0.00e+00 A
+  same geometry, Q2 and Q4: max lattice diff 0.00e+00 A, max atom shift 0.00e+00 A
+  Vac11: 12 largest |dm| in its own data = responsive list: True
+  Vac02: 12 largest |dm| in its own data = responsive list: True
+
+OCCUPIED O 2p PER SITE (midgap cutoff; dN = up + down, dm = up - down)
+                                  group    |  dN mean  mean||     rms   max|| |  dm mean  mean||     rms   max||
+Vac11 total                       resp 12  |  +0.0001  0.0005  0.0006  0.0010 |  -0.1875  0.1875  0.1877  0.2017
+Vac11 total                       other 24 |  +0.0000  0.0002  0.0002  0.0005 |  -0.0019  0.0019  0.0030  0.0066
+Vac02 total Q2-Q1                 resp 12  |  +0.0000  0.0005  0.0006  0.0009 |  -0.1874  0.1874  0.1877  0.2058
+Vac02 total Q2-Q1                 other 24 |  -0.0000  0.0002  0.0003  0.0007 |  -0.0019  0.0019  0.0030  0.0065
+Vac02 spin Q3-Q1 (FIM geom)       resp 12  |  -0.0015  0.0015  0.0017  0.0032 |  -0.1888  0.1888  0.1890  0.2066
+Vac02 spin Q3-Q1 (FIM geom)       other 24 |  -0.0002  0.0002  0.0004  0.0009 |  -0.0014  0.0014  0.0022  0.0049
+Vac02 spin Q2-Q4 (flip geom)      resp 12  |  -0.0016  0.0016  0.0019  0.0035 |  -0.1878  0.1878  0.1881  0.2064
+Vac02 spin Q2-Q4 (flip geom)      other 24 |  -0.0002  0.0002  0.0004  0.0009 |  -0.0014  0.0014  0.0022  0.0047
+Vac02 geometry Q4-Q1 (FIM spin)   resp 12  |  +0.0016  0.0016  0.0018  0.0032 |  +0.0004  0.0009  0.0010  0.0020
+Vac02 geometry Q4-Q1 (FIM spin)   other 24 |  +0.0001  0.0002  0.0002  0.0005 |  -0.0005  0.0005  0.0008  0.0018
+Vac02 geometry Q2-Q3 (flip spin)  resp 12  |  +0.0015  0.0015  0.0016  0.0027 |  +0.0014  0.0014  0.0016  0.0029
+Vac02 geometry Q2-Q3 (flip spin)  other 24 |  +0.0002  0.0002  0.0002  0.0005 |  -0.0004  0.0005  0.0008  0.0018
+Vac02 interaction Q2-Q3-Q4+Q1     resp 12  |  -0.0001  0.0002  0.0002  0.0005 |  +0.0010  0.0011  0.0013  0.0022
+Vac02 interaction Q2-Q3-Q4+Q1     other 24 |  +0.0000  0.0000  0.0000  0.0001 |  +0.0000  0.0000  0.0001  0.0002
+
+CUTOFF TEST: responsive O mean dN (dm) with the cutoff at 40, 50 and 60% of the gap
+Vac11 total                         +0.00009 (-0.18750)  +0.00009 (-0.18750)  +0.00009 (-0.18750)
+Vac02 total Q2-Q1                   +0.00001 (-0.18743)  +0.00001 (-0.18743)  +0.00001 (-0.18743)
+Vac02 spin Q3-Q1 (FIM geom)         -0.00148 (-0.18878)  -0.00148 (-0.18878)  -0.00148 (-0.18878)
+Vac02 spin Q2-Q4 (flip geom)        -0.00158 (-0.18783)  -0.00158 (-0.18783)  -0.00158 (-0.18783)
+Vac02 geometry Q4-Q1 (FIM spin)     +0.00159 (+0.00041)  +0.00159 (+0.00041)  +0.00159 (+0.00041)
+Vac02 geometry Q2-Q3 (flip spin)    +0.00149 (+0.00136)  +0.00149 (+0.00136)  +0.00149 (+0.00136)
+Vac02 interaction Q2-Q3-Q4+Q1       -0.00009 (+0.00095)  -0.00009 (+0.00095)  -0.00009 (+0.00095)
+
+ALL GATES PASSED. Saved fig_pdos_spin_transfer.png and .pdf
