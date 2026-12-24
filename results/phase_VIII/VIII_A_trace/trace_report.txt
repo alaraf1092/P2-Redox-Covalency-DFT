@@ -1,0 +1,242 @@
+TRACE (read-only). Runs with OSZICAR under 04_jobs: Na12 15, Na11 245
+
+A. TOTAL-MOMENT CENSUS (rounded uB: number of runs)
+  Na12: +75: 15
+  Na11: -14: 2, -4: 29, +0: 3, +2: 7, +4: 10, +6: 50, +12: 8, +14: 2, +16: 66, +22: 21, +24: 5, +58: 2, +74: 40
+  Na12 runs that are NOT ferromagnetic (|mag| != 75):
+    none
+
+B. Na11 MAGNETIC-STATE COMPARISONS (same vacancy, same ENCUT, k-mesh and run type; lowest E0 per total moment)
+  Vac02 | ENCUT 1000 | k G4x4x3 | static: mag -4: +0.0 meV (na_extraction/x0611_single_vacancies/phase_IVE_cutoff_anchor_r1/Vac02/Fe13_Fe16_flip/E1000_K443); mag +16: +51.7 meV (na_extraction/x0611_single_vacancies/phase_IVE_cutoff_anchor_r1/Vac02/FIM_reference/E1000_K443)
+  Vac02 | ENCUT 550.0 | k G2x2x1 | relax: mag -4: +0.0 meV (na_extraction/x0611_single_vacancies/Na11_Vac02/magnetostructural_relaxation_r1/Fe13_Fe16_flip); mag +6: +24.5 meV (na_extraction/x0611_single_vacancies/Na11_Vac02/magnetostructural_relaxation_r1/Fe16_flip); mag +16: +50.6 meV (na_extraction/x0611_single_vacancies/Na11_Vac02/magnetic_relaxation_r2/Fe_up_Mn_down); mag +74: +488.9 meV (na_extraction/x0611_single_vacancies/Na11_Vac02/relax_restart_r2)
+  Vac11 | ENCUT 550.0 | k G2x2x1 | relax: mag -4: +0.0 meV (na_extraction/x0611_single_vacancies/Na11_Vac11/magnetostructural_relaxation_r1/Fe13_Fe16_flip); mag +6: +22.6 meV (na_extraction/x0611_single_vacancies/Na11_Vac11/magnetostructural_relaxation_r1/Fe16_flip); mag +16: +46.4 meV (na_extraction/x0611_single_vacancies/Na11_Vac11/magnetic_relaxation_r2/Fe_up_Mn_down)
+  Vac01 | ENCUT 550.0 | k G3x3x2 | static: mag +16: +0.0 meV (na_extraction/x0611_single_vacancies/Na11_Vac01/magnetic_static_r1/Fe_up_Mn_down); mag +6: +44.2 meV (na_extraction/x0611_single_vacancies/Na11_Vac01/magnetic_sampling_relaxed_r1/Fe_single_flip); mag +14: +78.0 meV (na_extraction/x0611_single_vacancies/Na11_Vac01/magnetic_sampling_relaxed_r1/FeMn_pair_flip); mag +24: +138.8 meV (na_extraction/x0611_single_vacancies/Na11_Vac01/magnetic_sampling_relaxed_r1/Mn_single_flip); mag +2: +158.7 meV (na_extraction/x0611_single_vacancies/Na11_Vac01/magnetic_sampling_relaxed_r1/spatial_x_split); mag +4: +287.6 meV (na_extraction/x0611_single_vacancies/Na11_Vac01/magnetic_sampling_relaxed_r1/spatial_y_split); mag +74: +460.8 meV (na_extraction/x0611_single_vacancies/Na11_Vac01/magnetic_sampling_relaxed_r1/FM_control)
+  Vac02 | ENCUT 550.0 | k G3x3x2 | static: mag +6: +0.0 meV (na_extraction/x0611_single_vacancies/Na11_Vac02/magnetic_single_site_refinement_r1/Fe_flip_atom13); mag +16: +24.4 meV (na_extraction/x0611_single_vacancies/Na11_Vac02/magnetic_static_r2/Fe_up_Mn_down); mag +22: +105.9 meV (na_extraction/x0611_single_vacancies/Na11_Vac02/magnetic_single_site_refinement_r1/Mn_flip_atom25); mag +12: +142.6 meV (na_extraction/x0611_single_vacancies/Na11_Vac02/magnetic_sampling_relaxed_r1/FeMn_pair_flip); mag +24: +161.5 meV (na_extraction/x0611_single_vacancies/Na11_Vac02/magnetic_single_site_refinement_r1/Mn_flip_atom28); mag +2: +264.6 meV (na_extraction/x0611_single_vacancies/Na11_Vac02/magnetic_sampling_relaxed_r1/spatial_x_split); mag +0: +273.7 meV (na_extraction/x0611_single_vacancies/Na11_Vac02/magnetic_sampling_relaxed_r1/spatial_y_split); mag +58: +391.4 meV (na_extraction/x0611_single_vacancies/Na11_Vac02/magnetic_sampling_r1/Mn_high2_down); mag +74: +458.2 meV (na_extraction/x0611_single_vacancies/Na11_Vac02/magnetic_sampling_r1/FM_control)
+  Vac03 | ENCUT 550.0 | k G3x3x2 | static: mag +16: +0.0 meV (na_extraction/x0611_single_vacancies/Na11_Vac03/magnetic_static_r1/Fe_up_Mn_down); mag +6: +56.6 meV (na_extraction/x0611_single_vacancies/Na11_Vac03/magnetic_sampling_relaxed_r1/Fe_single_flip); mag +12: +108.0 meV (na_extraction/x0611_single_vacancies/Na11_Vac03/magnetic_sampling_relaxed_r1/FeMn_pair_flip); mag +22: +118.4 meV (na_extraction/x0611_single_vacancies/Na11_Vac03/magnetic_sampling_relaxed_r1/Mn_single_flip); mag +0: +209.7 meV (na_extraction/x0611_single_vacancies/Na11_Vac03/magnetic_sampling_relaxed_r1/spatial_x_split); mag +4: +263.9 meV (na_extraction/x0611_single_vacancies/Na11_Vac03/magnetic_sampling_relaxed_r1/spatial_y_split); mag +74: +428.4 meV (na_extraction/x0611_single_vacancies/Na11_Vac03/magnetic_sampling_relaxed_r1/FM_control)
+  Vac04 | ENCUT 550.0 | k G3x3x2 | static: mag +16: +0.0 meV (na_extraction/x0611_single_vacancies/Na11_Vac04/magnetic_static_r1/Fe_up_Mn_down); mag +6: +49.0 meV (na_extraction/x0611_single_vacancies/Na11_Vac04/magnetic_sampling_relaxed_r1/Fe_single_flip); mag +12: +115.7 meV (na_extraction/x0611_single_vacancies/Na11_Vac04/magnetic_sampling_relaxed_r1/FeMn_pair_flip); mag +22: +125.3 meV (na_extraction/x0611_single_vacancies/Na11_Vac04/magnetic_sampling_relaxed_r1/Mn_single_flip); mag +4: +238.1 meV (na_extraction/x0611_single_vacancies/Na11_Vac04/magnetic_sampling_relaxed_r1/spatial_y_split); mag +2: +273.6 meV (na_extraction/x0611_single_vacancies/Na11_Vac04/magnetic_sampling_relaxed_r1/spatial_x_split); mag +74: +425.5 meV (na_extraction/x0611_single_vacancies/Na11_Vac04/magnetic_sampling_relaxed_r1/FM_control)
+  Vac05 | ENCUT 550.0 | k G3x3x2 | static: mag +16: +0.0 meV (na_extraction/x0611_single_vacancies/Na11_Vac05/magnetic_static_r1/Fe_up_Mn_down); mag +6: +42.9 meV (na_extraction/x0611_single_vacancies/Na11_Vac05/magnetic_sampling_relaxed_r1/Fe_single_flip); mag +12: +109.4 meV (na_extraction/x0611_single_vacancies/Na11_Vac05/magnetic_sampling_relaxed_r1/FeMn_pair_flip); mag +22: +121.1 meV (na_extraction/x0611_single_vacancies/Na11_Vac05/magnetic_sampling_relaxed_r1/Mn_single_flip); mag +4: +205.0 meV (na_extraction/x0611_single_vacancies/Na11_Vac05/magnetic_sampling_relaxed_r1/spatial_x_split); mag +74: +423.6 meV (na_extraction/x0611_single_vacancies/Na11_Vac05/magnetic_sampling_relaxed_r1/FM_control)
+  Vac06 | ENCUT 550.0 | k G3x3x2 | static: mag +16: +0.0 meV (na_extraction/x0611_single_vacancies/Na11_Vac06/magnetic_static_r1/Fe_up_Mn_down); mag +6: +53.8 meV (na_extraction/x0611_single_vacancies/Na11_Vac06/magnetic_sampling_relaxed_r1/Fe_single_flip); mag +12: +117.4 meV (na_extraction/x0611_single_vacancies/Na11_Vac06/magnetic_sampling_relaxed_r1/FeMn_pair_flip); mag +22: +124.1 meV (na_extraction/x0611_single_vacancies/Na11_Vac06/magnetic_sampling_relaxed_r1/Mn_single_flip); mag +4: +223.1 meV (na_extraction/x0611_single_vacancies/Na11_Vac06/magnetic_sampling_relaxed_r1/spatial_y_split); mag +2: +309.3 meV (na_extraction/x0611_single_vacancies/Na11_Vac06/magnetic_sampling_relaxed_r1/spatial_x_split); mag +74: +395.6 meV (na_extraction/x0611_single_vacancies/Na11_Vac06/static_pbeu_d3zero_3x3x2)
+  Vac07 | ENCUT 550.0 | k G3x3x2 | static: mag +16: +0.0 meV (na_extraction/x0611_single_vacancies/Na11_Vac07/magnetic_static_r1/Fe_up_Mn_down); mag +6: +42.7 meV (na_extraction/x0611_single_vacancies/Na11_Vac07/magnetic_sampling_relaxed_r1/Fe_single_flip); mag +12: +109.4 meV (na_extraction/x0611_single_vacancies/Na11_Vac07/magnetic_sampling_relaxed_r1/FeMn_pair_flip); mag +22: +121.5 meV (na_extraction/x0611_single_vacancies/Na11_Vac07/magnetic_sampling_relaxed_r1/Mn_single_flip); mag +2: +196.8 meV (na_extraction/x0611_single_vacancies/Na11_Vac07/magnetic_sampling_relaxed_r1/spatial_x_split); mag +4: +243.2 meV (na_extraction/x0611_single_vacancies/Na11_Vac07/magnetic_sampling_relaxed_r1/spatial_y_split); mag +74: +400.3 meV (na_extraction/x0611_single_vacancies/Na11_Vac07/static_pbeu_d3zero_3x3x2)
+  Vac08 | ENCUT 550.0 | k G3x3x2 | static: mag +16: +0.0 meV (na_extraction/x0611_single_vacancies/Na11_Vac08/magnetic_static_r1/Fe_up_Mn_down); mag +6: +63.4 meV (na_extraction/x0611_single_vacancies/Na11_Vac08/magnetic_sampling_relaxed_r1/Fe_single_flip); mag +12: +120.5 meV (na_extraction/x0611_single_vacancies/Na11_Vac08/magnetic_sampling_relaxed_r1/FeMn_pair_flip); mag +22: +122.3 meV (na_extraction/x0611_single_vacancies/Na11_Vac08/magnetic_sampling_relaxed_r1/Mn_single_flip); mag +2: +203.5 meV (na_extraction/x0611_single_vacancies/Na11_Vac08/magnetic_sampling_relaxed_r1/spatial_x_split); mag +4: +237.7 meV (na_extraction/x0611_single_vacancies/Na11_Vac08/magnetic_sampling_relaxed_r1/spatial_y_split); mag +74: +400.2 meV (na_extraction/x0611_single_vacancies/Na11_Vac08/static_pbeu_d3zero_3x3x2)
+  Vac09 | ENCUT 550.0 | k G3x3x2 | static: mag +16: +0.0 meV (na_extraction/x0611_single_vacancies/Na11_Vac09/magnetic_static_r1/Fe_up_Mn_down); mag +74: +401.2 meV (na_extraction/x0611_single_vacancies/Na11_Vac09/static_pbeu_d3zero_3x3x2)
+  Vac10 | ENCUT 550.0 | k G3x3x2 | static: mag +16: +0.0 meV (na_extraction/x0611_single_vacancies/Na11_Vac10/magnetic_static_r1/Fe_up_Mn_down); mag +6: +45.2 meV (na_extraction/x0611_single_vacancies/Na11_Vac10/magnetic_sampling_relaxed_r1/Fe_single_flip); mag +12: +105.1 meV (na_extraction/x0611_single_vacancies/Na11_Vac10/magnetic_sampling_relaxed_r1/FeMn_pair_flip); mag +22: +119.6 meV (na_extraction/x0611_single_vacancies/Na11_Vac10/magnetic_sampling_relaxed_r1/Mn_single_flip); mag +4: +219.9 meV (na_extraction/x0611_single_vacancies/Na11_Vac10/magnetic_sampling_relaxed_r1/spatial_y_split); mag +2: +331.3 meV (na_extraction/x0611_single_vacancies/Na11_Vac10/magnetic_sampling_relaxed_r1/spatial_x_split); mag +74: +401.8 meV (na_extraction/x0611_single_vacancies/Na11_Vac10/static_pbeu_d3zero_3x3x2)
+  Vac11 | ENCUT 550.0 | k G3x3x2 | static: mag +6: +0.0 meV (na_extraction/x0611_single_vacancies/Na11_Vac11/magnetic_single_site_refinement_r1/Fe_flip_atom13); mag +16: +23.6 meV (na_extraction/x0611_single_vacancies/Na11_Vac11/magnetic_static_r2/Fe_up_Mn_down); mag +22: +71.4 meV (na_extraction/x0611_single_vacancies/Na11_Vac11/magnetic_single_site_refinement_r1/Mn_flip_atom22); mag +24: +150.0 meV (na_extraction/x0611_single_vacancies/Na11_Vac11/magnetic_single_site_refinement_r1/Mn_flip_atom28); mag +14: +167.7 meV (na_extraction/x0611_single_vacancies/Na11_Vac11/magnetic_sampling_relaxed_r1/FeMn_pair_flip); mag +0: +198.2 meV (na_extraction/x0611_single_vacancies/Na11_Vac11/magnetic_sampling_relaxed_r1/spatial_x_split); mag +4: +241.7 meV (na_extraction/x0611_single_vacancies/Na11_Vac11/magnetic_sampling_relaxed_r1/spatial_y_split); mag +58: +367.8 meV (na_extraction/x0611_single_vacancies/Na11_Vac11/magnetic_sampling_r1/Mn_high2_down); mag +74: +447.4 meV (na_extraction/x0611_single_vacancies/Na11_Vac11/magnetic_sampling_r1/FM_control)
+  Vac12 | ENCUT 550.0 | k G3x3x2 | static: mag +16: +0.0 meV (na_extraction/x0611_single_vacancies/Na11_Vac12/magnetic_static_r1/Fe_up_Mn_down); mag +74: +755.8 meV (na_extraction/x0611_single_vacancies/Na11_Vac12/static_pbeu_d3zero_3x3x2)
+  Vac02 | ENCUT 550.0 | k G4x4x3 | static: mag +6: +0.0 meV (na_extraction/x0611_single_vacancies/Na11_Vac02/magnetic_convergence_r1/Fe13_flip); mag +16: +24.3 meV (na_extraction/x0611_single_vacancies/Na11_Vac02/magnetic_convergence_r1/FIM_reference)
+  Vac11 | ENCUT 550.0 | k G4x4x3 | static: mag +6: +0.0 meV (na_extraction/x0611_single_vacancies/Na11_Vac11/magnetic_convergence_r1/Fe13_flip); mag +16: +23.5 meV (na_extraction/x0611_single_vacancies/Na11_Vac11/magnetic_convergence_r1/FIM_reference)
+  Vac02 | ENCUT 650.0 | k G4x4x3 | static: mag -4: +0.0 meV (na_extraction/x0611_single_vacancies/phase_IVC_nbands_validation_r1/Vac02/Fe13_Fe16_flip/matched); mag +6: +23.7 meV (na_extraction/x0611_single_vacancies/phase_IVB_matched_static_r1/Vac02/Fe13_flip); mag +16: +51.6 meV (na_extraction/x0611_single_vacancies/phase_IVC_nbands_validation_r1/Vac02/FIM_reference/matched); mag -14: +77.4 meV (na_extraction/x0611_single_vacancies/Na11_Vac02/magnetic_three_site_sampling_r1/Fe12_Fe13_Fe16_flip)
+  Vac11 | ENCUT 650.0 | k G4x4x3 | static: mag -4: +0.0 meV (na_extraction/x0611_single_vacancies/phase_IVC_nbands_validation_r1/Vac11/Fe13_Fe16_flip/matched); mag +6: +22.2 meV (na_extraction/x0611_single_vacancies/phase_IVB_matched_static_r1/Vac11/Fe13_flip); mag +16: +48.9 meV (na_extraction/x0611_single_vacancies/Na11_Vac11/magnetic_cutoff_r1/Fe_up_Mn_down/k4x4x3_650eV); mag -14: +74.0 meV (na_extraction/x0611_single_vacancies/Na11_Vac11/magnetic_three_site_sampling_r1/Fe12_Fe13_Fe16_flip)
+  Vac02 | ENCUT 650.0 | k G5x5x4 | static: mag -4: +0.0 meV (na_extraction/x0611_single_vacancies/phase_IVD_kmesh_recovery_r2/Vac02/Fe13_Fe16_flip/E650_K554); mag +16: +51.7 meV (na_extraction/x0611_single_vacancies/phase_IVD_kmesh_recovery_r2/Vac02/FIM_reference/E650_K554)
+  Vac02 | ENCUT 700 | k G4x4x3 | static: mag -4: +0.0 meV (na_extraction/x0611_single_vacancies/phase_IVD_convergence_r1/Vac02/Fe13_Fe16_flip/E700_K443); mag +16: +51.6 meV (na_extraction/x0611_single_vacancies/phase_IVD_convergence_r1/Vac02/FIM_reference/E700_K443)
+  Vac02 | ENCUT 750 | k G4x4x3 | static: mag -4: +0.0 meV (na_extraction/x0611_single_vacancies/phase_IVD_convergence_r1/Vac02/Fe13_Fe16_flip/E750_K443); mag +16: +51.6 meV (na_extraction/x0611_single_vacancies/phase_IVD_convergence_r1/Vac02/FIM_reference/E750_K443)
+  Vac02 | ENCUT 800 | k G4x4x3 | static: mag -4: +0.0 meV (na_extraction/x0611_single_vacancies/phase_IVD_stress_convergence_r1/Vac02/Fe13_Fe16_flip/E800_K443); mag +16: +51.6 meV (na_extraction/x0611_single_vacancies/phase_IVD_stress_convergence_r1/Vac02/FIM_reference/E800_K443)
+  Vac02 | ENCUT 850 | k G4x4x3 | static: mag -4: +0.0 meV (na_extraction/x0611_single_vacancies/phase_IVD_stress_convergence_r2/Vac02/Fe13_Fe16_flip/E850_K443); mag +16: +51.6 meV (na_extraction/x0611_single_vacancies/phase_IVD_stress_convergence_r2/Vac02/FIM_reference/E850_K443)
+  Vac02 | ENCUT 900 | k G4x4x3 | static: mag -4: +0.0 meV (na_extraction/x0611_single_vacancies/phase_IVE_cutoff_extension_r1/Vac02/Fe13_Fe16_flip/E900_K443); mag +16: +51.6 meV (na_extraction/x0611_single_vacancies/phase_IVE_cutoff_extension_r1/Vac02/FIM_reference/E900_K443)
+  Vac02 | ENCUT 900 | k G5x5x4 | static: mag -4: +0.0 meV (na_extraction/x0611_single_vacancies/phase_IVF_combined_convergence_r1/Vac02/Fe13_Fe16_flip/E900_K554); mag +16: +51.6 meV (na_extraction/x0611_single_vacancies/phase_IVF_combined_convergence_r1/Vac02/FIM_reference/E900_K554)
+  Vac11 | ENCUT 900 | k G5x5x4 | static: mag -4: +0.0 meV (na_extraction/x0611_single_vacancies/phase_IVG_vac11_validation_r1/Vac11/Fe13_Fe16_flip/E900_K554); mag +16: +48.9 meV (na_extraction/x0611_single_vacancies/phase_IVG_vac11_validation_r1/Vac11/FIM_reference/E900_K554)
+  Vac02 | ENCUT 900.0 | k G5x5x4 | relax: mag -4: +0.0 meV (na_extraction/x0611_single_vacancies/phase_IVH_high_accuracy_relax_r1/Vac02/Fe13_Fe16_flip); mag +16: +51.6 meV (na_extraction/x0611_single_vacancies/phase_IVH_high_accuracy_relax_r1/Vac02/FIM_reference)
+  Vac11 | ENCUT 900.0 | k G5x5x4 | relax: mag -4: +0.0 meV (na_extraction/x0611_single_vacancies/phase_IVH_high_accuracy_relax_r1/Vac11/Fe13_Fe16_flip); mag +16: +48.9 meV (na_extraction/x0611_single_vacancies/phase_IVH_high_accuracy_relax_r1/Vac11/FIM_reference)
+  Vac02 | ENCUT 900.0 | k G5x5x4 | static: mag -4: +0.0 meV (na_extraction/x0611_single_vacancies/phase_A2_cross_static_r1/Vac02/FIMgeom_flipspin); mag +16: +52.0 meV (na_extraction/x0611_single_vacancies/phase_A2_cross_static_r1/Vac02/flipgeom_FIMspin)
+  Vac11 | ENCUT 900.0 | k G5x5x4 | static: mag -4: +0.0 meV (na_extraction/x0611_single_vacancies/phase_VII_vac11_grid_test_q25qbwdi/Vac11/Fe13_Fe16_flip/baseline_180_180_224); mag +16: +48.9 meV (na_extraction/x0611_single_vacancies/phase_VII_vac11_grid_test_q25qbwdi/Vac11/FIM_reference/baseline_180_180_224)
+  Na11 total moments present per settings group (all vacancies):
+    ENCUT 1000 | k G4x4x3 | static: [-4, 16]
+    ENCUT 550 | k G2x2x1 | relax: [74]
+    ENCUT 550 | k G3x3x2 | static: [74]
+    ENCUT 550.0 | k G2x2x1 | relax: [-4, 6, 16, 74]
+    ENCUT 550.0 | k G3x3x2 | static: [0, 2, 4, 6, 12, 14, 16, 22, 24, 58, 74]
+    ENCUT 550.0 | k G4x4x3 | static: [6, 16]
+    ENCUT 650.0 | k G4x4x3 | static: [-14, -4, 6, 16]
+    ENCUT 650.0 | k G5x5x4 | static: [-4, 16]
+    ENCUT 700 | k G4x4x3 | static: [-4, 16]
+    ENCUT 750 | k G4x4x3 | static: [-4, 16]
+    ENCUT 800 | k G4x4x3 | static: [-4, 16]
+    ENCUT 850 | k G4x4x3 | static: [-4, 16]
+    ENCUT 900 | k G4x4x3 | static: [-4, 16]
+    ENCUT 900 | k G5x5x4 | static: [-4, 16]
+    ENCUT 900.0 | k G5x5x4 | relax: [-4, 16]
+    ENCUT 900.0 | k G5x5x4 | static: [-4, 16]
+
+C. ORIGIN OF THE IV-H.2 STARTING STRUCTURES (exact match to any CONTCAR under x0611_single_vacancies)
+  IV-H.2 Vac02/FIM_reference POSCAR = CONTCAR of ['na_extraction/x0611_single_vacancies/phase_IVD_convergence_r1/Vac02/FIM_reference/E700_K443', 'na_extraction/x0611_single_vacancies/phase_IVD_convergence_r1/Vac02/FIM_reference/E750_K443', 'na_extraction/x0611_single_vacancies/phase_IVC_nbands_validation_r1/Vac02/FIM_reference/matched', 'na_extraction/x0611_single_vacancies/phase_IVC_nbands_validation_r1/Vac02/Fe13_Fe16_flip/original', 'na_extraction/x0611_single_vacancies/phase_IVD_stress_convergence_r2/Vac02/FIM_reference/E850_K443', 'na_extraction/x0611_single_vacancies/phase_IVD_kmesh_recovery_r2/Vac02/FIM_reference/E650_K554', 'na_extraction/x0611_single_vacancies/phase_IVB_matched_static_r1/Vac02/FIM_reference', 'na_extraction/x0611_single_vacancies/phase_IVD_stress_convergence_r1/Vac02/FIM_reference/E800_K443', 'na_extraction/x0611_single_vacancies/phase_IVE_cutoff_extension_r1/Vac02/FIM_reference/E900_K443', 'na_extraction/x0611_single_vacancies/phase_IVE_cutoff_anchor_r1/Vac02/FIM_reference/E1000_K443', 'na_extraction/x0611_single_vacancies/phase_IVE_fft_control_r1/Vac02/FIM_reference/E800_K443_G850', 'na_extraction/x0611_single_vacancies/Na11_Vac02/magnetic_single_site_refinement_r1/Fe_flip_atom19', 'na_extraction/x0611_single_vacancies/Na11_Vac02/magnetic_single_site_refinement_r1/Mn_flip_atom28', 'na_extraction/x0611_single_vacancies/Na11_Vac02/magnetic_single_site_refinement_r1/Fe_flip_atom15', 'na_extraction/x0611_single_vacancies/Na11_Vac02/magnetic_single_site_refinement_r1/Fe_flip_atom17', 'na_extraction/x0611_single_vacancies/Na11_Vac02/magnetic_single_site_refinement_r1/Mn_flip_atom21', 'na_extraction/x0611_single_vacancies/Na11_Vac02/magnetic_single_site_refinement_r1/Mn_flip_atom24', 'na_extraction/x0611_single_vacancies/Na11_Vac02/magnetic_single_site_refinement_r1/Mn_flip_atom22', 'na_extraction/x0611_single_vacancies/Na11_Vac02/magnetic_single_site_refinement_r1/Fe_flip_atom14', 'na_extraction/x0611_single_vacancies/Na11_Vac02/magnetic_single_site_refinement_r1/Mn_flip_atom23', 'na_extraction/x0611_single_vacancies/Na11_Vac02/magnetic_single_site_refinement_r1/Mn_flip_atom26', 'na_extraction/x0611_single_vacancies/Na11_Vac02/magnetic_single_site_refinement_r1/Fe_flip_atom16', 'na_extraction/x0611_single_vacancies/Na11_Vac02/magnetic_single_site_refinement_r1/Mn_flip_atom29', 'na_extraction/x0611_single_vacancies/Na11_Vac02/magnetic_single_site_refinement_r1/Fe_flip_atom13', 'na_extraction/x0611_single_vacancies/Na11_Vac02/magnetic_single_site_refinement_r1/Fe_flip_atom18', 'na_extraction/x0611_single_vacancies/Na11_Vac02/magnetic_single_site_refinement_r1/Fe_flip_atom12', 'na_extraction/x0611_single_vacancies/Na11_Vac02/magnetic_single_site_refinement_r1/Mn_flip_atom25', 'na_extraction/x0611_single_vacancies/Na11_Vac02/magnetic_three_site_sampling_r1/Fe12_Fe13_Fe16_flip', 'na_extraction/x0611_single_vacancies/Na11_Vac02/magnetic_three_site_sampling_r1/Fe12_Fe16_flip', 'na_extraction/x0611_single_vacancies/Na11_Vac02/magnetic_three_site_sampling_r1/Fe12_Fe13_flip', 'na_extraction/x0611_single_vacancies/Na11_Vac02/magnetostructural_relaxation_r1/FIM_reference', 'na_extraction/x0611_single_vacancies/Na11_Vac02/magnetic_convergence_r1/FIM_reference', 'na_extraction/x0611_single_vacancies/Na11_Vac02/magnetic_convergence_r1/Fe12_flip', 'na_extraction/x0611_single_vacancies/Na11_Vac02/magnetic_convergence_r1/Fe16_flip', 'na_extraction/x0611_single_vacancies/Na11_Vac02/magnetic_convergence_r1/Fe13_flip', 'na_extraction/x0611_single_vacancies/Na11_Vac02/magnetic_collective_sampling_r1/Fe13_Fe16_flip', 'na_extraction/x0611_single_vacancies/Na11_Vac02/magnetic_sampling_relaxed_r1/Fe_single_flip', 'na_extraction/x0611_single_vacancies/Na11_Vac02/magnetic_sampling_relaxed_r1/Mn_single_flip', 'na_extraction/x0611_single_vacancies/Na11_Vac02/magnetic_sampling_relaxed_r1/spatial_x_split', 'na_extraction/x0611_single_vacancies/Na11_Vac02/magnetic_sampling_relaxed_r1/FM_control', 'na_extraction/x0611_single_vacancies/Na11_Vac02/magnetic_sampling_relaxed_r1/spatial_y_split', 'na_extraction/x0611_single_vacancies/Na11_Vac02/magnetic_sampling_relaxed_r1/FeMn_pair_flip', 'na_extraction/x0611_single_vacancies/Na11_Vac02/magnetic_relaxation_r2/Fe_up_Mn_down', 'na_extraction/x0611_single_vacancies/Na11_Vac02/magnetic_kconv_r1/Fe_up_Mn_down/k4x4x3_550eV', 'na_extraction/x0611_single_vacancies/Na11_Vac02/magnetic_static_r2/Fe_up_Mn_down', 'na_extraction/x0611_single_vacancies/Na11_Vac02/magnetic_cutoff_r1/Fe_up_Mn_down/k4x4x3_650eV', 'na_extraction/x0611_single_vacancies/Na11_Vac02/magnetic_cutoff_convergence_r1/FIM_reference', 'na_extraction/x0611_single_vacancies/Na11_Vac02/magnetic_cutoff_convergence_r1/Fe12_flip', 'na_extraction/x0611_single_vacancies/Na11_Vac02/magnetic_cutoff_convergence_r1/Fe16_flip', 'na_extraction/x0611_single_vacancies/Na11_Vac02/magnetic_cutoff_convergence_r1/Fe13_flip', 'na_extraction/x0611_single_vacancies/phase_IVF_combined_convergence_r1/Vac02/FIM_reference/E900_K554']
+      that run: ENCUT 700 | k G4x4x3 | static | steps 1 | mag 16.0 | MAGMOM 1*0.001 2*0.002 1*0.0 1*0.001 1*0.003 2*0.005 3*0.003 1*4.198 1*4.201 1*4.207 2*
+      that run: ENCUT 750 | k G4x4x3 | static | steps 1 | mag 16.0 | MAGMOM 1*0.001 2*0.002 1*0.0 1*0.001 1*0.003 2*0.005 3*0.003 1*4.198 1*4.201 1*4.207 2*
+      that run: ENCUT 650.0 | k G4x4x3 | static | steps 1 | mag 16.0 | MAGMOM 1*0.001 2*0.002 1*0.0 1*0.001 1*0.003 2*0.005 3*0.003 1*4.198 1*4.201 1*4.207 2*
+      that run: ENCUT 650.0 | k G4x4x3 | static | steps 1 | mag -4.0 | MAGMOM 3*0.002 1*0.0 1*0.001 1*0.003 2*0.005 3*0.003 1*4.198 1*-4.2 1*4.207 1*4.203 1*-
+      that run: ENCUT 850 | k G4x4x3 | static | steps 1 | mag 16.0 | MAGMOM 1*0.001 2*0.002 1*0.0 1*0.001 1*0.003 2*0.005 3*0.003 1*4.198 1*4.201 1*4.207 2*
+      that run: ENCUT 650.0 | k G5x5x4 | static | steps 1 | mag 16.0 | MAGMOM 1*0.001 2*0.002 1*0.0 1*0.001 1*0.003 2*0.005 3*0.003 1*4.198 1*4.201 1*4.207 2*
+      that run: ENCUT 650.0 | k G4x4x3 | static | steps 1 | mag 16.0 | MAGMOM 1*0.001 2*0.002 1*0.0 1*0.001 1*0.003 2*0.005 3*0.003 1*4.198 1*4.201 1*4.207 2*
+      that run: ENCUT 800 | k G4x4x3 | static | steps 1 | mag 16.0 | MAGMOM 1*0.001 2*0.002 1*0.0 1*0.001 1*0.003 2*0.005 3*0.003 1*4.198 1*4.201 1*4.207 2*
+      that run: ENCUT 900 | k G4x4x3 | static | steps 1 | mag 16.0 | MAGMOM 1*0.001 2*0.002 1*0.0 1*0.001 1*0.003 2*0.005 3*0.003 1*4.198 1*4.201 1*4.207 2*
+      that run: ENCUT 1000 | k G4x4x3 | static | steps 1 | mag 16.0 | MAGMOM 1*0.001 2*0.002 1*0.0 1*0.001 1*0.003 2*0.005 3*0.003 1*4.198 1*4.201 1*4.207 2*
+      that run: ENCUT 800 | k G4x4x3 | static | steps 1 | mag 16.0 | MAGMOM 1*0.001 2*0.002 1*0.0 1*0.001 1*0.003 2*0.005 3*0.003 1*4.198 1*4.201 1*4.207 2*
+      that run: ENCUT 550.0 | k G3x3x2 | static | steps 1 | mag 6.0 | MAGMOM 3*0.002 1*0.0 1*0.001 1*0.003 2*0.005 3*0.003 1*4.198 1*4.2 1*4.207 1*4.203 1*4.
+      that run: ENCUT 550.0 | k G3x3x2 | static | steps 1 | mag 24.0 | MAGMOM 3*0.002 1*0.0 1*0.001 1*0.003 2*0.005 3*0.003 1*4.198 1*4.2 1*4.207 1*4.203 1*4.
+      that run: ENCUT 550.0 | k G3x3x2 | static | steps 1 | mag 6.0 | MAGMOM 3*0.002 1*0.0 1*0.001 1*0.003 2*0.005 3*0.003 1*4.198 1*4.2 1*4.207 1*-4.203 1*4
+      that run: ENCUT 550.0 | k G3x3x2 | static | steps 1 | mag 6.0 | MAGMOM 3*0.002 1*0.0 1*0.001 1*0.003 2*0.005 3*0.003 1*4.198 1*4.2 1*4.207 1*4.203 1*4.
+      that run: ENCUT 550.0 | k G3x3x2 | static | steps 1 | mag 22.0 | MAGMOM 3*0.002 1*0.0 1*0.001 1*0.003 2*0.005 3*0.003 1*4.198 1*4.2 1*4.207 1*4.203 1*4.
+      that run: ENCUT 550.0 | k G3x3x2 | static | steps 1 | mag 22.0 | MAGMOM 3*0.002 1*0.0 1*0.001 1*0.003 2*0.005 3*0.003 1*4.198 1*4.2 1*4.207 1*4.203 1*4.
+      that run: ENCUT 550.0 | k G3x3x2 | static | steps 1 | mag 22.0 | MAGMOM 3*0.002 1*0.0 1*0.001 1*0.003 2*0.005 3*0.003 1*4.198 1*4.2 1*4.207 1*4.203 1*4.
+      that run: ENCUT 550.0 | k G3x3x2 | static | steps 1 | mag 6.0 | MAGMOM 3*0.002 1*0.0 1*0.001 1*0.003 2*0.005 3*0.003 1*4.198 1*4.2 1*-4.207 1*4.203 1*4
+      that run: ENCUT 550.0 | k G3x3x2 | static | steps 1 | mag 22.0 | MAGMOM 3*0.002 1*0.0 1*0.001 1*0.003 2*0.005 3*0.003 1*4.198 1*4.2 1*4.207 1*4.203 1*4.
+      that run: ENCUT 550.0 | k G3x3x2 | static | steps 1 | mag 22.0 | MAGMOM 3*0.002 1*0.0 1*0.001 1*0.003 2*0.005 3*0.003 1*4.198 1*4.2 1*4.207 1*4.203 1*4.
+      that run: ENCUT 550.0 | k G3x3x2 | static | steps 1 | mag 6.0 | MAGMOM 3*0.002 1*0.0 1*0.001 1*0.003 2*0.005 3*0.003 1*4.198 1*4.2 1*4.207 1*4.203 1*-4
+      that run: ENCUT 550.0 | k G3x3x2 | static | steps 1 | mag 23.9988 | MAGMOM 3*0.002 1*0.0 1*0.001 1*0.003 2*0.005 3*0.003 1*4.198 1*4.2 1*4.207 1*4.203 1*4.
+      that run: ENCUT 550.0 | k G3x3x2 | static | steps 1 | mag 6.0 | MAGMOM 3*0.002 1*0.0 1*0.001 1*0.003 2*0.005 3*0.003 1*4.198 1*-4.2 1*4.207 1*4.203 1*4
+      that run: ENCUT 550.0 | k G3x3x2 | static | steps 1 | mag 6.0 | MAGMOM 3*0.002 1*0.0 1*0.001 1*0.003 2*0.005 3*0.003 1*4.198 1*4.2 1*4.207 1*4.203 1*4.
+      that run: ENCUT 550.0 | k G3x3x2 | static | steps 1 | mag 6.0 | MAGMOM 3*0.002 1*0.0 1*0.001 1*0.003 2*0.005 3*0.003 1*-4.198 1*4.2 1*4.207 1*4.203 1*4
+      that run: ENCUT 550.0 | k G3x3x2 | static | steps 1 | mag 22.0 | MAGMOM 3*0.002 1*0.0 1*0.001 1*0.003 2*0.005 3*0.003 1*4.198 1*4.2 1*4.207 1*4.203 1*4.
+      that run: ENCUT 650.0 | k G4x4x3 | static | steps 1 | mag -14.0 | MAGMOM 3*0.002 1*0.0 1*0.001 1*0.003 2*0.005 3*0.003 1*-4.198 1*-4.2 1*4.207 1*4.203 1*
+      that run: ENCUT 650.0 | k G4x4x3 | static | steps 1 | mag -4.0 | MAGMOM 3*0.002 1*0.0 1*0.001 1*0.003 2*0.005 3*0.003 1*-4.198 1*4.2 1*4.207 1*4.203 1*-
+      that run: ENCUT 650.0 | k G4x4x3 | static | steps 1 | mag -4.0 | MAGMOM 3*0.002 1*0.0 1*0.001 1*0.003 2*0.005 3*0.003 1*-4.198 1*-4.2 1*4.207 1*4.203 1*
+      that run: ENCUT 550.0 | k G2x2x1 | relax | steps 1 | mag 16.0 | MAGMOM 3*0.002 1*0.0 1*0.001 1*0.003 2*0.005 3*0.003 1*4.199 1*4.201 1*4.208 2*4.204 1*
+      that run: ENCUT 550.0 | k G4x4x3 | static | steps 1 | mag 16.0 | MAGMOM 3*0.002 1*0.0 1*0.001 1*0.003 2*0.005 3*0.003 1*4.198 1*4.2 1*4.207 1*4.203 1*4.
+      that run: ENCUT 550.0 | k G4x4x3 | static | steps 1 | mag 6.0 | MAGMOM 1*-0.0 2*0.001 1*0.0 1*0.001 1*0.003 2*0.005 1*0.001 2*0.003 1*-4.212 1*4.191 1*
+      that run: ENCUT 550.0 | k G4x4x3 | static | steps 1 | mag 6.0 | MAGMOM 1*0.002 1*0.0 1*0.003 1*0.0 2*0.001 2*0.004 1*0.003 1*0.001 1*0.0 1*4.191 2*4.2 
+      that run: ENCUT 550.0 | k G4x4x3 | static | steps 1 | mag 6.0 | MAGMOM 1*0.003 2*0.002 1*-0.002 1*-0.001 1*0.003 2*0.004 1*0.001 2*0.003 1*4.19 1*-4.2 
+      that run: ENCUT 650.0 | k G4x4x3 | static | steps 1 | mag -4.0 | MAGMOM 3*0.002 1*0.0 1*0.001 1*0.003 2*0.005 3*0.003 1*4.198 1*-4.2 1*4.207 1*4.203 1*-
+      that run: ENCUT 550.0 | k G3x3x2 | static | steps 1 | mag 6.0 | MAGMOM 3*0.002 1*0.0 1*0.001 1*0.003 2*0.005 3*0.003 1*4.198 1*4.2 1*4.207 1*4.203 1*4.
+      that run: ENCUT 550.0 | k G3x3x2 | static | steps 1 | mag 22.0 | MAGMOM 3*0.002 1*0.0 1*0.001 1*0.003 2*0.005 3*0.003 1*4.198 1*4.2 1*4.207 1*4.203 1*4.
+      that run: ENCUT 550.0 | k G3x3x2 | static | steps 1 | mag 2.0 | MAGMOM 3*0.002 1*0.0 1*0.001 1*0.003 2*0.005 3*0.003 1*4.198 1*4.2 1*4.207 1*-4.203 1*-
+      that run: ENCUT 550.0 | k G3x3x2 | static | steps 1 | mag 74.0 | MAGMOM 3*0.002 1*0.0 1*0.001 1*0.003 2*0.005 3*0.003 1*4.198 1*4.2 1*4.207 1*4.203 1*4.
+      that run: ENCUT 550.0 | k G3x3x2 | static | steps 1 | mag 0.0 | MAGMOM 3*0.002 1*0.0 1*0.001 1*0.003 2*0.005 3*0.003 1*-4.198 1*-4.2 1*4.207 1*-4.203 1
+      that run: ENCUT 550.0 | k G3x3x2 | static | steps 1 | mag 12.0 | MAGMOM 3*0.002 1*0.0 1*0.001 1*0.003 2*0.005 3*0.003 1*4.198 1*4.2 1*4.207 1*4.203 1*4.
+      that run: ENCUT 550.0 | k G2x2x1 | relax | steps 16 | mag 16.0 | MAGMOM 3*0.002 2*0.001 1*0.003 2*0.005 3*0.003 1*4.199 1*4.202 1*4.208 1*4.204 1*4.205 
+      that run: ENCUT 550.0 | k G4x4x3 | static | steps 1 | mag 16.0 | MAGMOM 1*0.001 2*0.002 1*0.0 1*0.001 1*0.003 2*0.005 3*0.003 1*4.198 1*4.201 1*4.207 2*
+      that run: ENCUT 550.0 | k G3x3x2 | static | steps 1 | mag 16.0 | MAGMOM 1*0.001 2*0.002 1*0.0 1*0.001 1*0.003 2*0.005 3*0.003 1*4.198 1*4.201 1*4.207 2*
+      that run: ENCUT 650.0 | k G4x4x3 | static | steps 1 | mag 16.0 | MAGMOM 1*0.001 2*0.002 1*0.0 1*0.001 1*0.003 2*0.005 3*0.003 1*4.198 1*4.201 1*4.207 2*
+      that run: ENCUT 650.0 | k G4x4x3 | static | steps 1 | mag 16.0 | MAGMOM 3*0.002 1*0.0 1*0.001 1*0.003 2*0.005 3*0.003 1*4.198 1*4.2 1*4.207 1*4.203 1*4.
+      that run: ENCUT 650.0 | k G4x4x3 | static | steps 1 | mag 6.0 | MAGMOM 1*-0.0 2*0.001 1*0.0 1*0.001 1*0.003 2*0.005 1*0.001 2*0.003 1*-4.212 1*4.191 1*
+      that run: ENCUT 650.0 | k G4x4x3 | static | steps 1 | mag 6.0 | MAGMOM 1*0.002 1*0.0 1*0.003 1*0.0 2*0.001 2*0.004 1*0.003 1*0.001 1*0.0 1*4.191 2*4.2 
+      that run: ENCUT 650.0 | k G4x4x3 | static | steps 1 | mag 6.0 | MAGMOM 1*0.003 2*0.002 1*-0.002 1*-0.001 1*0.003 2*0.004 1*0.001 2*0.003 1*4.19 1*-4.2 
+      that run: ENCUT 900 | k G5x5x4 | static | steps 1 | mag 16.0 | MAGMOM 1*0.001 2*0.002 1*0.0 1*0.001 1*0.003 2*0.005 3*0.003 1*4.198 1*4.201 1*4.207 2*
+  IV-H.2 Vac02/Fe13_Fe16_flip POSCAR = CONTCAR of ['na_extraction/x0611_single_vacancies/phase_IVD_convergence_r1/Vac02/Fe13_Fe16_flip/E700_K443', 'na_extraction/x0611_single_vacancies/phase_IVD_convergence_r1/Vac02/Fe13_Fe16_flip/E750_K443', 'na_extraction/x0611_single_vacancies/phase_IVC_nbands_validation_r1/Vac02/Fe13_Fe16_flip/matched', 'na_extraction/x0611_single_vacancies/phase_IVD_stress_convergence_r2/Vac02/Fe13_Fe16_flip/E850_K443', 'na_extraction/x0611_single_vacancies/phase_IVD_kmesh_recovery_r2/Vac02/Fe13_Fe16_flip/E650_K554', 'na_extraction/x0611_single_vacancies/phase_IVB_matched_static_r1/Vac02/Fe13_Fe16_flip', 'na_extraction/x0611_single_vacancies/phase_IVD_stress_convergence_r1/Vac02/Fe13_Fe16_flip/E800_K443', 'na_extraction/x0611_single_vacancies/phase_IVE_cutoff_extension_r1/Vac02/Fe13_Fe16_flip/E900_K443', 'na_extraction/x0611_single_vacancies/phase_IVE_cutoff_anchor_r1/Vac02/Fe13_Fe16_flip/E1000_K443', 'na_extraction/x0611_single_vacancies/phase_IVE_fft_control_r1/Vac02/Fe13_Fe16_flip/E800_K443_G850', 'na_extraction/x0611_single_vacancies/Na11_Vac02/magnetostructural_relaxation_r1/Fe13_Fe16_flip', 'na_extraction/x0611_single_vacancies/phase_IVF_combined_convergence_r1/Vac02/Fe13_Fe16_flip/E900_K554']
+      that run: ENCUT 700 | k G4x4x3 | static | steps 1 | mag -4.0 | MAGMOM 1*0.002 1*0.0 1*0.003 1*-0.002 1*-0.001 1*0.001 2*0.003 2*0.001 1*0.0 1*4.182 1*
+      that run: ENCUT 750 | k G4x4x3 | static | steps 1 | mag -4.0 | MAGMOM 1*0.002 1*0.0 1*0.003 1*-0.002 1*-0.001 1*0.001 2*0.003 2*0.001 1*0.0 1*4.182 1*
+      that run: ENCUT 650.0 | k G4x4x3 | static | steps 1 | mag -4.0 | MAGMOM 1*0.002 1*0.0 1*0.003 1*-0.002 1*-0.001 1*0.001 2*0.003 2*0.001 1*0.0 1*4.182 1*
+      that run: ENCUT 850 | k G4x4x3 | static | steps 1 | mag -4.0 | MAGMOM 1*0.002 1*0.0 1*0.003 1*-0.002 1*-0.001 1*0.001 2*0.003 2*0.001 1*0.0 1*4.182 1*
+      that run: ENCUT 650.0 | k G5x5x4 | static | steps 1 | mag -4.0 | MAGMOM 1*0.002 1*0.0 1*0.003 1*-0.002 1*-0.001 1*0.001 2*0.003 2*0.001 1*0.0 1*4.182 1*
+      that run: ENCUT 650.0 | k G4x4x3 | static | steps 1 | mag -4.0 | MAGMOM 1*0.002 1*0.0 1*0.003 1*-0.002 1*-0.001 1*0.001 2*0.003 2*0.001 1*0.0 1*4.182 1*
+      that run: ENCUT 800 | k G4x4x3 | static | steps 1 | mag -4.0 | MAGMOM 1*0.002 1*0.0 1*0.003 1*-0.002 1*-0.001 1*0.001 2*0.003 2*0.001 1*0.0 1*4.182 1*
+      that run: ENCUT 900 | k G4x4x3 | static | steps 1 | mag -4.0 | MAGMOM 1*0.002 1*0.0 1*0.003 1*-0.002 1*-0.001 1*0.001 2*0.003 2*0.001 1*0.0 1*4.182 1*
+      that run: ENCUT 1000 | k G4x4x3 | static | steps 1 | mag -4.0 | MAGMOM 1*0.002 1*0.0 1*0.003 1*-0.002 1*-0.001 1*0.001 2*0.003 2*0.001 1*0.0 1*4.182 1*
+      that run: ENCUT 800 | k G4x4x3 | static | steps 1 | mag -4.0 | MAGMOM 1*0.002 1*0.0 1*0.003 1*-0.002 1*-0.001 1*0.001 2*0.003 2*0.001 1*0.0 1*4.182 1*
+      that run: ENCUT 550.0 | k G2x2x1 | relax | steps 10 | mag -4.0 | MAGMOM 1*0.003 1*0.0 1*0.003 1*-0.002 1*-0.001 1*0.001 2*0.003 2*0.001 1*0.0 1*4.183 1*
+      that run: ENCUT 900 | k G5x5x4 | static | steps 1 | mag -4.0 | MAGMOM 1*0.002 1*0.0 1*0.003 1*-0.002 1*-0.001 1*0.001 2*0.003 2*0.001 1*0.0 1*4.182 1*
+  IV-H.2 Vac11/FIM_reference POSCAR = CONTCAR of ['na_extraction/x0611_single_vacancies/Na11_Vac11/magnetic_single_site_refinement_r1/Fe_flip_atom19', 'na_extraction/x0611_single_vacancies/Na11_Vac11/magnetic_single_site_refinement_r1/Mn_flip_atom28', 'na_extraction/x0611_single_vacancies/Na11_Vac11/magnetic_single_site_refinement_r1/Fe_flip_atom15', 'na_extraction/x0611_single_vacancies/Na11_Vac11/magnetic_single_site_refinement_r1/Mn_flip_atom21', 'na_extraction/x0611_single_vacancies/Na11_Vac11/magnetic_single_site_refinement_r1/Mn_flip_atom24', 'na_extraction/x0611_single_vacancies/Na11_Vac11/magnetic_single_site_refinement_r1/Mn_flip_atom22', 'na_extraction/x0611_single_vacancies/Na11_Vac11/magnetic_single_site_refinement_r1/Fe_flip_atom14', 'na_extraction/x0611_single_vacancies/Na11_Vac11/magnetic_single_site_refinement_r1/Fe_flip_atom20', 'na_extraction/x0611_single_vacancies/Na11_Vac11/magnetic_single_site_refinement_r1/Mn_flip_atom23', 'na_extraction/x0611_single_vacancies/Na11_Vac11/magnetic_single_site_refinement_r1/Mn_flip_atom26', 'na_extraction/x0611_single_vacancies/Na11_Vac11/magnetic_single_site_refinement_r1/Fe_flip_atom16', 'na_extraction/x0611_single_vacancies/Na11_Vac11/magnetic_single_site_refinement_r1/Fe_flip_atom13', 'na_extraction/x0611_single_vacancies/Na11_Vac11/magnetic_single_site_refinement_r1/Fe_flip_atom18', 'na_extraction/x0611_single_vacancies/Na11_Vac11/magnetic_single_site_refinement_r1/Fe_flip_atom12', 'na_extraction/x0611_single_vacancies/Na11_Vac11/magnetic_single_site_refinement_r1/Mn_flip_atom27', 'na_extraction/x0611_single_vacancies/Na11_Vac11/magnetic_single_site_refinement_r1/Mn_flip_atom25', 'na_extraction/x0611_single_vacancies/Na11_Vac11/magnetic_three_site_sampling_r1/Fe12_Fe13_Fe16_flip', 'na_extraction/x0611_single_vacancies/Na11_Vac11/magnetic_three_site_sampling_r1/Fe12_Fe16_flip', 'na_extraction/x0611_single_vacancies/Na11_Vac11/magnetic_three_site_sampling_r1/Fe12_Fe13_flip', 'na_extraction/x0611_single_vacancies/Na11_Vac11/magnetostructural_relaxation_r1/FIM_reference', 'na_extraction/x0611_single_vacancies/Na11_Vac11/magnetic_convergence_r1/FIM_reference', 'na_extraction/x0611_single_vacancies/Na11_Vac11/magnetic_convergence_r1/Fe12_flip', 'na_extraction/x0611_single_vacancies/Na11_Vac11/magnetic_convergence_r1/Fe16_flip', 'na_extraction/x0611_single_vacancies/Na11_Vac11/magnetic_convergence_r1/Fe13_flip', 'na_extraction/x0611_single_vacancies/Na11_Vac11/magnetic_collective_sampling_r1/Fe13_Fe16_flip', 'na_extraction/x0611_single_vacancies/Na11_Vac11/magnetic_sampling_relaxed_r1/Fe_single_flip', 'na_extraction/x0611_single_vacancies/Na11_Vac11/magnetic_sampling_relaxed_r1/Mn_single_flip', 'na_extraction/x0611_single_vacancies/Na11_Vac11/magnetic_sampling_relaxed_r1/spatial_x_split', 'na_extraction/x0611_single_vacancies/Na11_Vac11/magnetic_sampling_relaxed_r1/FM_control', 'na_extraction/x0611_single_vacancies/Na11_Vac11/magnetic_sampling_relaxed_r1/spatial_y_split', 'na_extraction/x0611_single_vacancies/Na11_Vac11/magnetic_sampling_relaxed_r1/FeMn_pair_flip', 'na_extraction/x0611_single_vacancies/Na11_Vac11/magnetic_relaxation_r2/Fe_up_Mn_down', 'na_extraction/x0611_single_vacancies/Na11_Vac11/magnetic_kconv_r1/Fe_up_Mn_down/k4x4x3_550eV', 'na_extraction/x0611_single_vacancies/Na11_Vac11/magnetic_static_r2/Fe_up_Mn_down', 'na_extraction/x0611_single_vacancies/Na11_Vac11/magnetic_cutoff_r1/Fe_up_Mn_down/k4x4x3_650eV', 'na_extraction/x0611_single_vacancies/Na11_Vac11/magnetic_cutoff_convergence_r1/FIM_reference', 'na_extraction/x0611_single_vacancies/Na11_Vac11/magnetic_cutoff_convergence_r1/Fe12_flip', 'na_extraction/x0611_single_vacancies/Na11_Vac11/magnetic_cutoff_convergence_r1/Fe16_flip', 'na_extraction/x0611_single_vacancies/Na11_Vac11/magnetic_cutoff_convergence_r1/Fe13_flip', 'na_extraction/x0611_single_vacancies/phase_IVC_nbands_validation_r1/Vac11/FIM_reference/matched', 'na_extraction/x0611_single_vacancies/phase_IVC_nbands_validation_r1/Vac11/Fe13_Fe16_flip/original', 'na_extraction/x0611_single_vacancies/phase_IVB_matched_static_r1/Vac11/FIM_reference', 'na_extraction/x0611_single_vacancies/phase_IVG_vac11_validation_r1/Vac11/FIM_reference/E900_K554']
+      that run: ENCUT 550.0 | k G3x3x2 | static | steps 1 | mag 6.0 | MAGMOM 4*0.002 1*0.001 2*0.002 1*0.005 2*0.004 1*0.002 2*4.202 1*4.205 1*4.201 1*4.203 
+      that run: ENCUT 550.0 | k G3x3x2 | static | steps 1 | mag 24.0 | MAGMOM 4*0.002 1*0.001 2*0.002 1*0.005 2*0.004 1*0.002 2*4.202 1*4.205 1*4.201 1*4.203 
+      that run: ENCUT 550.0 | k G3x3x2 | static | steps 1 | mag 6.0 | MAGMOM 4*0.002 1*0.001 2*0.002 1*0.005 2*0.004 1*0.002 2*4.202 1*4.205 1*-4.201 1*4.203
+      that run: ENCUT 550.0 | k G3x3x2 | static | steps 1 | mag 22.0 | MAGMOM 4*0.002 1*0.001 2*0.002 1*0.005 2*0.004 1*0.002 2*4.202 1*4.205 1*4.201 1*4.203 
+      that run: ENCUT 550.0 | k G3x3x2 | static | steps 1 | mag 22.0 | MAGMOM 4*0.002 1*0.001 2*0.002 1*0.005 2*0.004 1*0.002 2*4.202 1*4.205 1*4.201 1*4.203 
+      that run: ENCUT 550.0 | k G3x3x2 | static | steps 1 | mag 22.0 | MAGMOM 4*0.002 1*0.001 2*0.002 1*0.005 2*0.004 1*0.002 2*4.202 1*4.205 1*4.201 1*4.203 
+      that run: ENCUT 550.0 | k G3x3x2 | static | steps 1 | mag 6.0 | MAGMOM 4*0.002 1*0.001 2*0.002 1*0.005 2*0.004 1*0.002 2*4.202 1*-4.205 1*4.201 1*4.203
+      that run: ENCUT 550.0 | k G3x3x2 | static | steps 1 | mag 6.0 | MAGMOM 4*0.002 1*0.001 2*0.002 1*0.005 2*0.004 1*0.002 2*4.202 1*4.205 1*4.201 1*4.203 
+      that run: ENCUT 550.0 | k G3x3x2 | static | steps 1 | mag 22.0 | MAGMOM 4*0.002 1*0.001 2*0.002 1*0.005 2*0.004 1*0.002 2*4.202 1*4.205 1*4.201 1*4.203 
+      that run: ENCUT 550.0 | k G3x3x2 | static | steps 1 | mag 22.0 | MAGMOM 4*0.002 1*0.001 2*0.002 1*0.005 2*0.004 1*0.002 2*4.202 1*4.205 1*4.201 1*4.203 
+      that run: ENCUT 550.0 | k G3x3x2 | static | steps 1 | mag 6.0 | MAGMOM 4*0.002 1*0.001 2*0.002 1*0.005 2*0.004 1*0.002 2*4.202 1*4.205 1*4.201 1*-4.203
+      that run: ENCUT 550.0 | k G3x3x2 | static | steps 1 | mag 6.0 | MAGMOM 4*0.002 1*0.001 2*0.002 1*0.005 2*0.004 1*0.002 1*4.202 1*-4.202 1*4.205 1*4.201
+      that run: ENCUT 550.0 | k G3x3x2 | static | steps 1 | mag 6.0 | MAGMOM 4*0.002 1*0.001 2*0.002 1*0.005 2*0.004 1*0.002 2*4.202 1*4.205 1*4.201 1*4.203 
+      that run: ENCUT 550.0 | k G3x3x2 | static | steps 1 | mag 6.0 | MAGMOM 4*0.002 1*0.001 2*0.002 1*0.005 2*0.004 1*0.002 1*-4.202 1*4.202 1*4.205 1*4.201
+      that run: ENCUT 550.0 | k G3x3x2 | static | steps 1 | mag 22.0 | MAGMOM 4*0.002 1*0.001 2*0.002 1*0.005 2*0.004 1*0.002 2*4.202 1*4.205 1*4.201 1*4.203 
+      that run: ENCUT 550.0 | k G3x3x2 | static | steps 1 | mag 22.0 | MAGMOM 4*0.002 1*0.001 2*0.002 1*0.005 2*0.004 1*0.002 2*4.202 1*4.205 1*4.201 1*4.203 
+      that run: ENCUT 650.0 | k G4x4x3 | static | steps 1 | mag -14.0 | MAGMOM 4*0.002 1*0.001 2*0.002 1*0.005 2*0.004 1*0.002 2*-4.202 1*4.205 1*4.201 1*-4.20
+      that run: ENCUT 650.0 | k G4x4x3 | static | steps 1 | mag -4.0 | MAGMOM 4*0.002 1*0.001 2*0.002 1*0.005 2*0.004 1*0.002 1*-4.202 1*4.202 1*4.205 1*4.201
+      that run: ENCUT 650.0 | k G4x4x3 | static | steps 1 | mag -4.0 | MAGMOM 4*0.002 1*0.001 2*0.002 1*0.005 2*0.004 1*0.002 2*-4.202 1*4.205 1*4.201 1*4.203
+      that run: ENCUT 550.0 | k G2x2x1 | relax | steps 1 | mag 16.0 | MAGMOM 2*0.002 1*0.001 1*0.002 1*0.001 2*0.002 1*0.005 2*0.004 1*0.002 2*4.202 1*4.206 
+      that run: ENCUT 550.0 | k G4x4x3 | static | steps 1 | mag 16.0 | MAGMOM 4*0.002 1*0.001 2*0.002 1*0.005 2*0.004 1*0.002 2*4.202 1*4.205 1*4.201 1*4.203 
+      that run: ENCUT 550.0 | k G4x4x3 | static | steps 1 | mag 6.0 | MAGMOM 1*0.001 1*0.002 1*0.0 2*0.001 2*0.002 1*0.005 1*0.003 2*0.002 1*-4.216 1*4.195 1
+      that run: ENCUT 550.0 | k G4x4x3 | static | steps 1 | mag 6.0 | MAGMOM 1*0.002 1*0.0 1*-0.001 1*0.003 1*0.001 1*0.002 1*-0.0 1*0.004 1*0.002 1*0.004 1*
+      that run: ENCUT 550.0 | k G4x4x3 | static | steps 1 | mag 6.0 | MAGMOM 1*0.003 3*0.002 1*-0.001 1*-0.0 1*0.002 2*0.004 1*0.001 1*-0.001 1*4.194 1*-4.20
+      that run: ENCUT 650.0 | k G4x4x3 | static | steps 1 | mag -4.0 | MAGMOM 4*0.002 1*0.001 2*0.002 1*0.005 2*0.004 1*0.002 1*4.202 1*-4.202 1*4.205 1*4.201
+      that run: ENCUT 550.0 | k G3x3x2 | static | steps 1 | mag 6.0 | MAGMOM 4*0.002 1*0.001 2*0.002 1*0.005 2*0.004 1*0.002 2*4.202 1*4.205 1*4.201 1*4.203 
+      that run: ENCUT 550.0 | k G3x3x2 | static | steps 1 | mag 24.0 | MAGMOM 4*0.002 1*0.001 2*0.002 1*0.005 2*0.004 1*0.002 2*4.202 1*4.205 1*4.201 1*4.203 
+      that run: ENCUT 550.0 | k G3x3x2 | static | steps 1 | mag 0.0 | MAGMOM 4*0.002 1*0.001 2*0.002 1*0.005 2*0.004 1*0.002 1*-4.202 1*4.202 1*4.205 1*4.201
+      that run: ENCUT 550.0 | k G3x3x2 | static | steps 1 | mag 74.0 | MAGMOM 4*0.002 1*0.001 2*0.002 1*0.005 2*0.004 1*0.002 2*4.202 1*4.205 1*4.201 1*4.203 
+      that run: ENCUT 550.0 | k G3x3x2 | static | steps 1 | mag 4.0 | MAGMOM 4*0.002 1*0.001 2*0.002 1*0.005 2*0.004 1*0.002 1*4.202 1*-4.202 1*4.205 1*-4.20
+      that run: ENCUT 550.0 | k G3x3x2 | static | steps 1 | mag 14.0 | MAGMOM 4*0.002 1*0.001 2*0.002 1*0.005 2*0.004 1*0.002 2*4.202 1*4.205 1*4.201 1*4.203 
+      that run: ENCUT 550.0 | k G2x2x1 | relax | steps 32 | mag 16.0 | MAGMOM 2*0.002 1*0.001 1*0.002 1*0.001 2*0.002 2*0.005 1*0.004 1*0.002 1*4.202 1*4.203 
+      that run: ENCUT 550.0 | k G4x4x3 | static | steps 1 | mag 16.0 | MAGMOM 2*0.002 1*0.001 1*0.002 1*0.001 2*0.002 1*0.005 2*0.004 1*0.001 2*4.202 1*4.206 
+      that run: ENCUT 550.0 | k G3x3x2 | static | steps 1 | mag 16.0 | MAGMOM 2*0.002 1*0.001 1*0.002 1*0.001 2*0.002 1*0.005 2*0.004 1*0.001 2*4.202 1*4.206 
+      that run: ENCUT 650.0 | k G4x4x3 | static | steps 1 | mag 16.0 | MAGMOM 2*0.002 1*0.001 1*0.002 1*0.001 2*0.002 1*0.005 2*0.004 1*0.001 2*4.202 1*4.206 
+      that run: ENCUT 650.0 | k G4x4x3 | static | steps 1 | mag 16.0 | MAGMOM 4*0.002 1*0.001 2*0.002 1*0.005 2*0.004 1*0.002 2*4.202 1*4.205 1*4.201 1*4.203 
+      that run: ENCUT 650.0 | k G4x4x3 | static | steps 1 | mag 6.0 | MAGMOM 1*0.001 1*0.002 1*0.0 2*0.001 2*0.002 1*0.005 1*0.003 2*0.002 1*-4.216 1*4.195 1
+      that run: ENCUT 650.0 | k G4x4x3 | static | steps 1 | mag 6.0 | MAGMOM 1*0.002 1*0.0 1*-0.001 1*0.003 1*0.001 1*0.002 1*-0.0 1*0.004 1*0.002 1*0.004 1*
+      that run: ENCUT 650.0 | k G4x4x3 | static | steps 1 | mag 6.0 | MAGMOM 1*0.003 3*0.002 1*-0.001 1*-0.0 1*0.002 2*0.004 1*0.001 1*-0.001 1*4.194 1*-4.20
+      that run: ENCUT 650.0 | k G4x4x3 | static | steps 1 | mag 16.0 | MAGMOM 2*0.002 1*0.001 1*0.002 1*0.001 2*0.002 1*0.005 2*0.004 1*0.001 2*4.202 1*4.206 
+      that run: ENCUT 650.0 | k G4x4x3 | static | steps 1 | mag -4.0 | MAGMOM 4*0.002 1*0.001 2*0.002 1*0.005 2*0.004 1*0.002 1*4.202 1*-4.202 1*4.205 1*4.201
+      that run: ENCUT 650.0 | k G4x4x3 | static | steps 1 | mag 16.0 | MAGMOM 2*0.002 1*0.001 1*0.002 1*0.001 2*0.002 1*0.005 2*0.004 1*0.001 2*4.202 1*4.206 
+      that run: ENCUT 900 | k G5x5x4 | static | steps 1 | mag 16.0 | MAGMOM 2*0.002 1*0.001 1*0.002 1*0.001 2*0.002 1*0.005 2*0.004 1*0.001 2*4.202 1*4.206 
+  IV-H.2 Vac11/Fe13_Fe16_flip POSCAR = CONTCAR of ['na_extraction/x0611_single_vacancies/Na11_Vac11/magnetostructural_relaxation_r1/Fe13_Fe16_flip', 'na_extraction/x0611_single_vacancies/phase_IVC_nbands_validation_r1/Vac11/Fe13_Fe16_flip/matched', 'na_extraction/x0611_single_vacancies/phase_IVB_matched_static_r1/Vac11/Fe13_Fe16_flip', 'na_extraction/x0611_single_vacancies/phase_IVG_vac11_validation_r1/Vac11/Fe13_Fe16_flip/E900_K554']
+      that run: ENCUT 550.0 | k G2x2x1 | relax | steps 9 | mag -4.0 | MAGMOM 1*0.003 1*0.0 1*-0.001 1*0.003 1*-0.001 2*-0.0 1*0.003 1*0.002 1*0.001 1*-0.001 
+      that run: ENCUT 650.0 | k G4x4x3 | static | steps 1 | mag -4.0 | MAGMOM 1*0.003 1*0.0 1*-0.001 1*0.003 1*-0.001 2*-0.0 1*0.003 1*0.002 1*0.001 1*-0.001 
+      that run: ENCUT 650.0 | k G4x4x3 | static | steps 1 | mag -4.0 | MAGMOM 1*0.003 1*0.0 1*-0.001 1*0.003 1*-0.001 2*-0.0 1*0.003 1*0.002 1*0.001 1*-0.001 
+      that run: ENCUT 900 | k G5x5x4 | static | steps 1 | mag -4.0 | MAGMOM 1*0.003 1*0.0 1*-0.001 1*0.003 1*-0.001 2*-0.0 1*0.003 1*0.002 1*0.001 1*-0.001 
+
+D. IV-H.2 REFERENCE JOB (Vac02 FIM): inputs and cost
+  INCAR:
+    ALGO = Normal
+    EDIFF = 1e-07
+    EDIFFG = -0.01
+    ENCUT = 900.0
+    IBRION = 2
+    ICHARG = 2
+    ISIF = 3
+    ISMEAR = 0
+    ISPIN = 2
+    ISTART = 0
+    ISYM = 0
+    IVDW = 11
+    KPAR = 2
+    LADDGRID = True
+    LAECHG = True
+    LASPH = True
+    LCHARG = True
+    LDAU = True
+    LDAUJ = 0 0 0 0
+    LDAUL = -1 2 2 -1
+    LDAUTYPE = 2
+    LDAUU = 0 4 5 0
+    LMAXMIX = 4
+    LORBIT = 11
+    LREAL = False
+    LWAVE = False
+    MAGMOM = 1*0.001 2*0.002 1*0.0 1*0.001 1*0.003 2*0.005 3*0.003 1*4.198 1*4.201 1*4.207 2*4.204 1*4.192 1*4.205 1*4.191 1*4.198 1*-3.282 1*-3.276 1*-3.259 1*-3.249 2*-3.256 1*-3.262 1*-3.895 1*-3.893 1*0.202 1*0.184 1*0.266 1*0.255 1*0.25 1*0.26 1*0.191 1*0.257 1*0.263 1*0.178 1*0.109 1*0.158 1*0.171 1*0.241 1*0.224 1*0.205 1*0.122 1*0.232 1*0.247 1*0.181 2*0.237 1*0.255 1*0.248 1*0.208 1*0.187 1*0.258 1*0.198 1*0.188 1*0.195 1*0.119 1*0.234 1*0.144 1*0.178 1*0.235 1*0.243
+    NBANDS = 336
+    NCORE = 4
+    NEDOS = 3000
+    NELM = 150
+    NSW = 200
+    PREC = Accurate
+    SIGMA = 0.05
+    SYSTEM = P2 Na11 Vac02 FIM_reference E650 K443
+  KPOINTS: Gamma convergence (5, 5, 4) | 0 | Gamma | 5 5 4 | 0 0 0
+  job script run_relax.slurm:
+    #SBATCH --job-name=N611_Vac02_FIM_HREL
+    #SBATCH --account=nnt250008
+    #SBATCH --partition=shared
+    #SBATCH --nodes=1
+    #SBATCH --ntasks=16
+    #SBATCH --cpus-per-task=4
+    #SBATCH --mem=96G
+    #SBATCH --time=12:00:00
+    #SBATCH --output=slurm-%j.out
+    #SBATCH --error=slurm-%j.err
+    module load gcc/11.2.0 openmpi/4.1.6
+    module load intel-mkl/2020.4.304
+    srun -n 16 --kill-on-bad-exit=1 "$VASP_BIN"
+  job script run_relax_safe.slurm:
+    #SBATCH --job-name=N611_Vac02_FIM_HREL
+    #SBATCH --account=nnt250008
+    #SBATCH --partition=shared
+    #SBATCH --nodes=1
+    #SBATCH --ntasks=16
+    #SBATCH --cpus-per-task=4
+    #SBATCH --mem=96G
+    #SBATCH --time=24:00:00
+    module load gcc/11.2.0
+    module load openmpi/4.1.6
+    module load intel-mkl/2020.4.304
+    rank_output=$(srun "${SRUN_ARGS[@]}" /bin/bash -c 'printf "%s\n" "$SLURM_PROCID"')
+    srun "${SRUN_ARGS[@]}" "$VASP_BIN"
+  sacct 22803537 N611_Vac02_FIM_HREL: elapsed 08:31:00, nodes 1, cores 64, COMPLETED, core-hours 545
+  ionic steps in this run: 5; core-hours total 545
