@@ -1,0 +1,129 @@
+========== MATCHED BADER ANALYSIS ==========
+Sun Dec 27 22:21:39 EST 2026
+a026.anvil.rcac.purdue.edu
+
+==================================================
+SYSTEM: Na12_FIM
+==================================================
+Generating all-electron reference
+Running Bader partitioning
+========== BADER SUMMARY ==========
+                 0  10  25  50  75  100
+  PERCENT DONE:  **********************
+  RUN TIME:    2.09 SECONDS
+
+  WRITING BADER ATOMIC CHARGES TO ACF.dat
+  WRITING BADER VOLUME CHARGES TO BCF.dat
+
+  NUMBER OF BADER MAXIMA FOUND:             66
+      SIGNIFICANT MAXIMA FOUND:             66
+                 VACUUM CHARGE:         0.0000
+           NUMBER OF ELECTRONS:      543.00000
+
+   65    4.459778    4.470605    1.263289    7.302940     0.943381    14.429084
+   66    2.987893    7.047259    1.095935    7.190049     0.922993    14.149174
+ --------------------------------------------------------------------------------
+    VACUUM CHARGE:               0.0000
+    VACUUM VOLUME:               0.0000
+    NUMBER OF ELECTRONS:       543.0000
+Species: ['Na', 'Fe', 'Mn', 'O']
+Counts: [12, 9, 9, 36]
+NELECT: 543.0
+Bader electron sum: 542.999999
+Vacuum charge: 0.0
+Charge residual: -1e-06
+Charge conservation PASS
+Na mean electron population = 6.134304 total = 73.611647
+Fe mean electron population = 12.236301 total = 110.126707
+Mn mean electron population = 11.183558 total = 100.652023
+O mean electron population = 7.183601 total = 258.609622
+ACF.dat: OK
+bader.log: OK
+chgsum.log: OK
+CHGCAR_sum: OK
+Na12_FIM BADER COMPLETE
+
+==================================================
+SYSTEM: Na11_Vac11_FIM
+==================================================
+Generating all-electron reference
+Running Bader partitioning
+========== BADER SUMMARY ==========
+                 0  10  25  50  75  100
+  PERCENT DONE:  **********************
+  RUN TIME:    2.10 SECONDS
+
+  WRITING BADER ATOMIC CHARGES TO ACF.dat
+  WRITING BADER VOLUME CHARGES TO BCF.dat
+
+  NUMBER OF BADER MAXIMA FOUND:             65
+      SIGNIFICANT MAXIMA FOUND:             65
+                 VACUUM CHARGE:         0.0000
+           NUMBER OF ELECTRONS:      536.00000
+
+   64    4.458475    4.348003    1.175253    7.261978     0.924256    15.098137
+   65    2.987088    6.944571    1.106560    7.183063     0.915284    14.902587
+ --------------------------------------------------------------------------------
+    VACUUM CHARGE:               0.0000
+    VACUUM VOLUME:               0.0000
+    NUMBER OF ELECTRONS:       536.0000
+Species: ['Na', 'Fe', 'Mn', 'O']
+Counts: [11, 9, 9, 36]
+NELECT: 536.0
+Bader electron sum: 536.000004
+Vacuum charge: 0.0
+Charge residual: 4e-06
+Charge conservation PASS
+Na mean electron population = 6.131212 total = 67.443337
+Fe mean electron population = 12.230349 total = 110.073137
+Mn mean electron population = 11.169347 total = 100.524124
+O mean electron population = 7.165539 total = 257.959406
+ACF.dat: OK
+bader.log: OK
+chgsum.log: OK
+CHGCAR_sum: OK
+Na11_Vac11_FIM BADER COMPLETE
+
+==================================================
+SYSTEM: Na11_Vac11_FLIP
+==================================================
+Generating all-electron reference
+Running Bader partitioning
+========== BADER SUMMARY ==========
+                 0  10  25  50  75  100
+  PERCENT DONE:  **********************
+  RUN TIME:    2.12 SECONDS
+
+  WRITING BADER ATOMIC CHARGES TO ACF.dat
+  WRITING BADER VOLUME CHARGES TO BCF.dat
+
+  NUMBER OF BADER MAXIMA FOUND:             65
+      SIGNIFICANT MAXIMA FOUND:             65
+                 VACUUM CHARGE:         0.0000
+           NUMBER OF ELECTRONS:      536.00000
+
+   64    4.458594    4.348300    1.175249    7.262227     0.924100    15.098944
+   65    2.987222    6.944318    1.106545    7.183285     0.915485    14.899792
+ --------------------------------------------------------------------------------
+    VACUUM CHARGE:               0.0000
+    VACUUM VOLUME:               0.0000
+    NUMBER OF ELECTRONS:       536.0000
+Species: ['Na', 'Fe', 'Mn', 'O']
+Counts: [11, 9, 9, 36]
+NELECT: 536.0
+Bader electron sum: 536.000005
+Vacuum charge: 0.0
+Charge residual: 5e-06
+Charge conservation PASS
+Na mean electron population = 6.131365 total = 67.445017
+Fe mean electron population = 12.22913 total = 110.062168
+Mn mean electron population = 11.169393 total = 100.52454
+O mean electron population = 7.165786 total = 257.96828
+ACF.dat: OK
+bader.log: OK
+chgsum.log: OK
+CHGCAR_sum: OK
+Na11_Vac11_FLIP BADER COMPLETE
+
+========== ALL THREE SYSTEMS COMPLETE ==========
+Sun Dec 27 22:24:09 EST 2026

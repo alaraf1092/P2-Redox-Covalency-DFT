@@ -1,0 +1,26 @@
+  free  energy   TOTEN  =      -423.28350233 eV
+  energy  without entropy=     -423.28350233  energy(sigma->0) =     -423.28350233
+  free  energy   TOTEN  =      -423.29419100 eV
+  energy  without entropy=     -423.29419100  energy(sigma->0) =     -423.29419100
+  free  energy   TOTEN  =      -423.29632486 eV
+  energy  without entropy=     -423.29632486  energy(sigma->0) =     -423.29632486
+  free  energy   TOTEN  =      -423.29965625 eV
+  energy  without entropy=     -423.29965625  energy(sigma->0) =     -423.29965625
+  free  energy   TOTEN  =      -423.29992763 eV
+  energy  without entropy=     -423.29992763  energy(sigma->0) =     -423.29992763
+  free  energy   TOTEN  =      -423.30071690 eV
+  energy  without entropy=     -423.30071690  energy(sigma->0) =     -423.30071690
+  free  energy   TOTEN  =      -423.30121793 eV
+  energy  without entropy=     -423.30121793  energy(sigma->0) =     -423.30121793
+  free  energy   TOTEN  =      -423.30169418 eV
+  energy  without entropy=     -423.30169418  energy(sigma->0) =     -423.30169418
+  free  energy   TOTEN  =      -423.30173793 eV
+  energy  without entropy=     -423.30173793  energy(sigma->0) =     -423.30173793
+  free  energy   TOTEN  =      -423.30199419 eV
+  energy  without entropy=     -423.30199419  energy(sigma->0) =     -423.30199419
+  free  energy   TOTEN  =      -423.30205773 eV
+  energy  without entropy=     -423.30205773  energy(sigma->0) =     -423.30205773
+  free  energy   TOTEN  =      -423.30222520 eV
+  energy  without entropy=     -423.30222520  energy(sigma->0) =     -423.30222520
+ reached required accuracy - stopping structural energy minimisation
+ General timing and accounting informations for this job:

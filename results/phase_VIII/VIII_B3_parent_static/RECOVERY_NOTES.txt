@@ -1,0 +1,26 @@
+Project: P2 Redox-Covalency
+Phase: VIII-B3
+Attempt: R1
+Source: /anvil/projects/x-nnt250008/P2_Redox_Covalency/04_jobs/na_extraction/phase_VIII_B2_FIM_relaxation_r3
+Geometry: R3 final CONTCAR
+Source relaxation job: 23008762
+
+ENCUT: 900 eV
+KPOINTS: Gamma 5x5x4
+EDIFF: 1E-7
+ISPIN: 2
+ISYM: 0
+DFT+U: Fe 4 eV, Mn 5 eV
+IVDW: 11
+ISTART: 1
+ICHARG: 1
+IBRION: -1
+NSW: 0
+KPAR: 2
+NCORE: 4
+NBANDS: 368
+
+Restart sources:
+R3 CHGCAR and WAVECAR.
+
+No changes to R2, R3 or B1.

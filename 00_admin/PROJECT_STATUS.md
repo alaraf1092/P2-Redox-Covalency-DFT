@@ -76,3 +76,39 @@ parent_p2_benchmark_checkpoint_20261112T164628Z.tar.gz
 
 Location:
 05_results/parent_benchmark/archives/
+
+
+<!-- PHASE_VIII_B2_C4B_2026_12_START -->
+## Latest research checkpoint: 2026-12-28
+
+Phase VIII-B2 through C4b is complete for the
+selected Na12 parent and Na11 Vac11 magnetic branches.
+
+Completed:
+
+- Converged Na12 FIM ionic relaxation.
+- Matched relaxed-parent static reference.
+- Computational compatibility audit.
+- Matched Bader population analysis.
+- Periodic atomic mapping.
+- Local MnO6 reconstruction analysis.
+- Orbital-resolved PDOS integration.
+- Numerical integration robustness analysis.
+- Portable C4b reproduction against archived results.
+
+The earlier November benchmark sections above
+are retained as historical checkpoints.
+
+### Current next steps
+
+1. VIII-C4c: occupation-weighted PROCAR cross-check.
+2. VIII-C4d: publication-quality figures.
+3. VIII-D: vacancy-site generality and decomposition.
+4. Phase IX: additional covalency validation.
+
+Dopant-dependent stability and P2/O2 stability
+remain outstanding research objectives.
+
+See the [Phase VIII summary](../results/phase_VIII/VIII_B2_C4b_summary.md)
+and [reproducibility guide](../results/phase_VIII/REPRODUCIBILITY.md).
+<!-- PHASE_VIII_B2_C4B_2026_12_END -->

@@ -1,0 +1,195 @@
+
+=================================================================
+Na12_FIM
+=================================================================
+Effective ENCUT: 900.0
+NKPTS: 51
+NELECT: 543.0000
+Composition: [12, 9, 9, 36]
+Fermi energy: 3.67717291
+VBM: 3.452903
+CBM: 4.286571
+Gap: 0.8336680000000003
+Midgap: 3.869737
+Fractional states: 0
+EF inside gap: True
+Integrated total DOS: 542.9891272853495
+Electron-count residual: -0.010872714650531634
+Mn_candidate_d       occupied= 4.831627 VB1= 0.283792 CB1= 0.419362
+Mn_other_d           occupied= 38.410976 VB1= 0.808155 CB1= 5.513243
+Fe_all_d             occupied= 50.951366 VB1= 3.13004 CB1= 3.646534
+O_ligand_p           occupied= 20.664456 VB1= 1.532676 CB1= 0.774087
+O_other_p            occupied= 103.490154 VB1= 8.897748 CB1= 3.440169
+O_all_p              occupied= 124.15461 VB1= 10.430424 CB1= 4.214255
+
+=================================================================
+Na11_Vac11_FIM
+=================================================================
+Effective ENCUT: 900.0
+NKPTS: 51
+NELECT: 536.0000
+Composition: [11, 9, 9, 36]
+Fermi energy: 3.66281938
+VBM: 3.471721
+CBM: 3.845273
+Gap: 0.3735520000000001
+Midgap: 3.658497
+Fractional states: 0
+EF inside gap: True
+Integrated total DOS: 536.0047745307022
+Electron-count residual: 0.004774530702206903
+Mn_candidate_d       occupied= 4.801702 VB1= 0.008651 CB1= 0.823308
+Mn_other_d           occupied= 38.457271 VB1= 0.765029 CB1= 3.422752
+Fe_all_d             occupied= 50.930189 VB1= 1.977611 CB1= 2.992872
+O_ligand_p           occupied= 20.59601 VB1= 0.130695 CB1= 1.160942
+O_other_p            occupied= 103.474327 VB1= 6.625871 CB1= 1.902206
+O_all_p              occupied= 124.070336 VB1= 6.756565 CB1= 3.063148
+
+=================================================================
+Na11_Vac11_FLIP
+=================================================================
+Effective ENCUT: 900.0
+NKPTS: 51
+NELECT: 536.0000
+Composition: [11, 9, 9, 36]
+Fermi energy: 3.70590057
+VBM: 3.474843
+CBM: 3.952543
+Gap: 0.4777
+Midgap: 3.713693
+Fractional states: 0
+EF inside gap: True
+Integrated total DOS: 536.0040407617171
+Electron-count residual: 0.004040761717078567
+Mn_candidate_d       occupied= 4.801883 VB1= 0.00228 CB1= 0.843421
+Mn_other_d           occupied= 38.45508 VB1= 0.774387 CB1= 4.284396
+Fe_all_d             occupied= 50.930774 VB1= 1.859223 CB1= 2.609402
+O_ligand_p           occupied= 20.593886 VB1= 0.031817 CB1= 1.25222
+O_other_p            occupied= 103.476238 VB1= 6.3632 CB1= 2.564251
+O_all_p              occupied= 124.070124 VB1= 6.395017 CB1= 3.816471
+
+=================================================================
+Na12_FIM -> Na11_Vac11_FIM
+=================================================================
+Mn_candidate_d       full_to_midgap       dW=-0.029925 dW/atom=-0.029925 dSpin=+0.619810
+Mn_candidate_d       full_to_EF           dW=-0.029925 dW/atom=-0.029925 dSpin=+0.619810
+Mn_candidate_d       valence_1eV          dW=-0.275141 dW/atom=-0.275141 dSpin=+0.251481
+Mn_candidate_d       conduction_1eV       dW=+0.403946 dW/atom=+0.403946 dSpin=-0.403946
+Mn_other_d           full_to_midgap       dW=+0.046294 dW/atom=+0.005787 dSpin=+0.059204
+Mn_other_d           full_to_EF           dW=+0.046294 dW/atom=+0.005787 dSpin=+0.059204
+Mn_other_d           valence_1eV          dW=-0.043126 dW/atom=-0.005391 dSpin=-0.063442
+Mn_other_d           conduction_1eV       dW=-2.090491 dW/atom=-0.261311 dSpin=+2.090491
+Fe_all_d             full_to_midgap       dW=-0.021178 dW/atom=-0.002353 dSpin=+0.009132
+Fe_all_d             full_to_EF           dW=-0.021178 dW/atom=-0.002353 dSpin=+0.009132
+Fe_all_d             valence_1eV          dW=-1.152429 dW/atom=-0.128048 dSpin=-1.095915
+Fe_all_d             conduction_1eV       dW=-0.653662 dW/atom=-0.072629 dSpin=+0.653662
+O_ligand_p           full_to_midgap       dW=-0.068446 dW/atom=-0.011408 dSpin=+0.166526
+O_ligand_p           full_to_EF           dW=-0.068446 dW/atom=-0.011408 dSpin=+0.166526
+O_ligand_p           valence_1eV          dW=-1.401982 dW/atom=-0.233664 dSpin=-0.466407
+O_ligand_p           conduction_1eV       dW=+0.386855 dW/atom=+0.064476 dSpin=-0.386855
+O_other_p            full_to_midgap       dW=-0.015828 dW/atom=-0.000528 dSpin=+0.048715
+O_other_p            full_to_EF           dW=-0.015828 dW/atom=-0.000528 dSpin=+0.048715
+O_other_p            valence_1eV          dW=-2.271877 dW/atom=-0.075729 dSpin=-2.711738
+O_other_p            conduction_1eV       dW=-1.537962 dW/atom=-0.051265 dSpin=+1.537962
+O_all_p              full_to_midgap       dW=-0.084274 dW/atom=-0.002341 dSpin=+0.215241
+O_all_p              full_to_EF           dW=-0.084274 dW/atom=-0.002341 dSpin=+0.215241
+O_all_p              valence_1eV          dW=-3.673859 dW/atom=-0.102052 dSpin=-3.178146
+O_all_p              conduction_1eV       dW=-1.151107 dW/atom=-0.031975 dSpin=+1.151107
+
+=================================================================
+Na12_FIM -> Na11_Vac11_FLIP
+=================================================================
+Mn_candidate_d       full_to_midgap       dW=-0.029744 dW/atom=-0.029744 dSpin=+0.613604
+Mn_candidate_d       full_to_EF           dW=-0.029744 dW/atom=-0.029744 dSpin=+0.613604
+Mn_candidate_d       valence_1eV          dW=-0.281511 dW/atom=-0.281511 dSpin=+0.243358
+Mn_candidate_d       conduction_1eV       dW=+0.424060 dW/atom=+0.424060 dSpin=-0.418665
+Mn_other_d           full_to_midgap       dW=+0.044104 dW/atom=+0.005513 dSpin=+0.041859
+Mn_other_d           full_to_EF           dW=+0.044104 dW/atom=+0.005513 dSpin=+0.041859
+Mn_other_d           valence_1eV          dW=-0.033768 dW/atom=-0.004221 dSpin=-0.094264
+Mn_other_d           conduction_1eV       dW=-1.228847 dW/atom=-0.153606 dSpin=+1.320842
+Fe_all_d             full_to_midgap       dW=-0.020592 dW/atom=-0.002288 dSpin=-16.649617
+Fe_all_d             full_to_EF           dW=-0.020592 dW/atom=-0.002288 dSpin=-16.649617
+Fe_all_d             valence_1eV          dW=-1.270817 dW/atom=-0.141202 dSpin=-1.549561
+Fe_all_d             conduction_1eV       dW=-1.037132 dW/atom=-0.115237 dSpin=+2.933648
+O_ligand_p           full_to_midgap       dW=-0.070569 dW/atom=-0.011762 dSpin=+0.131100
+O_ligand_p           full_to_EF           dW=-0.070569 dW/atom=-0.011762 dSpin=+0.131100
+O_ligand_p           valence_1eV          dW=-1.500859 dW/atom=-0.250143 dSpin=-0.605335
+O_ligand_p           conduction_1eV       dW=+0.478134 dW/atom=+0.079689 dSpin=-0.466136
+O_other_p            full_to_midgap       dW=-0.013916 dW/atom=-0.000464 dSpin=-2.212130
+O_other_p            full_to_EF           dW=-0.013916 dW/atom=-0.000464 dSpin=-2.212130
+O_other_p            valence_1eV          dW=-2.534548 dW/atom=-0.084485 dSpin=-3.961046
+O_other_p            conduction_1eV       dW=-0.875918 dW/atom=-0.029197 dSpin=+1.013070
+O_all_p              full_to_midgap       dW=-0.084486 dW/atom=-0.002347 dSpin=-2.081030
+O_all_p              full_to_EF           dW=-0.084486 dW/atom=-0.002347 dSpin=-2.081030
+O_all_p              valence_1eV          dW=-4.035407 dW/atom=-0.112095 dSpin=-4.566381
+O_all_p              conduction_1eV       dW=-0.397784 dW/atom=-0.011050 dSpin=+0.546934
+
+=================================================================
+Na11_Vac11_FIM -> Na11_Vac11_FLIP
+=================================================================
+Mn_candidate_d       full_to_midgap       dW=+0.000181 dW/atom=+0.000181 dSpin=-0.006206
+Mn_candidate_d       full_to_EF           dW=+0.000181 dW/atom=+0.000181 dSpin=-0.006206
+Mn_candidate_d       valence_1eV          dW=-0.006370 dW/atom=-0.006370 dSpin=-0.008123
+Mn_candidate_d       conduction_1eV       dW=+0.020114 dW/atom=+0.020114 dSpin=-0.014719
+Mn_other_d           full_to_midgap       dW=-0.002191 dW/atom=-0.000274 dSpin=-0.017345
+Mn_other_d           full_to_EF           dW=-0.002191 dW/atom=-0.000274 dSpin=-0.017345
+Mn_other_d           valence_1eV          dW=+0.009358 dW/atom=+0.001170 dSpin=-0.030822
+Mn_other_d           conduction_1eV       dW=+0.861644 dW/atom=+0.107705 dSpin=-0.769650
+Fe_all_d             full_to_midgap       dW=+0.000586 dW/atom=+0.000065 dSpin=-16.658749
+Fe_all_d             full_to_EF           dW=+0.000586 dW/atom=+0.000065 dSpin=-16.658749
+Fe_all_d             valence_1eV          dW=-0.118388 dW/atom=-0.013154 dSpin=-0.453647
+Fe_all_d             conduction_1eV       dW=-0.383470 dW/atom=-0.042608 dSpin=+2.279985
+O_ligand_p           full_to_midgap       dW=-0.002123 dW/atom=-0.000354 dSpin=-0.035425
+O_ligand_p           full_to_EF           dW=-0.002123 dW/atom=-0.000354 dSpin=-0.035425
+O_ligand_p           valence_1eV          dW=-0.098877 dW/atom=-0.016480 dSpin=-0.138927
+O_ligand_p           conduction_1eV       dW=+0.091278 dW/atom=+0.015213 dSpin=-0.079281
+O_other_p            full_to_midgap       dW=+0.001911 dW/atom=+0.000064 dSpin=-2.260846
+O_other_p            full_to_EF           dW=+0.001911 dW/atom=+0.000064 dSpin=-2.260846
+O_other_p            valence_1eV          dW=-0.262671 dW/atom=-0.008756 dSpin=-1.249308
+O_other_p            conduction_1eV       dW=+0.662044 dW/atom=+0.022068 dSpin=-0.524892
+O_all_p              full_to_midgap       dW=-0.000212 dW/atom=-0.000006 dSpin=-2.296271
+O_all_p              full_to_EF           dW=-0.000212 dW/atom=-0.000006 dSpin=-2.296271
+O_all_p              valence_1eV          dW=-0.361548 dW/atom=-0.010043 dSpin=-1.388235
+O_all_p              conduction_1eV       dW=+0.753323 dW/atom=+0.020926 dSpin=-0.604173
+
+========== BAND EDGE SUMMARY ==========
+         system       EF      VBM      CBM      gap   midgap  fractional_states  integrated_TDOS  electron_residual  grid_spacing
+       Na12_FIM 3.677173 3.452903 4.286571 0.833668 3.869737                  0       542.989127          -0.010873      0.025337
+ Na11_Vac11_FIM 3.662819 3.471721 3.845273 0.373552 3.658497                  0       536.004775           0.004775      0.024327
+Na11_Vac11_FLIP 3.705901 3.474843 3.952543 0.477700 3.713693                  0       536.004041           0.004041      0.024292
+
+========== CANDIDATE Mn ==========
+  system  atom element orbital  occupied  occupied_spin      VB1      CB1
+Na12_FIM    22      Mn       d  4.831627      -3.839637 0.283792 0.419362
+        system  atom element orbital  occupied  occupied_spin      VB1      CB1
+Na11_Vac11_FIM    21      Mn       d  4.801702      -3.219828 0.008651 0.823308
+         system  atom element orbital  occupied  occupied_spin     VB1      CB1
+Na11_Vac11_FLIP    21      Mn       d  4.801883      -3.226034 0.00228 0.843421
+
+========== COORDINATED OXYGEN ==========
+  system  atom element orbital  occupied  occupied_spin      VB1      CB1
+Na12_FIM    31       O       p  3.432577       0.201023 0.222882 0.162941
+Na12_FIM    32       O       p  3.447462       0.126462 0.352239 0.095986
+Na12_FIM    37       O       p  3.445239       0.150696 0.203141 0.138772
+Na12_FIM    50       O       p  3.447734       0.191149 0.208940 0.152198
+Na12_FIM    55       O       p  3.442997       0.142828 0.364721 0.087978
+Na12_FIM    56       O       p  3.448446       0.163066 0.180753 0.136211
+        system  atom element orbital  occupied  occupied_spin      VB1      CB1
+Na11_Vac11_FIM    30       O       p  3.421286       0.196062 0.021107 0.205389
+Na11_Vac11_FIM    31       O       p  3.439742       0.191033 0.022502 0.180020
+Na11_Vac11_FIM    36       O       p  3.433031       0.188979 0.024319 0.189183
+Na11_Vac11_FIM    49       O       p  3.439004       0.182374 0.013167 0.188882
+Na11_Vac11_FIM    54       O       p  3.425170       0.202730 0.030641 0.208901
+Na11_Vac11_FIM    55       O       p  3.437776       0.180571 0.018958 0.188566
+         system  atom element orbital  occupied  occupied_spin      VB1      CB1
+Na11_Vac11_FLIP    30       O       p  3.421174       0.189954 0.005878 0.220888
+Na11_Vac11_FLIP    31       O       p  3.439261       0.186205 0.004580 0.196723
+Na11_Vac11_FLIP    36       O       p  3.432472       0.183094 0.005161 0.205097
+Na11_Vac11_FLIP    49       O       p  3.438904       0.175923 0.005364 0.201304
+Na11_Vac11_FLIP    54       O       p  3.424644       0.196883 0.005396 0.226205
+Na11_Vac11_FLIP    55       O       p  3.437430       0.174266 0.005438 0.202003
+
+C4a numerical extraction complete.
+All energies expressed in eV.
+PDOS weights are projector-dependent spectral integrals.
+Window integrals are not formal oxidation states.

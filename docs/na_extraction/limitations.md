@@ -11,3 +11,33 @@
 7. Preserve numerical tables, parameter hashes, source paths, job IDs and convergence records in permanent project storage.
 
 **Important trajectory distinction:** Na11 Vac11 and Na10 CL-far are not sequentially nested vacancy-removal states. A nested Na12 → Na11 Vac01 → Na10 CL-far comparison was examined separately; Vac01 is higher in energy than Vac11 in the sampled dense-static set.
+
+
+<!-- PHASE_VIII_B2_C4B_2026_12_START -->
+## Phase VIII update (2026-12-28)
+
+The matched Vac11 analysis has strengthened the
+site-selective Mn-centered oxidation interpretation
+and the evidence for localized ligand redistribution.
+
+Remaining limitations:
+
+- Bader population changes are not formal oxidation
+  states or independent oxygen-redox fractions.
+- PAW-projected weights are not complete atomic
+  electron populations.
+- Independently referenced band-edge windows do not
+  establish absolute band alignment.
+- Very small net magnetic-branch weight differences
+  can be sensitive to numerical integration.
+- Relaxed magnetic-branch comparisons alone cannot
+  isolate pure magnetic causality.
+- Numerical quadrature agreement does not establish
+  k-point, basis-set or DFT+U convergence.
+- Vac11 results do not establish vacancy-site
+  generality or global phase stability.
+- Quantitative covalency and ligand-hole claims
+  require additional electronic/bonding descriptors.
+
+See the [Phase VIII checkpoint](../../results/phase_VIII/VIII_B2_C4b_summary.md).
+<!-- PHASE_VIII_B2_C4B_2026_12_END -->

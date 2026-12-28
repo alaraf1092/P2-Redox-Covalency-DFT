@@ -123,3 +123,31 @@ Site-resolved local-moment, Mn–O geometry and projected spin data support a **
 - [Results and Discussion working draft](08_manuscript/na_extraction_results_draft.md)
 
 <!-- NA_EXTRACTION_CHECKPOINT_2026_11_24_END -->
+
+
+<!-- PHASE_VIII_B2_C4B_2026_12_START -->
+## Phase VIII research checkpoint (December 2026)
+
+The matched Na12 parent and Na11 Vac11 analysis
+has progressed through Phase VIII-B2 to C4b.
+
+The combined structural, magnetic, Bader and
+orbital-resolved results support a site-selective
+Mn-centered oxidation signature accompanied by
+localized oxygen-ligand charge redistribution.
+
+The Na11 magnetic branches also exhibit large
+projected spin changes with comparatively small
+net occupied-weight and Bader population changes.
+
+These observations do not establish independent
+oxygen redox, definitive ligand holes or a
+quantitative Mn-O covalency mechanism.
+
+- [Phase VIII scientific summary](results/phase_VIII/VIII_B2_C4b_summary.md)
+- [Phase VIII reproducibility guide](results/phase_VIII/REPRODUCIBILITY.md)
+- [PDOS robustness analysis](results/phase_VIII/VIII_C4b_pdos_robustness/README.md)
+
+Next: occupation-weighted PROCAR validation,
+publication figures and vacancy-site generality.
+<!-- PHASE_VIII_B2_C4B_2026_12_END -->
