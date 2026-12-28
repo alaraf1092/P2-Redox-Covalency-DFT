@@ -1,0 +1,17 @@
+Candidate MnO6 descriptors:
+         system  atom element  mean_bond_A  min_bond_A  max_bond_A  bond_range_A  distortion  seventh_O_distance_A
+       Na12_FIM    22      Mn     2.046517    1.957239    2.195051      0.237811    0.002171              3.494130
+ Na11_Vac11_FIM    21      Mn     1.948500    1.939481    1.958113      0.018632    0.000015              3.489601
+Na11_Vac11_FLIP    21      Mn     1.948848    1.939620    1.958552      0.018932    0.000014              3.492649
+
+Candidate MnO6 changes:
+         target  parent_atom  child_atom element  delta_mean_bond_A  delta_distortion  distortion_reduction_pct
+ Na11_Vac11_FIM           22          21      Mn          -0.098017         -0.002156                 99.318689
+Na11_Vac11_FLIP           22          21      Mn          -0.097668         -0.002157                 99.337732
+
+Oxygen localization:
+         target  ligand_delta_Bader_e  all_O_delta_Bader_e  signed_net_share_pct  retained_ligands
+ Na11_Vac11_FIM             -0.409257            -0.650216             62.941699                 6
+Na11_Vac11_FLIP             -0.415122            -0.641342             64.727088                 6
+
+C3 structural analysis complete.

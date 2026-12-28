@@ -1,0 +1,3 @@
+  free  energy   TOTEN  =      -423.30222521 eV
+  energy  without entropy=     -423.30222521  energy(sigma->0) =     -423.30222521
+ General timing and accounting informations for this job:

@@ -1,0 +1,42 @@
+Project: P2 Redox Covalency
+Phase: VIII-B2
+Attempt: R3
+Prepared: 2026-12-26T12:20:41-05:00
+
+Source directory:
+/anvil/projects/x-nnt250008/P2_Redox_Covalency/04_jobs/na_extraction/phase_VIII_B2_FIM_relaxation_r2
+
+Failed predecessor:
+Job 22993843
+Failure: OUT_OF_MEMORY
+
+Previous configuration:
+64 MPI ranks
+64 allocated CPUs
+112 GB memory
+KPAR = 4
+
+Recovery configuration:
+16 MPI ranks
+5 CPUs per task
+80 allocated CPUs
+128 GB memory
+KPAR = 2
+NCORE = 4
+OMP_NUM_THREADS = 1
+MKL_NUM_THREADS = 1
+Walltime = 48 hours
+
+Scientific input changes:
+None intended.
+Only KPAR changed in INCAR.
+
+POSCAR, POTCAR, KPOINTS and CHGCAR:
+Byte-identical to verified R2 inputs.
+
+Historical successful reference jobs:
+22887903
+22887905
+
+Failed R2 outputs were not copied.
+Original R2 directory preserved.

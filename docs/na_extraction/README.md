@@ -21,3 +21,23 @@ Research system: P2-Na$_x$Fe$_{0.5}$Mn$_{0.5}$O$_2$ using 18 formula units (Na$_
 **Boundary:** Neither PDOS-integrated electron populations nor local magnetic moments are formal atomic charges. Na11 Vac11 and Na10 CL-far do not form a nested vacancy-removal sequence.
 
 [Curated data](../../05_results/na_extraction/README.md) · [Research figures](../../07_figures/na_extraction/README.md) · [Manuscript draft](../../08_manuscript/na_extraction_results_draft.md)
+
+
+<!-- PHASE_VIII_B2_C4B_2026_12_START -->
+## December 2026 update: Phase VIII
+
+The matched Na12/Na11 Vac11 dataset now includes
+relaxed-parent validation, Bader populations,
+periodic atom mapping, local octahedral descriptors,
+PDOS integration and numerical robustness analysis.
+
+The November checkpoint above is retained for
+historical provenance.
+
+- [Phase VIII scientific summary](../../results/phase_VIII/VIII_B2_C4b_summary.md)
+- [Reproducibility guide](../../results/phase_VIII/REPRODUCIBILITY.md)
+- [Matched Bader analysis](../../results/phase_VIII/VIII_C1_bader/README.md)
+- [Local structural analysis](../../results/phase_VIII/VIII_C3_local_structure/README.md)
+- [Matched PDOS analysis](../../results/phase_VIII/VIII_C4a_pdos/README.md)
+- [PDOS robustness](../../results/phase_VIII/VIII_C4b_pdos_robustness/README.md)
+<!-- PHASE_VIII_B2_C4B_2026_12_END -->

@@ -1,0 +1,49 @@
+Na12_FIM
+ACF coordinate error: 7.766378071851803e-06
+Bader electron residual: -9.99999883788405e-07
+Na11_Vac11_FIM
+ACF coordinate error: 7.946956377723486e-07
+Bader electron residual: 3.999999989900971e-06
+Na11_Vac11_FLIP
+ACF coordinate error: 7.041025360772521e-07
+Bader electron residual: 4.9999999873762135e-06
+
+ Na12_FIM -> Na11_Vac11_FIM
+Na maximum displacement: 1.4849961451488274
+Fe maximum displacement: 0.16682685136712863
+Mn maximum displacement: 0.1312277682708008
+O maximum displacement: 0.27255511420807566
+
+ Na12_FIM -> Na11_Vac11_FLIP
+Na maximum displacement: 1.4836054908538008
+Fe maximum displacement: 0.16692726016875395
+Mn maximum displacement: 0.13128132921429483
+O maximum displacement: 0.2722979785944902
+
+ Na11_Vac11_FIM -> Na11_Vac11_FLIP
+Na maximum displacement: 0.0016139678594245407
+Fe maximum displacement: 0.0068540887388992
+Mn maximum displacement: 0.005111174363484575
+O maximum displacement: 0.008203478423686157
+
+Transitive mapping consistency: PASS
+     reference          target element  atoms  mean_displacement_A  max_displacement_A  delta_Bader_e  delta_moment_muB
+Na11_Vac11_FIM Na11_Vac11_FLIP      Fe      9             0.002413            0.006854      -0.010969           -16.858
+Na11_Vac11_FIM Na11_Vac11_FLIP      Mn      9             0.001641            0.005111       0.000416            -0.048
+Na11_Vac11_FIM Na11_Vac11_FLIP      Na     11             0.001014            0.001614       0.001680            -0.017
+Na11_Vac11_FIM Na11_Vac11_FLIP       O     36             0.002326            0.008203       0.008874            -2.417
+      Na12_FIM  Na11_Vac11_FIM      Fe      9             0.094065            0.166827      -0.053570             0.017
+      Na12_FIM  Na11_Vac11_FIM      Mn      9             0.082970            0.131228      -0.127899             0.680
+      Na12_FIM  Na11_Vac11_FIM      Na     11             0.310208            1.484996      -0.029320            -0.002
+      Na12_FIM  Na11_Vac11_FIM       O     36             0.097423            0.272555      -0.650216             0.215
+      Na12_FIM Na11_Vac11_FLIP      Fe      9             0.094361            0.166927      -0.064539           -16.841
+      Na12_FIM Na11_Vac11_FLIP      Mn      9             0.083479            0.131281      -0.127483             0.632
+      Na12_FIM Na11_Vac11_FLIP      Na     11             0.310064            1.483605      -0.027640            -0.019
+      Na12_FIM Na11_Vac11_FLIP       O     36             0.097480            0.272298      -0.641342            -2.202
+
+Candidate Mn:
+reference          target element  reference_atom  target_atom  displacement_A  nearest_margin_A  is_nearest  delta_Bader_e  delta_moment_muB  delta_abs_moment_muB  delta_volume_A3
+ Na12_FIM  Na11_Vac11_FIM      Mn              22           21        0.057282          2.845906        True      -0.139398             0.625                -0.625        -0.967496
+ Na12_FIM Na11_Vac11_FLIP      Mn              22           21        0.057313          2.841712        True      -0.139451             0.619                -0.619        -0.962469
+
+C2 mapping complete.

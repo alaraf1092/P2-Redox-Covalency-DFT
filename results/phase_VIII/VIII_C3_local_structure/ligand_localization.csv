@@ -1,0 +1,3 @@
+target,ligand_delta_Bader_e,all_O_delta_Bader_e,signed_net_share_pct,retained_ligands
+Na11_Vac11_FIM,-0.409256999999998,-0.6502159999999974,62.941699373746516,6
+Na11_Vac11_FLIP,-0.41512200000000005,-0.641342000000003,64.72708788758543,6
