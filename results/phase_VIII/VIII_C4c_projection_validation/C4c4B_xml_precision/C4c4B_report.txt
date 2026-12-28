@@ -1,0 +1,172 @@
+
+=================================================================
+Na12_FIM
+=================================================================
+vasprun.xml checksum PASS
+PROCAR checksum PASS
+Spin electron counts: [279. 264.]
+XML orbital order: PASS
+Spin 1, k-point 10/51
+Spin 1, k-point 20/51
+Spin 1, k-point 30/51
+Spin 1, k-point 40/51
+Spin 1, k-point 50/51
+Spin 2, k-point 10/51
+Spin 2, k-point 20/51
+Spin 2, k-point 30/51
+Spin 2, k-point 40/51
+Spin 2, k-point 50/51
+Projection blocks: 37536
+Max eigenvalue difference: 5.000000000165983e-05
+Max occupation difference: 0.0
+Occupied projection entries: 16449642
+Nonzero entries: 4699360
+Three-decimal halfway cases: 371855
+OUTCAR total: 467.439
+XML 4dp total: 467.0322259999833
+XML reduced 3dp total: 459.62989000000755
+Actual PROCAR total: 461.01559000000793
+SYSTEM VALIDATION: PASS
+
+=================================================================
+Na11_Vac11_FIM
+=================================================================
+vasprun.xml checksum PASS
+PROCAR checksum PASS
+Spin electron counts: [276. 260.]
+XML orbital order: PASS
+Spin 1, k-point 10/51
+Spin 1, k-point 20/51
+Spin 1, k-point 30/51
+Spin 1, k-point 40/51
+Spin 1, k-point 50/51
+Spin 2, k-point 10/51
+Spin 2, k-point 20/51
+Spin 2, k-point 30/51
+Spin 2, k-point 40/51
+Spin 2, k-point 50/51
+Projection blocks: 34272
+Max eigenvalue difference: 5.000000000165983e-05
+Max occupation difference: 1.2e-07
+Occupied projection entries: 15993315
+Nonzero entries: 4261353
+Three-decimal halfway cases: 335693
+OUTCAR total: 461.545
+XML 4dp total: 461.14687000030256
+XML reduced 3dp total: 454.44559000031217
+Actual PROCAR total: 455.6967000003098
+SYSTEM VALIDATION: PASS
+
+=================================================================
+Na11_Vac11_FLIP
+=================================================================
+vasprun.xml checksum PASS
+PROCAR checksum PASS
+Spin electron counts: [266. 270.]
+XML orbital order: PASS
+Spin 1, k-point 10/51
+Spin 1, k-point 20/51
+Spin 1, k-point 30/51
+Spin 1, k-point 40/51
+Spin 1, k-point 50/51
+Spin 2, k-point 10/51
+Spin 2, k-point 20/51
+Spin 2, k-point 30/51
+Spin 2, k-point 40/51
+Spin 2, k-point 50/51
+Projection blocks: 34272
+Max eigenvalue difference: 5.000000000165983e-05
+Max occupation difference: 0.0
+Occupied projection entries: 15991560
+Nonzero entries: 4191677
+Three-decimal halfway cases: 330730
+OUTCAR total: 461.582
+XML 4dp total: 461.19450199998516
+XML reduced 3dp total: 454.62812000000656
+Actual PROCAR total: 455.85416000000686
+SYSTEM VALIDATION: PASS
+
+========== OCCUPATION MAE VS OUTCAR ==========
+         system element  PDOS_N_MAE  PROCAR_N_MAE  XML4_N_MAE  XML3_N_MAE
+ Na11_Vac11_FIM      Fe    0.000868      0.079538    0.004089    0.099972
+ Na11_Vac11_FIM      Mn    0.000238      0.074094    0.003661    0.094894
+ Na11_Vac11_FIM       O    0.000241      0.028637    0.002489    0.037109
+Na11_Vac11_FLIP      Fe    0.000853      0.081017    0.003821    0.101800
+Na11_Vac11_FLIP      Mn    0.000582      0.072457    0.003391    0.093124
+Na11_Vac11_FLIP       O    0.000310      0.026921    0.002499    0.035146
+       Na12_FIM      Fe    0.000819      0.082756    0.003428    0.107693
+       Na12_FIM      Mn    0.000637      0.084911    0.003774    0.108128
+       Na12_FIM       O    0.000227      0.028419    0.002410    0.036988
+
+========== SPIN MAE VS OUTCAR ==========
+         system element  PDOS_M_MAE  PROCAR_M_MAE  XML4_M_MAE  XML3_M_MAE
+ Na11_Vac11_FIM      Fe    0.000613      0.005191    0.000677    0.005703
+ Na11_Vac11_FIM      Mn    0.000248      0.013632    0.000986    0.016392
+ Na11_Vac11_FIM       O    0.000260      0.001577    0.000262    0.001461
+Na11_Vac11_FLIP      Fe    0.000772      0.005452    0.000242    0.006456
+Na11_Vac11_FLIP      Mn    0.000396      0.011630    0.000683    0.013776
+Na11_Vac11_FLIP       O    0.000233      0.002920    0.000204    0.003450
+       Na12_FIM      Fe    0.000756      0.006733    0.000647    0.007218
+       Na12_FIM      Mn    0.000432      0.025344    0.001453    0.028883
+       Na12_FIM       O    0.000277      0.001869    0.000298    0.002507
+
+========== TOTAL PROJECTION AUDIT ==========
+         system  OUTCAR       XML4      XML3    PROCAR  XML4_minus_OUTCAR  XML3_minus_XML4  PROCAR_minus_XML3
+       Na12_FIM 467.439 467.032226 459.62989 461.01559          -0.406774        -7.402336            1.38570
+ Na11_Vac11_FIM 461.545 461.146870 454.44559 455.69670          -0.398130        -6.701280            1.25111
+Na11_Vac11_FLIP 461.582 461.194502 454.62812 455.85416          -0.387498        -6.566382            1.22604
+
+========== TARGET Mn ==========
+         system  outcar_N  occupied   XML4_N  XML3_N  procar_occupied  outcar_M    XML4_M
+       Na12_FIM     4.832  4.831626 4.828020 4.72267          4.74477    -3.840 -3.842002
+ Na11_Vac11_FIM     4.802  4.801702 4.798176 4.70069          4.72286    -3.220 -3.221518
+Na11_Vac11_FLIP     4.802  4.801883 4.798295 4.70642          4.72742    -3.226 -3.226571
+
+========== Extraction_FIM ==========
+Mn_candidate_d     OUT=-0.030000 PDOS=-0.029925 XML4=-0.029844 XML3=-0.021980 PRO=-0.021910
+Mn_other_d         OUT=+0.050000 PDOS=+0.046294 XML4=+0.050859 XML3=+0.161080 PRO=+0.139260
+Fe_all_d           OUT=-0.006000 PDOS=-0.021178 XML4=-0.011947 XML3=+0.063490 PRO=+0.022960
+O_ligand_p         OUT=-0.067000 PDOS=-0.068446 XML4=-0.068001 XML3=-0.064370 PRO=-0.064630
+O_other_p          OUT=-0.015000 PDOS=-0.015828 XML4=-0.016837 XML3=-0.021990 PRO=-0.025220
+O_all_p            OUT=-0.082000 PDOS=-0.084274 XML4=-0.084838 XML3=-0.086360 PRO=-0.089850
+XML4 Mn occupation-loss rank: 1 /9
+XML4 Mn spin-loss rank: 1 /9
+XML4 negative ligands: 6 /6
+parent_id
+31   -0.011673
+32   -0.007583
+37   -0.011881
+50   -0.008489
+55   -0.017660
+56   -0.010715
+
+========== Extraction_FLIP ==========
+Mn_candidate_d     OUT=-0.030000 PDOS=-0.029744 XML4=-0.029725 XML3=-0.016250 PRO=-0.017350
+Mn_other_d         OUT=+0.052000 PDOS=+0.044104 XML4=+0.055175 XML3=+0.173280 PRO=+0.151440
+Fe_all_d           OUT=-0.007000 PDOS=-0.020592 XML4=-0.010538 XML3=+0.046040 PRO=+0.008650
+O_ligand_p         OUT=-0.068000 PDOS=-0.070569 XML4=-0.069633 XML3=-0.052460 PRO=-0.054140
+O_other_p          OUT=-0.011000 PDOS=-0.013916 XML4=-0.012562 XML3=+0.039760 PRO=+0.029090
+O_all_p            OUT=-0.079000 PDOS=-0.084486 XML4=-0.082195 XML3=-0.012700 PRO=-0.025050
+XML4 Mn occupation-loss rank: 1 /9
+XML4 Mn spin-loss rank: 1 /9
+XML4 negative ligands: 6 /6
+parent_id
+31   -0.011228
+32   -0.008147
+37   -0.012512
+50   -0.008738
+55   -0.018131
+56   -0.010877
+
+========== Branch_FLIP_minus_FIM ==========
+Mn_candidate_d     OUT=+0.000000 PDOS=+0.000181 XML4=+0.000119 XML3=+0.005730 PRO=+0.004560
+Mn_other_d         OUT=+0.002000 PDOS=-0.002191 XML4=+0.004316 XML3=+0.012200 PRO=+0.012180
+Fe_all_d           OUT=-0.001000 PDOS=+0.000586 XML4=+0.001409 XML3=-0.017450 PRO=-0.014310
+O_ligand_p         OUT=-0.001000 PDOS=-0.002123 XML4=-0.001632 XML3=+0.011910 PRO=+0.010490
+O_other_p          OUT=+0.004000 PDOS=+0.001911 XML4=+0.004275 XML3=+0.061750 PRO=+0.054310
+O_all_p            OUT=+0.003000 PDOS=-0.000212 XML4=+0.002643 XML3=+0.073660 PRO=+0.064800
+
+C4c.4B NUMERICAL ANALYSIS COMPLETE
+XML3 uses controlled half-even rounding.
+XML4 values retain finite printing precision.
+Scientific interpretation pending review.

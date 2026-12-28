@@ -1,0 +1,78 @@
+
+============================================================
+Na12_FIM
+../raw_inputs/Na12_FIM
+PROCAR SHA256: b0b70f52401afe085559f09b2afe3d30e387005a6f7a3ca42600e113892e980c
+Historical PROCAR checksum: PASS
+Spin-up electrons: 279.00000000003223
+Spin-down electrons: 264.0000000000461
+Total electrons: 543.0000000000783
+Magnetization: 14.99999999998613
+Projection blocks: 37536
+Weight sums: [1. 1.]
+Highest-band occupation: 0.0
+SYSTEM VALIDATION: PASS
+
+============================================================
+Na11_Vac11_FIM
+../raw_inputs/Na11_Vac11_FIM
+PROCAR SHA256: 746ca8c1cf17e735b5cf6be983f04ef48b4619d1e590017a0e1e09544de585a7
+Spin-up electrons: 276.000000000035
+Spin-down electrons: 260.00000000034976
+Total electrons: 536.0000000003847
+Magnetization: 15.999999999685258
+Projection blocks: 34272
+Weight sums: [1. 1.]
+Highest-band occupation: 0.0
+SYSTEM VALIDATION: PASS
+
+============================================================
+Na11_Vac11_FLIP
+../raw_inputs/Na11_Vac11_FLIP
+PROCAR SHA256: 273ea8402d4464a8bfc912d1bbdd82f0f0f6aab116f30295ba7b7a89762342e9
+Spin-up electrons: 266.0000000000442
+Spin-down electrons: 270.00000000004053
+Total electrons: 536.0000000000848
+Magnetization: -3.999999999996305
+Projection blocks: 34272
+Weight sums: [1. 1.]
+Highest-band occupation: 0.0
+SYSTEM VALIDATION: PASS
+
+========== ELECTRON VALIDATION ==========
+         system  N_up  N_down  N_total  N_expected      N_error  M_total  M_expected       M_error  blocks  max_last_occ  projected_sum  printed_total_sum  projection_rounding_difference
+       Na12_FIM 279.0   264.0    543.0         543 7.833023e-11     15.0          15 -1.386979e-11   37536           0.0      461.01559          466.59263                        -5.57704
+ Na11_Vac11_FIM 276.0   260.0    536.0         536 3.847163e-10     16.0          16 -3.147420e-10   34272           0.0      455.69670          460.66250                        -4.96580
+Na11_Vac11_FLIP 266.0   270.0    536.0         536 8.481038e-11     -4.0          -4  3.694822e-12   34272           0.0      455.85416          460.71476                        -4.86060
+
+========== PROCAR VS PDOS ==========
+         system element orbital  sites  mean_delta_N  max_abs_delta_N  mean_delta_M  max_abs_delta_M
+ Na11_Vac11_FIM      Fe       d      9     -0.078670         0.083260      0.005324         0.008126
+ Na11_Vac11_FIM      Mn       d      9     -0.074091         0.081835     -0.013590         0.022419
+ Na11_Vac11_FIM       O       p     36     -0.028619         0.032813      0.000499         0.003588
+Na11_Vac11_FLIP      Fe       d      9     -0.080325         0.090780      0.005789         0.013027
+Na11_Vac11_FLIP      Mn       d      9     -0.072008         0.079194     -0.011860         0.022024
+Na11_Vac11_FLIP       O       p     36     -0.026813         0.030717      0.002699         0.009426
+       Na12_FIM      Fe       d      9     -0.083574         0.088749      0.005979         0.009374
+       Na12_FIM      Mn       d      9     -0.085311         0.088801     -0.025078         0.028763
+       Na12_FIM       O       p     36     -0.028464         0.031317     -0.001681         0.004516
+
+========== TARGET Mn SITE ==========
+         system  atom  occupied  procar_occupied  occupied_spin  procar_spin  delta_occupied  delta_spin
+       Na12_FIM    22  4.831627          4.74477      -3.839637     -3.86369       -0.086857   -0.024053
+ Na11_Vac11_FIM    21  4.801702          4.72286      -3.219828     -3.22802       -0.078842   -0.008192
+Na11_Vac11_FLIP    21  4.801883          4.72742      -3.226034     -3.22742       -0.074463   -0.001386
+
+========== TARGET Mn EXTRACTION CHANGE ==========
+Na11_Vac11_FIM
+PDOS delta d occupation: -0.029925020482534315
+PROCAR delta d occupation: -0.02190999953020878
+PDOS delta absolute spin: -0.6198096592612461
+PROCAR delta absolute spin: -0.6356699995302084
+Na11_Vac11_FLIP
+PDOS delta d occupation: -0.02974385094806653
+PROCAR delta d occupation: -0.017350000000019072
+PDOS delta absolute spin: -0.6136037568022048
+PROCAR delta absolute spin: -0.6362700000000161
+
+C4c.2 EXTRACTION AND INTERNAL CHECKS: PASS

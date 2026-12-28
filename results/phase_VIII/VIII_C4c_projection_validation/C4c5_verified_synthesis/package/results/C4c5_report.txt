@@ -1,0 +1,104 @@
+
+========== ARCHIVED MAPPING VALIDATION ==========
+Extraction_FIM 54/54 mapped sites PASS
+Extraction_FLIP 54/54 mapped sites PASS
+Branch_FLIP_minus_FIM 54/54 mapped sites PASS
+
+========== Mn SITE SELECTIVITY ==========
+     comparison method  target_delta_N  target_delta_abs_M  occupation_rank  spin_rank  other_Mn_mean_delta_N  occupation_separation  spin_separation
+ Extraction_FIM   PDOS       -0.029925           -0.619810                1          1               0.005787               0.028322         0.592698
+ Extraction_FIM OUTCAR       -0.030000           -0.620000                1          1               0.006250               0.029000         0.594000
+ Extraction_FIM   XML4       -0.029844           -0.620484                1          1               0.006357               0.028714         0.593472
+ Extraction_FIM PROCAR       -0.021910           -0.635670                1          1               0.017407               0.030000         0.593860
+ Extraction_FIM   XML3       -0.021980           -0.636260                1          1               0.020135               0.032270         0.591010
+Extraction_FLIP   PDOS       -0.029744           -0.613604                1          1               0.005513               0.027381         0.593224
+Extraction_FLIP OUTCAR       -0.030000           -0.614000                1          1               0.006500               0.029000         0.595000
+Extraction_FLIP   XML4       -0.029725           -0.615431                1          1               0.006897               0.028693         0.595382
+Extraction_FLIP PROCAR       -0.017350           -0.636270                1          1               0.018930               0.025850         0.600630
+Extraction_FLIP   XML3       -0.016250           -0.639310                1          1               0.021660               0.028060         0.598480
+
+========== OXYGEN LOCALIZATION ==========
+           comparison method  ligand_net  absolute_fraction  enrichment  negative_ligands  top6_overlap  strongest_ligand_parent_id
+       Extraction_FIM   PDOS   -0.068446           0.335699    2.526706                 6             4                          55
+       Extraction_FIM OUTCAR   -0.067000           0.328431    2.445256                 6             3                          55
+       Extraction_FIM   XML4   -0.068001           0.335347    2.522723                 6             4                          55
+       Extraction_FIM PROCAR   -0.064630           0.298812    2.130753                 6             3                          37
+       Extraction_FIM   XML3   -0.064370           0.292671    2.068844                 6             3                          55
+      Extraction_FLIP   PDOS   -0.070569           0.341760    2.596017                 6             4                          55
+      Extraction_FLIP OUTCAR   -0.068000           0.328502    2.446043                 6             3                          55
+      Extraction_FLIP   XML4   -0.069633           0.339159    2.566112                 6             4                          55
+      Extraction_FLIP PROCAR   -0.054140           0.248794    1.655961                 6             2                          37
+      Extraction_FLIP   XML3   -0.052460           0.245899    1.630408                 6             1                          56
+Branch_FLIP_minus_FIM   PDOS   -0.002123           0.156198    0.925562                 6             0                          37
+Branch_FLIP_minus_FIM OUTCAR   -0.001000           0.090909    0.500000                 1             1                          32
+Branch_FLIP_minus_FIM   XML4   -0.001632           0.184424    1.130638                 5             0                          37
+Branch_FLIP_minus_FIM PROCAR    0.010490           0.163493    0.977239                 1             1                          56
+Branch_FLIP_minus_FIM   XML3    0.011910           0.161949    0.966221                 1             0                          56
+
+========== METHOD COMPARISON ==========
+           comparison          group      PDOS   Simpson  OUTCAR      XML4   PROCAR  primary_spread  primary_same_nonzero_sign
+Branch_FLIP_minus_FIM       Fe_all_d  0.000586  0.001408  -0.001  0.001409 -0.01431        0.002409                      False
+Branch_FLIP_minus_FIM Mn_candidate_d  0.000181  0.000707   0.000  0.000119  0.00456        0.000707                      False
+Branch_FLIP_minus_FIM     Mn_other_d -0.002191 -0.002149   0.002  0.004316  0.01218        0.006507                      False
+Branch_FLIP_minus_FIM        O_all_p -0.000212 -0.001260   0.003  0.002643  0.06480        0.004261                      False
+Branch_FLIP_minus_FIM     O_ligand_p -0.002123 -0.001914  -0.001 -0.001632  0.01049        0.001123                       True
+Branch_FLIP_minus_FIM      O_other_p  0.001911  0.000653   0.004  0.004275  0.05431        0.003622                       True
+       Extraction_FIM       Fe_all_d -0.021178 -0.024312  -0.006 -0.011947  0.02296        0.018312                       True
+       Extraction_FIM Mn_candidate_d -0.029925 -0.029735  -0.030 -0.029844 -0.02191        0.000265                       True
+       Extraction_FIM     Mn_other_d  0.046294  0.046074   0.050  0.050859  0.13926        0.004785                       True
+       Extraction_FIM        O_all_p -0.084274 -0.084471  -0.082 -0.084838 -0.08985        0.002838                       True
+       Extraction_FIM     O_ligand_p -0.068446 -0.068334  -0.067 -0.068001 -0.06463        0.001446                       True
+       Extraction_FIM      O_other_p -0.015828 -0.016138  -0.015 -0.016837 -0.02522        0.001837                       True
+      Extraction_FLIP       Fe_all_d -0.020592 -0.022904  -0.007 -0.010538  0.00865        0.015904                       True
+      Extraction_FLIP Mn_candidate_d -0.029744 -0.029028  -0.030 -0.029725 -0.01735        0.000972                       True
+      Extraction_FLIP     Mn_other_d  0.044104  0.043924   0.052  0.055175  0.15144        0.011251                       True
+      Extraction_FLIP        O_all_p -0.084486 -0.085732  -0.079 -0.082195 -0.02505        0.006732                       True
+      Extraction_FLIP     O_ligand_p -0.070569 -0.070247  -0.068 -0.069633 -0.05414        0.002569                       True
+      Extraction_FLIP      O_other_p -0.013916 -0.015485  -0.011 -0.012562  0.02909        0.004485                       True
+
+========== PRECISION SENSITIVITY ==========
+         system  OUTCAR       XML4      XML3    PROCAR  error_reduction_percent
+       Na12_FIM 467.439 467.032226 459.62989 461.01559                93.667320
+ Na11_Vac11_FIM 461.545 461.146870 454.44559 455.69670                93.192381
+Na11_Vac11_FLIP 461.582 461.194502 454.62812 455.85416                93.234832
+
+========== MAGNETIC BRANCH RESPONSE ==========
+method          group   delta_N    delta_M  sum_abs_delta_N  sum_abs_delta_M
+  PDOS Mn_candidate_d  0.000181  -0.006206         0.000181         0.006206
+  PDOS     Mn_other_d -0.002191  -0.017345         0.004035         0.020838
+  PDOS       Fe_all_d  0.000586 -16.658749         0.016453        16.665362
+  PDOS     O_ligand_p -0.002123  -0.035425         0.002123         0.035425
+  PDOS      O_other_p  0.001911  -2.260846         0.011470         2.261100
+  PDOS        O_all_p -0.000212  -2.296271         0.013593         2.296525
+OUTCAR Mn_candidate_d  0.000000  -0.006000         0.000000         0.006000
+OUTCAR     Mn_other_d  0.002000  -0.020000         0.002000         0.022000
+OUTCAR       Fe_all_d -0.001000 -16.656000         0.015000        16.656000
+OUTCAR     O_ligand_p -0.001000  -0.035000         0.001000         0.035000
+OUTCAR      O_other_p  0.004000  -2.254000         0.010000         2.254000
+OUTCAR        O_all_p  0.003000  -2.289000         0.011000         2.289000
+  XML4 Mn_candidate_d  0.000119  -0.005053         0.000119         0.005053
+  XML4     Mn_other_d  0.004316  -0.018216         0.004316         0.021278
+  XML4       Fe_all_d  0.001409 -16.661497         0.012659        16.661497
+  XML4     O_ligand_p -0.001632  -0.034638         0.002522         0.034638
+  XML4      O_other_p  0.004275  -2.258083         0.011153         2.258187
+  XML4        O_all_p  0.002643  -2.292721         0.013675         2.292825
+XML4 outside-shell oxygen spin fraction: 0.98489287
+
+========== CROSS-METHOD CHECKS ==========
+{
+  "mapping_verified": true,
+  "site_records": 810,
+  "group_records": 90,
+  "Mn_occupation_rank_one": true,
+  "Mn_spin_rank_one": true,
+  "all_six_ligands_negative": true,
+  "all_shell_enrichments_above_one": true,
+  "XML4_closer_than_PROCAR_to_OUTCAR_total": true,
+  "XML4_outside_shell_O_spin_fraction": 0.9848928725104652,
+  "python_version": "3.11.17",
+  "numpy_version": "2.4.6",
+  "pandas_version": "2.3.3",
+  "mapping_source_commit": "c27fa4983af12d529ef19264c283dd3b6150c0e1"
+}
+
+C4c.5 NUMERICAL SYNTHESIS COMPLETE

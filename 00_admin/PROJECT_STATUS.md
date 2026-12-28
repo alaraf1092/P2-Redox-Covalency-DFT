@@ -112,3 +112,68 @@ remain outstanding research objectives.
 See the [Phase VIII summary](../results/phase_VIII/VIII_B2_C4b_summary.md)
 and [reproducibility guide](../results/phase_VIII/REPRODUCIBILITY.md).
 <!-- PHASE_VIII_B2_C4B_2026_12_END -->
+
+<!-- PHASE_VIII_C4C_2026_12_START -->
+## Research checkpoint — 2026-12-28
+
+### Phase VIII-C4c completed
+
+The occupation-weighted projection investigation and
+final numerical synthesis have been completed for the
+matched Na12 FIM, Na11 Vac11 FIM and Na11 Vac11 FLIP
+configurations.
+
+| Stage | Task | Status |
+|---|---|---|
+| C4c.1 | Projection source audit | Complete |
+| C4c.2 | Occupation-weighted PROCAR extraction | Complete |
+| C4c.3 | Matched site-resolved comparison | Complete |
+| C4c.4A | Integrated OUTCAR validation | Complete |
+| C4c.4B | XML projection precision experiment | Complete |
+| C4c.5 | Final numerical synthesis | Complete |
+| C4c.6 | Reproduction and archive verification | Verified |
+
+### Numerical checkpoint
+
+- 106,080 projection blocks processed.
+- 162 matched site-orbital source records.
+- 810 consolidated site-level comparison records.
+- 90 grouped comparison records.
+- Eight byte-identical numerical CSV outputs reproduced.
+- Maximum observed reproduction difference of zero.
+- Archived periodic atom mapping verified.
+- Scientific interpretation limitations recorded.
+
+### Principal conclusions
+
+The selected Mn center consistently exhibits the leading
+Mn d-occupation and absolute projected-spin reduction.
+
+The coordinating oxygen shell exhibits enhanced
+electronic redistribution in both extraction branches.
+
+The magnetic configurations exhibit substantial
+projected spin redistribution alongside relatively
+small net occupation differences.
+
+Projection printing precision contributes substantially
+to the discrepancies observed in orbital population sums.
+
+### Current research priorities
+
+1. VIII-C4d — Publication-quality research figures.
+2. VIII-D — Vacancy-site generality and response decomposition.
+3. Phase IX — Additional bond-resolved covalency validation.
+4. Dopant-dependent electronic structure and stability.
+5. P2/O2 phase stability and structural evolution.
+
+The preceding project checkpoints are retained for
+historical provenance.
+
+### Research records
+
+- [Scientific summary](../results/phase_VIII/VIII_C4c_projection_validation/SCIENTIFIC_SUMMARY.md)
+- [Reproducibility guide](../results/phase_VIII/VIII_C4c_projection_validation/REPRODUCIBILITY.md)
+- [Curation provenance](../results/phase_VIII/VIII_C4c_projection_validation/provenance/CURATION_SUMMARY.json)
+- [Validation status](../results/phase_VIII/VIII_C4c_projection_validation/C4c5_verified_synthesis/package/results/C4c5_validation.json)
+<!-- PHASE_VIII_C4C_2026_12_END -->

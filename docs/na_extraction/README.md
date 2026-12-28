@@ -41,3 +41,60 @@ historical provenance.
 - [Matched PDOS analysis](../../results/phase_VIII/VIII_C4a_pdos/README.md)
 - [PDOS robustness](../../results/phase_VIII/VIII_C4b_pdos_robustness/README.md)
 <!-- PHASE_VIII_B2_C4B_2026_12_END -->
+
+<!-- PHASE_VIII_C4C_2026_12_START -->
+## Phase VIII-C4c — Occupation validation
+
+The matched Na-extraction analysis now includes
+occupation-weighted band projections, integrated
+OUTCAR populations and higher-precision XML
+reconstruction.
+
+### Site-selective Mn response
+
+Parent Mn22 maps to Mn21 in both extracted structures.
+
+The target Mn site ranks first among the nine Mn
+sites for occupation loss and absolute spin reduction
+under PDOS, OUTCAR, XML4 and PROCAR analysis.
+
+### Oxygen coordination response
+
+The target oxygen shell comprises parent atom IDs
+31, 32, 37, 50, 55 and 56.
+
+| XML4 descriptor | FIM | FLIP |
+|---|---:|---:|
+| Target Mn d occupation change | −0.029844 | −0.029725 |
+| Ligand O-p occupation change | −0.068001 | −0.069633 |
+| Per-site ligand enrichment | 2.523 | 2.566 |
+| Absolute ligand response fraction | 33.53% | 33.92% |
+| Ligands with occupation loss | 6/6 | 6/6 |
+
+O55 exhibits the largest occupied-weight depletion
+within the six coordinating ligands in both XML4
+extraction comparisons.
+
+### Magnetic configuration sensitivity
+
+The XML4 FLIP-minus-FIM comparison gives a summed
+absolute Fe projected-spin change of approximately
+16.66 μB and a summed absolute Fe projected occupation
+change of approximately 0.0127 electrons.
+
+Approximately 98.49% of the absolute oxygen projected-spin
+response occurs outside the target Mn coordination shell.
+
+These results motivate further investigation of the
+spatial distinction between extraction-associated
+occupation redistribution and magnetic-branch-associated
+spin redistribution.
+
+### Supporting data
+
+- [C4c scientific summary](../../results/phase_VIII/VIII_C4c_projection_validation/SCIENTIFIC_SUMMARY.md)
+- [Matched site analysis](../../results/phase_VIII/VIII_C4c_projection_validation/C4c3_matched_validation/README.md)
+- [XML precision analysis](../../results/phase_VIII/VIII_C4c_projection_validation/C4c4B_xml_precision/README.md)
+- [Numerical synthesis](../../results/phase_VIII/VIII_C4c_projection_validation/C4c5_verified_synthesis/package/README.md)
+- [Interpretation limits](limitations.md)
+<!-- PHASE_VIII_C4C_2026_12_END -->

@@ -1,0 +1,225 @@
+Site count and element-order validation: PASS
+Assumed correspondence follows archived C4a convention.
+Parent ligand IDs: [31, 32, 37, 50, 55, 56]
+
+========================================================================
+Extraction_FIM
+========================================================================
+
+--- GROUP POPULATION AND SPIN CHANGES ---
+Mn_candidate_d     PDOS=-0.0299250 Simpson=-0.0297350 PROCAR=-0.0219100 dM_PROCAR=+0.6356700
+Mn_other_d         PDOS=+0.0462944 Simpson=+0.0460735 PROCAR=+0.1392600 dM_PROCAR=+0.1467400
+Fe_all_d           PDOS=-0.0211777 Simpson=-0.0243117 PROCAR=+0.0229600 dM_PROCAR=+0.0032400
+O_ligand_p         PDOS=-0.0684461 Simpson=-0.0683337 PROCAR=-0.0646300 dM_PROCAR=+0.1943900
+O_other_p          PDOS=-0.0158277 Simpson=-0.0161377 PROCAR=-0.0252200 dM_PROCAR=+0.0993400
+O_all_p            PDOS=-0.0842738 Simpson=-0.0844713 PROCAR=-0.0898500 dM_PROCAR=+0.2937300
+
+--- ALL NINE Mn SITES ---
+            PDOS_dN  PROCAR_dN  PDOS_dAbsM  PROCAR_dAbsM
+parent_id                                               
+22        -0.029925   -0.02191   -0.619810      -0.63567
+23        -0.001603    0.01069   -0.003752      -0.01841
+24         0.002849    0.01102   -0.002757      -0.01276
+25         0.000520    0.00983    0.006204      -0.00829
+26         0.018403    0.02537   -0.027111      -0.04181
+27         0.001060    0.00809   -0.005908      -0.02371
+28         0.006177    0.02284   -0.005212      -0.01006
+29         0.017632    0.03307   -0.014001      -0.01869
+30         0.001255    0.01835   -0.006666      -0.01301
+
+--- TARGET Mn22 RANKING ---
+PDOS occupation-loss rank: 1 / 9 absolute-spin-loss rank: 1 / 9
+Target dN: -0.02992502 other mean: 0.0057868
+PROCAR occupation-loss rank: 1 / 9 absolute-spin-loss rank: 1 / 9
+Target dN: -0.02191 other mean: 0.0174075
+
+--- SIX TARGET OXYGEN LIGANDS ---
+            PDOS_dN  PROCAR_dN   PDOS_dM  PROCAR_dM
+parent_id                                          
+31        -0.011291   -0.01097 -0.004961    0.00161
+32        -0.007720   -0.01006  0.064571    0.06694
+37        -0.012208   -0.01396  0.038283    0.04172
+50        -0.008731   -0.00705 -0.008774   -0.00631
+55        -0.017827   -0.01309  0.059903    0.06579
+56        -0.010670   -0.00950  0.017505    0.02464
+
+--- OXYGEN LOCALIZATION ---
+PDOS
+ Ligand net dN: -0.06844614
+ Other O net dN: -0.01582768
+ Ligand absolute fraction: 0.335699
+ Per-site enrichment: 2.526706
+ Negative ligands: 6 / 6
+ Top six overlap: 4 / 6
+ Top six parent O IDs: [55, 33, 39, 37, 31, 56]
+PROCAR
+ Ligand net dN: -0.06463
+ Other O net dN: -0.02522
+ Ligand absolute fraction: 0.298812
+ Per-site enrichment: 2.130753
+ Negative ligands: 6 / 6
+ Top six overlap: 3 / 6
+ Top six parent O IDs: [39, 37, 55, 33, 61, 31]
+
+--- METHOD AGREEMENT BY ELEMENT ---
+Fe dN Pearson: 0.843495 MAE: 0.00512867
+Fe dM Pearson: 0.992805 MAE: 0.00093778
+Mn dN Pearson: 0.965122 MAE: 0.01122007
+Mn dM Pearson: 0.999726 MAE: 0.01148845
+O dN Pearson: 0.942256 MAE: 0.00194244
+O dM Pearson: 0.995189 MAE: 0.0026349
+
+========================================================================
+Extraction_FLIP
+========================================================================
+
+--- GROUP POPULATION AND SPIN CHANGES ---
+Mn_candidate_d     PDOS=-0.0297439 Simpson=-0.0290276 PROCAR=-0.0173500 dM_PROCAR=+0.6362700
+Mn_other_d         PDOS=+0.0441038 Simpson=+0.0439241 PROCAR=+0.1514400 dM_PROCAR=+0.1381600
+Fe_all_d           PDOS=-0.0205921 Simpson=-0.0229039 PROCAR=+0.0086500 dM_PROCAR=-16.6513300
+O_ligand_p         PDOS=-0.0705694 Simpson=-0.0702472 PROCAR=-0.0541400 dM_PROCAR=+0.1804800
+O_other_p          PDOS=-0.0139163 Simpson=-0.0154846 PROCAR=+0.0290900 dM_PROCAR=-2.1038100
+O_all_p            PDOS=-0.0844857 Simpson=-0.0857319 PROCAR=-0.0250500 dM_PROCAR=-1.9233300
+
+--- ALL NINE Mn SITES ---
+            PDOS_dN  PROCAR_dN  PDOS_dAbsM  PROCAR_dAbsM
+parent_id                                               
+22        -0.029744   -0.01735   -0.613604      -0.63627
+23        -0.002362    0.01140   -0.004981      -0.01964
+24         0.002506    0.01434   -0.002772      -0.01194
+25         0.001042    0.01359    0.012026      -0.00723
+26         0.017632    0.03042   -0.020379      -0.03564
+27         0.000478    0.00850    0.000115      -0.01738
+28         0.005922    0.02269   -0.005474      -0.01361
+29         0.017232    0.03217   -0.014242      -0.01983
+30         0.001655    0.01833   -0.006151      -0.01289
+
+--- TARGET Mn22 RANKING ---
+PDOS occupation-loss rank: 1 / 9 absolute-spin-loss rank: 1 / 9
+Target dN: -0.02974385 other mean: 0.00551297
+PROCAR occupation-loss rank: 1 / 9 absolute-spin-loss rank: 1 / 9
+Target dN: -0.01735 other mean: 0.01893
+
+--- SIX TARGET OXYGEN LIGANDS ---
+            PDOS_dN  PROCAR_dN   PDOS_dM  PROCAR_dM
+parent_id                                          
+31        -0.011403   -0.00916 -0.011070    0.00134
+32        -0.008201   -0.00524  0.059743    0.06852
+37        -0.012767   -0.01311  0.032397    0.04059
+50        -0.008830   -0.00438 -0.015226   -0.00962
+55        -0.018353   -0.01207  0.054055    0.05911
+56        -0.011016   -0.01018  0.011200    0.02054
+
+--- OXYGEN LOCALIZATION ---
+PDOS
+ Ligand net dN: -0.07056938
+ Other O net dN: -0.01391635
+ Ligand absolute fraction: 0.34176
+ Per-site enrichment: 2.596017
+ Negative ligands: 6 / 6
+ Top six overlap: 4 / 6
+ Top six parent O IDs: [55, 33, 39, 37, 31, 56]
+PROCAR
+ Ligand net dN: -0.05414
+ Other O net dN: 0.02909
+ Ligand absolute fraction: 0.248794
+ Per-site enrichment: 1.655961
+ Negative ligands: 6 / 6
+ Top six overlap: 2 / 6
+ Top six parent O IDs: [61, 37, 33, 64, 55, 40]
+
+--- METHOD AGREEMENT BY ELEMENT ---
+Fe dN Pearson: 0.77203 MAE: 0.00805338
+Fe dM Pearson: 1.0 MAE: 0.00454758
+Mn dN Pearson: 0.983678 MAE: 0.01330334
+Mn dM Pearson: 0.99971 MAE: 0.01321856
+O dN Pearson: 0.942366 MAE: 0.00242608
+O dM Pearson: 0.999451 MAE: 0.00453707
+
+========================================================================
+Branch_FLIP_minus_FIM
+========================================================================
+
+--- GROUP POPULATION AND SPIN CHANGES ---
+Mn_candidate_d     PDOS=+0.0001812 Simpson=+0.0007074 PROCAR=+0.0045600 dM_PROCAR=+0.0006000
+Mn_other_d         PDOS=-0.0021906 Simpson=-0.0021494 PROCAR=+0.0121800 dM_PROCAR=-0.0085800
+Fe_all_d           PDOS=+0.0005856 Simpson=+0.0014078 PROCAR=-0.0143100 dM_PROCAR=-16.6545700
+O_ligand_p         PDOS=-0.0021232 Simpson=-0.0019136 PROCAR=+0.0104900 dM_PROCAR=-0.0139100
+O_other_p          PDOS=+0.0019113 Simpson=+0.0006531 PROCAR=+0.0543100 dM_PROCAR=-2.2031500
+O_all_p            PDOS=-0.0002119 Simpson=-0.0012605 PROCAR=+0.0648000 dM_PROCAR=-2.2170600
+
+--- ALL NINE Mn SITES ---
+            PDOS_dN  PROCAR_dN  PDOS_dAbsM  PROCAR_dAbsM
+parent_id                                               
+22         0.000181    0.00456    0.006206      -0.00060
+23        -0.000760    0.00071   -0.001229      -0.00123
+24        -0.000343    0.00332   -0.000015       0.00082
+25         0.000522    0.00376    0.005822       0.00106
+26        -0.000772    0.00505    0.006732       0.00617
+27        -0.000582    0.00041    0.006022       0.00633
+28        -0.000255   -0.00015   -0.000262      -0.00355
+29        -0.000400   -0.00090   -0.000240      -0.00114
+30         0.000400   -0.00002    0.000515       0.00012
+
+--- SIX TARGET OXYGEN LIGANDS ---
+            PDOS_dN  PROCAR_dN   PDOS_dM  PROCAR_dM
+parent_id                                          
+31        -0.000112    0.00181 -0.006108   -0.00027
+32        -0.000481    0.00482 -0.004828    0.00158
+37        -0.000559    0.00085 -0.005885   -0.00113
+50        -0.000100    0.00267 -0.006452   -0.00331
+55        -0.000526    0.00102 -0.005848   -0.00668
+56        -0.000346   -0.00068 -0.006304   -0.00410
+
+--- OXYGEN LOCALIZATION ---
+PDOS
+ Ligand net dN: -0.00212325
+ Other O net dN: 0.00191133
+ Ligand absolute fraction: 0.156198
+ Per-site enrichment: 0.925562
+ Negative ligands: 6 / 6
+ Top six overlap: 0 / 6
+ Top six parent O IDs: [35, 52, 49, 62, 36, 61]
+PROCAR
+ Ligand net dN: 0.01049
+ Other O net dN: 0.05431
+ Ligand absolute fraction: 0.163493
+ Per-site enrichment: 0.977239
+ Negative ligands: 1 / 6
+ Top six overlap: 1 / 6
+ Top six parent O IDs: [32, 40, 57, 36, 39, 58]
+
+--- METHOD AGREEMENT BY ELEMENT ---
+Fe dN Pearson: -0.020866 MAE: 0.00402467
+Fe dM Pearson: 1.0 MAE: 0.00416816
+Mn dN Pearson: 0.124658 MAE: 0.00228764
+Mn dM Pearson: 0.699974 MAE: 0.001984
+O dN Pearson: 0.285208 MAE: 0.00194945
+O dM Pearson: 0.999783 MAE: 0.00233495
+
+--- MAGNETIC BRANCH RESPONSE ---
+Fe PDOS net dN: 0.0005856 sum |dN|: 0.0164529 sum |dM|: 16.6653623 max |dM|: 8.3121539
+Fe PROCAR net dN: -0.01431 sum |dN|: 0.03327 sum |dM|: 16.66799 max |dM|: 8.32075
+Mn PDOS net dN: -0.0020095 sum |dN|: 0.0042159 sum |dM|: 0.0270435 max |dM|: 0.0067319
+Mn PROCAR net dN: 0.01674 sum |dN|: 0.01888 sum |dM|: 0.02102 max |dM|: 0.00633
+O PDOS net dN: -0.0002119 sum |dN|: 0.0135933 sum |dM|: 2.2965251 max |dM|: 0.202206
+O PROCAR net dN: 0.0648 sum |dN|: 0.07248 sum |dM|: 2.26462 max |dM|: 0.20039
+
+--- Fe SITE RESPONSE ---
+            PDOS_dN  PROCAR_dN   PDOS_dM  PROCAR_dM
+parent_id                                          
+13         0.002354   -0.00448 -0.011434   -0.00502
+14        -0.002989   -0.00414 -8.311326   -8.31636
+15         0.002304   -0.00891 -0.011511   -0.00861
+16         0.000100   -0.00626 -0.013137   -0.01054
+17        -0.003114    0.00061 -8.312154   -8.32075
+18        -0.000887    0.00036 -0.001128    0.00350
+19        -0.000337    0.00312 -0.000548    0.00292
+20        -0.000606    0.00010 -0.000816    0.00002
+21         0.003761    0.00529  0.003307    0.00027
+
+========================================================================
+C4c.3 NUMERICAL ANALYSIS COMPLETE
+C4a versus C4b trapezoidal consistency: PASS
+Scientific interpretation requires review.
+========================================================================

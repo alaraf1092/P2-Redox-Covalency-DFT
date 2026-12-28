@@ -1,0 +1,14 @@
+{
+  "research_stage": "Phase VIII-C4c",
+  "mapping_source_commit": "c27fa4983af12d529ef19264c283dd3b6150c0e1",
+  "preserved_archive": "P2_Phase_VIII_C4c_verified_synthesis_r1.tar.gz",
+  "preserved_archive_sha256": "c93f4b3697e49ff8b796bbff79a6c3893efe1adcf9722f0b9cec3342aba5fd91",
+  "curated_source_files": 78,
+  "portable_path_substitutions": 4,
+  "exact_source_copies": 74,
+  "verified_package_files": 30,
+  "reproduction_csv_count": 8,
+  "maximum_reproduction_difference": 0.0,
+  "raw_vasp_outputs_included": false,
+  "compressed_archive_included": false
+}
