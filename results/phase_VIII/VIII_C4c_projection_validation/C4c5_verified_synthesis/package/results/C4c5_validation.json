@@ -1,0 +1,15 @@
+{
+  "mapping_verified": true,
+  "site_records": 810,
+  "group_records": 90,
+  "Mn_occupation_rank_one": true,
+  "Mn_spin_rank_one": true,
+  "all_six_ligands_negative": true,
+  "all_shell_enrichments_above_one": true,
+  "XML4_closer_than_PROCAR_to_OUTCAR_total": true,
+  "XML4_outside_shell_O_spin_fraction": 0.9848928725104652,
+  "python_version": "3.11.17",
+  "numpy_version": "2.4.6",
+  "pandas_version": "2.3.3",
+  "mapping_source_commit": "c27fa4983af12d529ef19264c283dd3b6150c0e1"
+}

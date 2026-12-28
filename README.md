@@ -151,3 +151,64 @@ quantitative Mn-O covalency mechanism.
 Next: occupation-weighted PROCAR validation,
 publication figures and vacancy-site generality.
 <!-- PHASE_VIII_B2_C4B_2026_12_END -->
+
+<!-- PHASE_VIII_C4C_2026_12_START -->
+## Phase VIII-C4c research checkpoint
+
+### Occupation and projection validation
+
+The matched Na12 parent and Na11 Vac11 analysis now
+includes occupation-weighted orbital reconstruction,
+integrated population validation and controlled projection
+precision sensitivity tests.
+
+The selected Mn center exhibits the largest projected
+d-occupation loss and absolute projected-spin reduction
+among all nine Mn sites in both magnetic branches.
+
+All six coordinating oxygen ligands exhibit reduced
+occupied O-p weight. Four-decimal XML reconstruction
+gives approximately 2.52-fold and 2.57-fold per-site
+response enrichment for the FIM and FLIP extraction
+comparisons, respectively.
+
+These observations support site-selective Mn-centered
+oxidation accompanied by localized oxygen-ligand
+electronic redistribution.
+
+The magnetic branches also exhibit substantial projected
+spin redistribution with comparatively small changes in
+net occupied weight.
+
+The numerical synthesis was reproduced from archived
+processed inputs with eight byte-identical CSV outputs
+and zero observed numerical difference in the recorded
+computational environment.
+
+| Research component | Status |
+|---|---|
+| Matched orbital occupation analysis | Complete |
+| Integrated OUTCAR comparison | Complete |
+| Higher-precision XML reconstruction | Complete |
+| Projection precision sensitivity | Complete |
+| Numerical synthesis reproduction | Verified |
+| Publication-quality figures | Planned |
+| Vacancy-site generality | Pending |
+| Quantitative bonding validation | Pending |
+
+### Research data and methodology
+
+- [Phase VIII-C4c overview](results/phase_VIII/VIII_C4c_projection_validation/README.md)
+- [Scientific findings](results/phase_VIII/VIII_C4c_projection_validation/SCIENTIFIC_SUMMARY.md)
+- [Reproduction instructions](results/phase_VIII/VIII_C4c_projection_validation/REPRODUCIBILITY.md)
+- [Mn site rankings](results/phase_VIII/VIII_C4c_projection_validation/C4c5_verified_synthesis/package/results/C4c5_Mn_ranking.csv)
+- [Oxygen localization](results/phase_VIII/VIII_C4c_projection_validation/C4c5_verified_synthesis/package/results/C4c5_oxygen_localization.csv)
+- [Projection precision assessment](results/phase_VIII/VIII_C4c_projection_validation/C4c5_verified_synthesis/package/results/C4c5_projection_precision.csv)
+
+### Interpretation limits
+
+The current conclusions apply to the selected Vac11
+configuration. Independent oxygen redox, definitive
+ligand-hole formation and quantitative Mn–O covalency
+remain open research questions.
+<!-- PHASE_VIII_C4C_2026_12_END -->

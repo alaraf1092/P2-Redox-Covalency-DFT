@@ -41,3 +41,64 @@ Remaining limitations:
 
 See the [Phase VIII checkpoint](../../results/phase_VIII/VIII_B2_C4b_summary.md).
 <!-- PHASE_VIII_B2_C4B_2026_12_END -->
+
+<!-- PHASE_VIII_C4C_2026_12_START -->
+## Phase VIII-C4c numerical and scientific limitations
+
+### Projection precision
+
+The accumulated contribution of individually printed
+three-decimal orbital projections introduces substantial
+numerical sensitivity in occupation-weighted sums.
+
+Four-decimal XML reconstruction reduces the absolute
+total projected-weight discrepancy relative to OUTCAR
+by approximately 93–94% compared with PROCAR.
+
+Residual differences remain. Controlled XML rounding
+does not reproduce every aspect of the original
+projection-output generation process.
+
+### Methodological dependence
+
+PDOS integration, integrated OUTCAR populations,
+PROCAR and XML reconstruction share the underlying
+PAW electronic states.
+
+Their agreement provides numerical consistency evidence.
+Additional electronic structure calculations are required
+to establish robustness against functional selection,
+Hubbard U parameters, basis-set choices and magnetic
+state sampling.
+
+### Electronic population interpretation
+
+- Projected populations are incomplete atomic populations.
+- Bader populations do not directly define formal oxidation states.
+- Occupation changes cannot directly determine redox fractions.
+- Oxygen enrichment describes spatial localization.
+- Signed net fractions may be amplified by cancellation.
+- Small magnetic-branch occupation changes can change sign.
+- Method spreads are numerical sensitivity descriptors.
+- Method spreads do not constitute confidence intervals.
+
+### Magnetic response
+
+The magnetic branches contain relaxed structural
+differences. Their comparison cannot independently
+establish a purely magnetic mechanism.
+
+### Remaining scientific questions
+
+Further validation is required to establish:
+
+- Vacancy-site generality.
+- Independent oxygen redox.
+- Definitive oxygen ligand-hole formation.
+- Quantitative Mn–O covalency changes.
+- Dopant-dependent stability.
+- Global P2/O2 phase stability.
+
+See the [projection validation summary](../../results/phase_VIII/VIII_C4c_projection_validation/SCIENTIFIC_SUMMARY.md)
+and [numerical sensitivity table](../../results/phase_VIII/VIII_C4c_projection_validation/C4c5_verified_synthesis/package/results/C4c5_method_sensitivity.csv).
+<!-- PHASE_VIII_C4C_2026_12_END -->

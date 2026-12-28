@@ -1,0 +1,18 @@
+{
+  "reproduction": "PASS",
+  "csv_files_verified": 8,
+  "csv_byte_identical": 8,
+  "maximum_numeric_difference": 0.0,
+  "site_records": 810,
+  "group_records": 90,
+  "mapping_source_commit": "c27fa4983af12d529ef19264c283dd3b6150c0e1",
+  "scientific_checks": {
+    "mapping_verified": true,
+    "Mn_occupation_rank_one": true,
+    "Mn_spin_rank_one": true,
+    "all_six_ligands_negative": true,
+    "all_shell_enrichments_above_one": true,
+    "XML4_closer_than_PROCAR_to_OUTCAR_total": true
+  },
+  "outside_shell_oxygen_spin_fraction": 0.9848928725104652
+}

@@ -58,3 +58,55 @@ electronic-structure outputs retained on Anvil.
 
 POTCAR, WAVECAR, CHGCAR, AECCAR, raw PROCAR,
 DOSCAR and vasprun.xml are intentionally excluded.
+
+<!-- PHASE_VIII_C4C_2026_12_START -->
+## Phase VIII-C4c reproduction extension
+
+The occupation and projection validation checkpoint
+includes a portable numerical synthesis package with
+processed inputs, analysis code, reference tables,
+integrity manifests and reproduction verification code.
+
+### Recorded environment
+
+| Component | Version |
+|---|---|
+| Python | 3.11.17 |
+| NumPy | 2.4.6 |
+| pandas | 2.3.3 |
+
+### Verified numerical reproduction
+
+| Descriptor | Result |
+|---|---:|
+| Numerical CSV files verified | 8 |
+| Byte-identical CSV files | 8 |
+| Maximum numerical difference | 0.0 |
+| Site-level comparison records | 810 |
+| Group-level comparison records | 90 |
+
+The recorded reproduction was executed from an isolated
+directory using archived processed inputs.
+
+The compressed research archive was independently
+extracted and verified against the package manifests.
+
+### Reproduction scope
+
+The portable synthesis package verifies the final
+numerical analysis. Repeating the upstream projection
+extraction requires the corresponding original
+electronic structure outputs.
+
+The raw VASP files and licensed pseudopotential
+datasets are retained separately.
+
+### Related material
+
+- [C4c reproduction guide](VIII_C4c_projection_validation/REPRODUCIBILITY.md)
+- [Verified package](VIII_C4c_projection_validation/C4c5_verified_synthesis/package/README.md)
+- [Environment record](VIII_C4c_projection_validation/C4c5_verified_synthesis/package/ENVIRONMENT.txt)
+- [Reproduction status](VIII_C4c_projection_validation/C4c5_verified_synthesis/package/REPRODUCTION_STATUS.json)
+- [Source path portability](VIII_C4c_projection_validation/provenance/SOURCE_PATH_POLICY.md)
+- [Curated data checksums](VIII_C4c_projection_validation/CURATED_DATA_SHA256SUMS)
+<!-- PHASE_VIII_C4C_2026_12_END -->

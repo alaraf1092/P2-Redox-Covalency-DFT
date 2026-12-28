@@ -1,0 +1,4 @@
+system,fields,decimal_counts,max_decimals,first_sample
+Na12_FIM,s py pz px dxy dyz dz2 dxz x2-y2,[4],4,0.0000  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000
+Na11_Vac11_FIM,s py pz px dxy dyz dz2 dxz x2-y2,[4],4,0.0000  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000
+Na11_Vac11_FLIP,s py pz px dxy dyz dz2 dxz x2-y2,[4],4,0.0000  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000  0.0000

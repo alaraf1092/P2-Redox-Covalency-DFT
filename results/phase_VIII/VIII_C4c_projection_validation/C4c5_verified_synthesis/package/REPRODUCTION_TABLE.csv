@@ -1,0 +1,9 @@
+file,rows,columns,max_abs_numeric_difference,byte_identical,numerical_validation
+C4c5_site_changes.csv,810,11,0.0,True,PASS
+C4c5_group_changes.csv,90,9,0.0,True,PASS
+C4c5_Mn_ranking.csv,10,9,0.0,True,PASS
+C4c5_oxygen_localization.csv,15,11,0.0,True,PASS
+C4c5_method_sensitivity.csv,18,13,0.0,True,PASS
+C4c5_projection_precision.csv,3,19,0.0,True,PASS
+C4c5_magnetic_branch.csv,30,9,0.0,True,PASS
+C4c5_site_error_statistics.csv,9,17,0.0,True,PASS
