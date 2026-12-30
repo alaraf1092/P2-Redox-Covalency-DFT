@@ -1,0 +1,4 @@
+system,band_gap_eV,electrons,moment_muB,band_gap_source
+Na12_FIM,0.833668,543.0,15.0,Previously validated C4a
+Na11_Vac11_FIM,0.373552,536.0,16.0,Previously validated C4a
+Na11_Vac11_FLIP,0.4777,536.0,-4.0,Previously validated C4a
