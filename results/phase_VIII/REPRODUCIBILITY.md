@@ -110,3 +110,7 @@ datasets are retained separately.
 - [Source path portability](VIII_C4c_projection_validation/provenance/SOURCE_PATH_POLICY.md)
 - [Curated data checksums](VIII_C4c_projection_validation/CURATED_DATA_SHA256SUMS)
 <!-- PHASE_VIII_C4C_2026_12_END -->
+
+## Phase VIII-C4d figure archive
+
+From [VIII_C4d_figures](VIII_C4d_figures/README.md), run `python verify.py` before rebuilding. The top-level manifest covers 47 files. In a separate working copy, install the recorded dependencies and run `python assemble.py` to regenerate the review PDF and panels from processed inputs. PDF metadata can change between builds. The nested manifests document the original source archives.

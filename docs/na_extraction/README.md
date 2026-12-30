@@ -98,3 +98,7 @@ spin redistribution.
 - [Numerical synthesis](../../results/phase_VIII/VIII_C4c_projection_validation/C4c5_verified_synthesis/package/README.md)
 - [Interpretation limits](limitations.md)
 <!-- PHASE_VIII_C4C_2026_12_END -->
+
+## Phase VIII-C4d figure archive
+
+Review [the Na layer and vacancy](../../results/phase_VIII/VIII_C4d_figures/panels/M1.pdf) alongside [the matched MnO₆ geometries](../../results/phase_VIII/VIII_C4d_figures/panels/M2.pdf). The dashed ring marks parent Na site 11 projected into the relaxed cell. The Mn22 → Mn21 comparison follows the same six oxygen ligands in both branches. [Captions](../../results/phase_VIII/VIII_C4d_figures/CAPTIONS.md) describe the numbering and spin conventions.

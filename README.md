@@ -212,3 +212,9 @@ configuration. Independent oxygen redox, definitive
 ligand-hole formation and quantitative Mn–O covalency
 remain open research questions.
 <!-- PHASE_VIII_C4C_2026_12_END -->
+
+## Phase VIII-C4d figure archive
+
+The [ten-page figure set](results/phase_VIII/VIII_C4d_figures/P2_C4d9_figures.pdf) compares the Na₁₂ parent with two relaxed Na₁₁ Vac11 magnetic branches. The mean Mn–O distance at the mapped site decreases from 2.0465 Å to 1.9485 Å in FIM and 1.9488 Å in FLIP. This local contraction alone cannot establish an oxidation state.
+
+[Figure captions](results/phase_VIII/VIII_C4d_figures/CAPTIONS.md) · [Data and reproduction instructions](results/phase_VIII/VIII_C4d_figures/README.md)

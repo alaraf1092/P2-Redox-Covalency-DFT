@@ -177,3 +177,9 @@ historical provenance.
 - [Curation provenance](../results/phase_VIII/VIII_C4c_projection_validation/provenance/CURATION_SUMMARY.json)
 - [Validation status](../results/phase_VIII/VIII_C4c_projection_validation/C4c5_verified_synthesis/package/results/C4c5_validation.json)
 <!-- PHASE_VIII_C4C_2026_12_END -->
+
+## Phase VIII-C4d figure archive
+
+The [figure archive](../results/phase_VIII/VIII_C4d_figures/README.md) contains five proposed main figures and five supplementary figures. All ten pages reproduced with matching rendered pixels in the assembly environment. Visual review and manuscript placement remain open.
+
+Phase VIII-D will test whether the Vac11 response extends to other vacancy sites.
